@@ -186,19 +186,37 @@ def test_panel_cascada_de_proveedores(monkeypatch):
         if "coingecko" in url:
             return _Resp({"bitcoin": {"usd": 100000, "usd_24h_change": -2.345, "last_updated_at": 1764572400}})
         if "fred" in url:
-            if "id=DGS10&" in url:
-                return _Resp(text="observation_date,DGS10\n2026-11-27,4.00\n2026-11-28,.\n2026-11-30,4.10\n")
+            if "id=SP500&" in url:
+                return _Resp(text="observation_date,SP500\n2026-11-27,6800\n2026-11-28,.\n2026-11-30,6868\n")
             return _Resp(text="observation_date,X\n")
+        if "treasury" in url:
+            return _Resp(text="\ufeffDate,1 Mo,2 Yr,10 Yr,30 Yr\n11/30/2026,4.3,3.9,4.20,4.6\n11/27/2026,4.3,3.8,4.00,4.5\n")
         if "stooq" in url:
             if "10dey" in url:
-                return _Resp(text="Symbol,Date,Time,Open,High,Low,Close\n10DEY.B,2026-11-30,17:00:00,2.50,2.6,2.4,2.55\n")
-            return _Resp(text="Symbol,Date,Time,Open,High,Low,Close\nX,N/D,N/D,N/D,N/D,N/D,N/D\n")
+                return _Resp(text="Date,Open,High,Low,Close\n2026-11-27,2.5,2.6,2.4,2.50\n2026-11-30,2.5,2.6,2.4,2.55\n")
+            return _Resp(text="Date,Open,High,Low,Close\n")
         raise AssertionError(url)
 
     monkeypatch.setattr(mercados.requests, "get", get)
     monkeypatch.setattr(mercados.requests, "Session", Sesion)
     filas = {f["nombre"]: f for f in mercados.cotizaciones()}
     assert llamadas["yahoo"] == 1                                    # no insiste tras el bloqueo
+    assert filas["S&P 500"]["proveedor"] == "FRED (Fed de St. Louis)" and filas["S&P 500"]["variacion"] == 1.0
     assert filas["Bitcoin"]["proveedor"] == "CoinGecko" and filas["Bitcoin"]["variacion"] == -2.35
-    assert filas["Bono EE. UU. 10a"]["cierre"] == 4.10 and filas["Bono EE. UU. 10a"]["variacion"] == 2.5
-    assert filas["Bund 10a"]["proveedor"] == "Stooq"
+    assert filas["Bono EE. UU. 10a"]["proveedor"] == "Tesoro de EE. UU."       # antes que FRED
+    assert filas["Bono EE. UU. 10a"]["cierre"] == 4.20 and filas["Bono EE. UU. 10a"]["fecha"] == "2026-11-30"
+    assert filas["Bund 10a"]["proveedor"] == "Stooq" and filas["Bund 10a"]["variacion"] == 2.0
+
+
+def test_fred_se_abandona_si_no_responde(monkeypatch):
+    from noticias import mercados
+    llamadas = []
+
+    def get(url, timeout=None, headers=None):
+        llamadas.append(url)
+        raise mercados.requests.Timeout("lento")
+
+    monkeypatch.setattr(mercados.requests, "get", get)
+    with pytest.raises(mercados.Bloqueado):
+        mercados.proveedor_fred({"A": "DGS10", "B": "DGS2", "C": "VIXCLS"}, 12)
+    assert len(llamadas) == 1

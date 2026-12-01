@@ -5,6 +5,7 @@ Ejemplos:
   python -m noticias --salida public       # otro directorio
   python -m noticias --offline tests/fixtures --sin-mercados   # demo sin red
   python -m noticias --solo reuters,ft     # probar un subconjunto de fuentes
+  python -m noticias --diagnostico-mercados   # qué proveedores de cotizaciones responden
 """
 
 from __future__ import annotations
@@ -31,11 +32,19 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--fecha", default=None, help="fecha/hora de referencia ISO (por defecto: ahora, UTC)")
     p.add_argument("--solo", default=None, help="ids de fuentes separados por comas")
     p.add_argument("--sin-mercados", action="store_true", help="no descargar el panel de mercados")
+    p.add_argument("--diagnostico-mercados", action="store_true",
+                   help="probar qué proveedores de cotizaciones responden y salir")
     p.add_argument("-v", "--verbose", action="store_true")
     args = p.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO if args.verbose else logging.WARNING,
                         format="%(levelname)s %(message)s")
+
+    if args.diagnostico_mercados:
+        print("Diagnóstico de proveedores de mercado")
+        for fila in mercados.diagnostico():
+            print(f"  {fila['estado']:9s} {fila['proveedor']:24s} {fila['segundos']:5.1f}s  {fila['detalle']}")
+        return 0
 
     ahora = datetime.fromisoformat(args.fecha) if args.fecha else datetime.now(timezone.utc)
     if ahora.tzinfo is None:
