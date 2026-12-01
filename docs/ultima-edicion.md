@@ -1,21 +1,28 @@
 # Economía Global — Martes, 1 de diciembre de 2026
 
-> 992 noticias · 171 medios · 47/47 feeds activos · generada 2026-12-01T18:48+00:00 UTC
+> 996 noticias · 169 medios · 47/47 feeds activos · generada 2026-12-01T18:51+00:00 UTC
+
+## Panel de mercados
+
+| Instrumento | Último | Variación | Fuente |
+|---|---:|---:|---|
+| Bitcoin | 60.817,00 | +4,21 % | CoinGecko (2026-12-01) |
+| Ether | 1.690,49 | +3,53 % | CoinGecko (2026-12-01) |
 
 ## Lo más destacado
 
+- **[El riesgo país vuelve a superar los 1.000 puntos](https://news.google.com/rss/articles/CBMimwFBVV95cUxNekxKZTlpQzFMam91WU5aeHdVZlJvajYxVy1KWTFVRHZJVXFDT01fbXdZbVJKR19wUnZJeGpCcXlIZlcyWlExcUc5ekd6NVdhVkx5NWhNUXNYbTIzcDlhaW9VTDZQR1RPSzl6YlpJckJKYXVoUWVvMXJUSTBmSDJnS2J2cnNLc1ZoNG82UERTaGN6WDN4UDF4Ri1HTQ?oc=5)** — La Nueva Provincia (+9 medios)
 - **[Coffee prices remain high as shoppers turn to store brands](https://news.google.com/rss/articles/CBMipwFBVV95cUxNODBleHFhREpDU0NTZmpfbmdwZURwTHV4LTJJNnp6bE5sS2RoVDZjczhnZ1g3S2ZLVzB4NkQ1cmplOGd5dUdaSE9udndWbE1LWG85MDFDdHoyUmpKWmFGVkdNZkQ0eDRQako2MWk1b0NycHlJSkpyZmlGX3lfSkZKdklVYkpaUGxTTFhGMWNxR1gxQWQtbjhJVkRpQ09tYXVEaTdVa1BEMA?oc=5)** — KOAA News 5 (+6 medios)
-- **[El riesgo país vuelve a superar los 1.000 puntos y caen los bonos - Mi 8](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHJ1RFFsWEZCWThlNVVmaUhPeEd1RVo2S1BjNDVfcEEyZ1FlNTIxMjg2WEVBNHB5U1JhcHQwYnVJUkhQMVI2RWFYc2FjR3JTbDlyR1JlYXZrUTY4N2VjYVdwUUQxYWVfN1l5eWZfeXZqQzluclN5YVdMczg4bmswcWY0MVIwb21XZlc2eG13?oc=5)** — Mi 8 - Mar del Plata (+4 medios)
-- **[El riesgo país volvió a superar los 1.000 puntos y llegó a 1.016](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0xJSUgtUnJYNkkzQ0tWa2hlTlh4N1ZtZDlKcjFISjVUbFpqS0pzeXZlQkk3bktiaEpWOGo3TDg4enY5eTZhTmRBUXBHT2FWT25oaFRqWVR1c1pRdi1mWGR0R3RTS0VMckNCc1dTTzE2X183Z21xNlJsbWdtYm1EOTRST3oxczZKS1BqU0hnM0RzcWNvaVAyYzJINnZfSmY5dUFVc21NMUprVGNXSHc?oc=5)** — Diario Nuevo Día (+3 medios)
 - **[Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports](https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology)** — The Wall Street Journal — Tech (+1 medios)
 - **[En el arranque de diciembre el riesgo país supera los 1.000 puntos y el dólar sube a $ 1.640](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUnV0ZjVBUzNyclNZNG4wek1UTzkwRWJJODlLb1pXSi03VmNCOUpQV09XY0RudGlOYmkyVXlrZnN2RHJIT0ViNUxjd0YyaVRzZFhqMDhWR0tTVGM5cGtPVks3MHFyUDQyTklZSjZGOHlVWkJTclcxLTMydUluTnVQeEV4YzlubmlHT1d3V3UyZ3RpUW9VczJaRmdDVXhJWlFUeklNekdVNTdFektzWTduM2RVSmI5X2p5SVJjeVFYWjV4dkgwanQwRWxEeXB0Z0lNOF9paVIzNFE4X2ozV21sdQ?oc=5)** — Diario Digital Conclusión (+2 medios)
 - **[El riesgo país supera los 1.000 puntos tras una nueva caída de los bonos en los mercados](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVE9XUGM4MGJySGFfZ2s4ZUtkWjFnXzBBeVNtcGpObVM0SHFtNzJRcU54SDZXWjVhRF81aTk4RUZGVjNVZUdzdFpwck1CRHRHdnhNYjNsdGhPM01fdzUxUzVXVmFHN3dOSk1XbzJ0bGpvZnRwZktqNk81TV9oQWJKbVMxd3dGbjVQU1hobUtzdGJhUlZ2Sjg4MFdWQzAyXzFuVWIzU0RkY01UclhRdnBOT0QzcFJNY0pELURGUGR6SW5GQmY5dW5oSTRaTDczOVE?oc=5)** — Mirador Provincial (+2 medios)
 - **[El riesgo país salta otra vez y supera los 1000 puntos](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZDBqaXU4cG1SUjVjSWFUbW9BUTVkbDlkQkxPYUswdzJxZENKQkVLb25IY3hXT3U3THNCVVdwY0ZPMzRXSkpDWW1wdE5VNTBoVkJEUFpkUmtDSEU4N1NpeXRqaGhqWUpQSkVCWWtnRUg4ZkU0Q2hPcDZuQWhCWHRaVU1ZZmw?oc=5)** — Radio del Plata (+2 medios)
+- **[El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNjVSRVhBMHZQeFZOVzBJdDZkUmVqeE54aDFOaGxEY2hvZVE0ZHhHZ21sZFprQS10bFRLUmd6dGpYUU9VMm01VURBTzBLYlFKOXByRlJBeTRYVWZFYTVDWWJVWUVnZWxTUGduLTNJWlVYYXJwTGJPTXlkSnNNV2VPZk1vUGhLNHowXzVvb3VLWEUydzlycFFTY0NDNXNQRno2THkzeG5qZWduWVRRYUVPRWVSdDdYc3gzaEhzeUhjdDduU3Q3T0xXYmtJcEpwZENT0gHrAUFVX3lxTE54bnNYOXp5aWNwcjNYTnQzNnNhTFlZR19NNUxTb1dVTXFBanNuM3BrcjBpcWM0aHRtUGlvTW13c0xmRkN2VTZ0eU9NOFJGcm15UHRvb01YT0V0Vkk5ZXUxOEI2SF9YX3ZRYXFOWFNPTGdneWRNbExXRnB4bm41bXpUUTRnUjUxUC1jTFlZZWZTeFdxLVduYnBCUUdwUXl1eWlnSUlQNEI1a1BhWEZVSVFMblNsMmxKOXg5UmdaWElXMjlGV3dUeVpzbWhFeFpzYzBxUkdwbXZhLUdwcXB0QmZvSWFyYVpiZTBLekk?oc=5)** — Infobae (+2 medios)
 - **[South Africa Central Bank Chief Flags Potential Upgrade Gains](https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains)** — Bloomberg — Economics (+1 medios)
 - **[The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs](https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_Technology)** — The Wall Street Journal — Tech (+1 medios)
 - **[Opinion | The Key Question of the Nvidia Scandal](https://www.wsj.com/opinion/the-key-question-of-the-nvidia-scandal-f1d88af5?mod=rss_Technology)** — The Wall Street Journal — Tech (+1 medios)
-- **[Ford to end car production in Germany after nearly a century](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5)** — Reuters — Business &amp; Markets (+1 medios)
 - **[Analistas sector privado suben pronóstico inflación de México en 2026; mejoran crecimiento PIB: encuesta Banxi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjEwdGp0eHNLck9pWXdpRHZGZTlpTXBkQ3lXbVN1NFFSaGVmSUJxWFlJTGg3RDMyWmJiYmJXTWg1THFtOUxsbjNuRUY3ZXBoeVdiVDMwU3dNaXo5U2NhWVNreXhHdW1aTUFOWENpN0VER2xVY0lVWmpMNkhEWlNhcGNrcHN5MXFmNndQWW0za9IBjwFBVV95cUxQSlhtXzVMUml5UVp0aVpwc2pLellnUzlfWjhVV3Rya29VaUN0NWVhY2dvV0xaZDVaZnY2SkE3Y0xwRzRqY1lNSFEzMXNqYmdScTV5aXNxTGRVZUluUlBwS1VHeFZHOHlaaUtsVzIxVFpwMWVOTi1HekVVUTdYX1NidHlyVUdjNVAzRHpYeW0yTQ?oc=5)** — Milenio (+1 medios)
+- **[Anthropic Finds Encryption Flaws Though No Immediate Threat](https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems)** — Bloomberg — Technology (+1 medios)
 ## Mi radar
 
 ### Dólar y Reserva Federal (11)
@@ -25,7 +32,7 @@
 - [Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike](https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike) — Bloomberg — Economics
 - [The Fed Could Spoil a Surprisingly Decent Year for Stocks](https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main) — The Wall Street Journal — Markets
 
-### Petróleo (Brent / WTI) (13)
+### Petróleo (Brent / WTI) (12)
 - [Iraq denies intention to suspend OPEC membership](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0NBVnpFTVBXS19fN2x5RDFPRDM1NnMyNC1YeGtUaTJTR3lNVUh0aV9ldVlBcmhEc2k2WUxpbTRkY1F0NEpIWlRNbUZ3ajFybDc4X3JiMWF6aDF1LXRqanM2bWV0aVI1WXNmTlRqalFraXh3bmJpQzNzWmQ4VEI5OEhGajY5UjQ4Qm15N1k0MjE2ejhaQ18zRQ?oc=5) — Arab News
 - [Iraq Asks Oil Majors For More Despite OPEC Fight](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html) — OilPrice.com
 - [Opec is not breaking up, says Saudi energy minister after reports of Iraq leaving](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGd5ZzAyLWg2V045aTdUU29MbVpQbXRzOVlZaVFlbVIwamtDS01xRld6RzR6bldfb2dnekFZWmZQSjFpNDNTdUJaV3ptd3hpWTJfcHo0d1lGblJ0TmlSYmw1dWY4bWZmaGpxX2ZvQmFhZnk0R3lGMTFtZFpXdnFYRzNfbEhhV0Zxd0NJQ1B0bG1ROE81UUNvWFYtbE9YYTMxQVNwYmZqalVsN2xZU2N4bzRxQnV4THRCV0o2RC1kbnRKUk9Ob1FHR2RJc010OHRhODJuTndIOA?oc=5) — The National
@@ -36,19 +43,19 @@
 - [Inside Rio Tinto’s big bet on lithium](https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1) — Financial Times — Markets
 - [Cornish Lithium taps Lilac Solutions’ extraction technology for UK project](https://www.mining.com/cornish-lithium-taps-lilac-solutions-extraction-technology-for-uk-project/) — MINING.COM
 
-### Soja, trigo y maíz (28)
+### Soja, trigo y maíz (30)
 - [Argentina vendió casi cuatro veces más trigo al exterior que hace un año](https://news.google.com/rss/articles/CBMipgFBVV95cUxONC1PWXkweVNueVFJSFBzNnJTOHJPSi1DU3I5WkhaSWoydmIxcFZsM2tDYzh1T3VLZnloZzBSS1plUEEtX3VxR1hYbXlXQ01EVEYzMW95MlVrTFhkZTdiblh5YWdIY0JFcTY1WW9kRUI4TExlSUZhYVBLSEVveW9SZGRudzQ3dVp0eS10SWNFcHBCbDdOSHRRTnI1dHFCd09YMFNkUW9n0gGmAUFVX3lxTE40LU9ZeTB5U255UUlIUHM2clM4ck9KLUNTcjlaSFpJajJ2YjFwVmwza0NjOHVPdUtmeWhnMFJLWmVQQS1fdXFHWFhteVdDTURURjMxb3kyVWtMWGRlN2JuWHlhZ0hjQkVxNjVZb2RFQjhMTGVJRmFhUEtIRW95b1JkZG53NDd1WnR5LXRJY0VwcEJsN05IdFFOcjV0cUJ3T1gwU2RRb2c?oc=5) — Elonce.com
+- [Sugar, wheat lead declines in agricultural commodities in November](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU3WnV3b01iOUJCRXE4dUZ1WnZwSlp0ZGI1WXRtMkdteUQ2SEtVaTI0Nlp4V01ITFFlV1doMHlLZFlEbkQtUFNSalpQWUFIMjBQR1EzZGh6djFnNzdGSWpBbGE1VnZyb2FKM19FdkROT1BybmRScG4wMzFsQUUteHk5akdrQU5SRk0yOU1pX0hpOUhQeUN3d1F1QVNDUGRDbDJFNV8wODNXR3VUR29BS3hwbmhkVF9HLTlDb1lpSlBmbzlUMzlHSTlWX0wtNUFKckpr0gHiAUFVX3lxTFBXZGZRaXhPZldBYmhrOGZFa2k1OHh6SU9tVHZ1VUUxOGVmMGlKWmdZSkgtcUFxMWNobzVhcXRBTFpOQldnT1k2dEw5Z2VjQk1kcTNhUTRzNC03R1A4M1NsTmRCYlFkb2NDcFVWcnB4UnRoRllLdU5vYTI4WjRtbUhOVjg5M0NGZU03aTN3TllYR2ljbXJSSnp0dHdiUEtaa2lqZDZFNzNzZVJna1k1U1pYQ2lYZ2V5VE1BYXI3TWN5UWdnbHlvNk9kUEFWamNBQmlkclM4N2pLREJCd3pzQW50cVE?oc=5) — Valor International
 - [How Corn, Soybean, and Wheat Farmers Stayed Profitable in Lean Years](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkdydFIzaE0zd2NqaUFiaFpiUUJEUFowRmVYVnhaajZla1RfSHhWM0xCWWNVcVVNajVaYnBkV3lTc3djdU9yQ2x4bnE0UmxLcjh5NEV6RWdnMzFSclg1RXlJS2tBUUhLbTVGaWxOaGk3WlNhdFFULTVXQzhQeWoxRk1Wd2hrR0Npa2Y3RzJTdHVycHM3SkdfX0RUb3NFVXRTM1ZLcVNURVJ6LVJkakZ1NA?oc=5) — Successful Farming
 - [El Gobierno nacional fijó los nuevos precios del bioetanol de caña de azúcar y maíz para diciembre](https://news.google.com/rss/articles/CBMizwFBVV95cUxNS3JNYjJhNHk4ZE9BTjIyRS1QSE1BX0tuREhxUDExY085VzZBTDlHZVVwSVdkTFotQ1NXX0l0djZTQm1ydFFpanJmV3BSS2F3MEdkOFVHcDg3WFpMMG56RTBueFFtNDVGTzU0eHI0bEM0a2Y2eFcxYVpkYS16N2RtNVVHUWtYMENfc1B4Z1U5N0M5cHlWV1haN2RMNDgzTEFsUkJ4MFdRVnVGNHBXcVN5Q0Ywa2djUUV0NF92M0tkYVk4a092R29XOVBjSldGRWPSAdQBQVVfeXFMUFJZQlNybU9qSTJmLTRXN01kYW02TXZ2T1hoTFcwU2owQXBKQWR3SU8yLUM2WWR2d2ZPMUlnd2E2ZnRmemVTVWtfSlU3SUIzQzZZd1pyWVFlVUM0a0Q1N1IyME8wVUVDVzBvNk5iaFZUOWxuOVBGS2FDbG53VVpORm14Nlg4SW96cjMwTU1hRVQ0UlE4aTBMdEJwbFdrVTZPYm1FaHBSSUhheVBiYVJ3NTc0bnJOczBNeWRsNllWY09mT2NpQ3RiSlNiVTQzWVVkUzlUd1o?oc=5) — La Gaceta
 - [Are Corn and Soybean Futures Finding a Floor After 12 Weeks of ‘Relentless’ Selling?](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1UX3I1aTVjeGY5R1dOcDVDNWpZZ29Za0dMdml3WkFGZU4xQ3pDOXp0bmIwZjVrWTlUYU1fVXE2OFFMekN4QUs3R29MZDdwZEdIZGg1X3J2SDRVMUhvWWdCQ2FHbm5zdWdGUkxBRkZSUi1OWV9wUVlmVWVyckdYRFNzTEdITllTZ2xPTGRyY0JhcWNqeVF0aDEyRnR2WUJYNFNmaEs1MFJyUDhXdHBaVnVqSUVqT0pwVHc?oc=5) — Successful Farming
-- [Global wheat market competition intensifies as new crops from Australia and Argentina become available](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHFVWV9rRDQ5cEFIOEpudDRnZEdiU1N2YmhHVGxuOElqbHZJYlN4N2ZqMlRuRjVQZFdCNTJkclliYWRfWWpDUTh2czc1UUhPWTdWNXZmOEFpNU5VUHFrTUlydnE1M2lCa3l3WVR0WnRjQUhqc3UwMDFqMHJfQTVoQUZjejJyaXNUTVl0d3NmeEMtckxGZnE4WEdJbGhwUk5RLWptMXFBVHR0cTNTWnJrWENtUnRVU3NULXhmVmFMUmpKX1BYZGh4azJjR29ESnR3cGtvYQ?oc=5) — УкрАгроКонсалт
 
 ### China y guerra comercial (3)
 - [Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits.](https://www.wsj.com/world/china/beijing-thinks-it-has-trump-handled-its-about-to-learn-his-limits-cf3daeeb?mod=rss_worldnews) — The Wall Street Journal — World
 - [Trump is making his tariff wall impossible to dismantle](https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f) — Financial Times
 - [Law firm that beat Trump&#39;s &#39;liberation day&#39; tariffs weighs suit against new proposed duties](https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html) — CNBC — Top News
 
-### IA y semiconductores (70)
+### IA y semiconductores (69)
 - [Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports](https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology) — The Wall Street Journal — Tech
 - [The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs](https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_Technology) — The Wall Street Journal — Tech
 - [Opinion | The Key Question of the Nvidia Scandal](https://www.wsj.com/opinion/the-key-question-of-the-nvidia-scandal-f1d88af5?mod=rss_Technology) — The Wall Street Journal — Tech
@@ -59,7 +66,7 @@
 
 # Panorama geográfico
 
-## 🌐 Internacional (84)
+## 🌐 Internacional (86)
 
 ### Organismos multilaterales (FMI, Banco Mundial, OCDE, OMC, BPI)
 - [IMF Staff Concludes Visit to Uzbekistan](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEs1akpRQU9zMElnOXpjeWVWUTdjTFhPRTZaYmwwc2phajJGVmltS0F1YW1faVhaY1VhQjFhOVZEbGVlTE5yWUdvTFpUd2dyZ1VPTnlhQ2c2SzhEZVNNMS15WEItS05LMjlwVVBHdUNtNU5aNHZ5ajFmMVBWQUJZZU9YSHFQYWRqN2JFdEFQbDJEZWdaVngw?oc=5) — *FMI — noticias*
@@ -99,7 +106,7 @@
 - [Lagarde Is Set to Be Named WEF Chief After Leaving the ECB](https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting) — *Bloomberg — Economics*
 - [Sara Brenner to take over as acting FDA commissioner, RFK Jr. says](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGNKOWFPSFotVGNpQ0pSZ3ZUSjFWNnZzNVFRMnFOUmFpaHJsTEJCV24tcEJHNjNBdHVTamZJRURsTUNxWFZDN1dRNlVPRVdwdXl3b3N4RnpOX2M2NzgwMjltLWVHbUx2NXhaRmwtUnJMbUF2UV9qM2pZQVdxcGs3d2I3Z3dBYkI5T21MZ3FiX0lEWlJYQ1h3TU9wYy00UGFSRVZfajEwTWxKS3VVZW82Ny1DNlcyWkozM3EwbWNDT25rWkVD?oc=5) — *Reuters — Business &amp; Markets*
 
-## 🇪🇺 Europa (209)
+## 🇪🇺 Europa (211)
 
 ### Zona euro y BCE
 - [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) — *Banco Central Europeo — comunicados*
@@ -120,7 +127,6 @@
 
 ### Alemania
 - [Today: Ford baut bald keine Autos mehr in Deutschland | Blackrocks Anlagestrategie für 2027](https://www.handelsblatt.com/audio/today/podcast-handelsblatt-today-ford-baut-bald-keine-autos-mehr-in-deutschland-blackrocks-anlagestrategie-fuer-2027/100274221.html) — *Handelsblatt*
-- [Ford to end car production in Germany after nearly a century](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5) — *Reuters — Business &amp; Markets*
 - [La crisis de vivienda en España tiene algo distinto respecto a la de Alemania, Francia o Italia que alarma a los expertos: el precio de los inmuebles podría subir un 30% más hasta 2030](https://news.google.com/rss/articles/CBMiywJBVV95cUxOMS04aU1nbEZKS09jN21ZRGRFX0thTl9fVDBZUGNPTlBnZmcxdEpIaDNqQlR5cTllU2tsbl9HbG5CaFRlU1FWSGVpSUpITmVkOGxZb0cyNC1fN1FzVmVhcU9zTEpJMWJNM1FjYU5QTkxLWHdVSURyUnJTUi0zSXFjNnRiUkhSMmdRa1EwMkFGQkVIV1o5SUo4bG04U0dJOThwQlZ4TVlmNzU0aHpZQ2VUOTZLdWp4MkVxbk5jOU1Yb0paS0JON3RjR0hsNDR4ZGpPV24zVFc0bWxESjEzQ0pBNUpkclRCbW9JN1dMLVRzR1hHdUQ1MkRxTk5DRGpkeFBjXzc0eDJKRXhhWnNINkZoUkNzZ0JBR1plSzh1NE5yMTNuTGtDQ3ZmM3RDUTZ1OUp6Ukc4dXFqcHI4czJMTDBmVnVxaXUyUTRnVzBn0gG2AkFVX3lxTE5pdGJZZUhacGNsZ0R4OS13bDBPaklPY21JMTdkRUlrVlhLTjVkTTN0TzRCbmpIODZQdWxQOERMWnN0R3FZUmJJMVp5dXBqbTZiVVE0emtfZGlnZVhzRkdudFNzeGZtMTB6UlBXdHRqOVF2WXV4ckhiOWc5LTl2Q2Q3Z0NudHQ2RjdSWk5CYkc4LWJ5Xy1qOTZOSzNvb3UzakFYMkZpcXFMS2pUTlhFaUtUNU9DMjZjdEwzTGRHaWpFQ3dwRWtra2FCenY1WmdJalhCTDVTTmw1NWxBendyMmZTR2VXOXQ3b1VzeTJOOUpNcWxrVmdURkVXZmR5T2V4bnNiR3Q4WXdPV2tNb0o1YU9oX3oyRjFYdkd3eHpoTl8zS0NZM29NMWpIbnJFZXVNWXZOVlRVNXc?oc=5) — *elEconomista.es*
 - [Relationship at Heart of Postwar Europe Is Being Tested Like Never Before](https://www.wsj.com/world/europe/the-relationship-at-the-heart-of-europe-is-being-tested-like-never-before-9c281fe8?mod=rss_worldnews) — *The Wall Street Journal — World*
 - [Dax aktuell: Dax schließt im Plus – MDax-Aktie steigt um fast zwölf Prozent](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html) — *Handelsblatt*
@@ -129,6 +135,7 @@
 - [Ford to end German car production after 100-year history](https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1) — *Financial Times*
 
 ### Francia
+- [France opposes extending &#39;Made in Europe&#39; car scheme to Japan, South Korea](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVZrOXIwUHg3d3pNMS0wYV9waEtyY09VTWduT3dTZjNPQUh4ekFtWjFOUnNUNExvSEdVQjNlM25OMGNPMGVfNWRCOFQ5WFluSVNJNG5GblNDQlVTY2lBMEtuRzhfcVU3eVkwdjExVmxRVE1KekV3MGt5aVRrSzUyNUJBUms4SEQ3MEY4WUtCeWNQelpDeV9ncFI5RXpPUVpjbHByS1VraURJUFJodGVPZXF3T21kYkE?oc=5) — *Nikkei Asia*
 - [La crisis del fuel se ceba con las ‘low cost’ y acelera la integración del sector aéreo en Europa](https://cincodias.elpais.com/companias/2026-12-01/la-crisis-del-fuel-se-ceba-con-las-low-cost-y-acelera-la-integracion-del-sector-aereo-en-europa.html) — *El País — Economía*
 
 ### España
@@ -157,13 +164,13 @@
 - [US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount](https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains) — *Bloomberg — Markets*
 - [Dólar: un gurú de Wall Street advirtió sobre el riesgo de una crisis cambiaria en Argentina](https://www.ambito.com/economia/dolar-un-guru-wall-street-advirtio-el-riesgo-una-crisis-cambiaria-argentina-n6351185) — *Ámbito Financiero*
 - [Riesgo país supera los 1000 puntos y acciones argentinas rebotan en Wall Street](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczZtTndzaHVXeThZWFg3R1FjSkFVOEluVjN1eDBEOV9sTWJGajAzRC0zbERtWHN1a1BkRHU0Qk9fV0JBUjFQNnE5SW9iRzhhcmdSRE5jdGVpOE5BYjE1UlNxRmJRa0Q4VXRIUkFFSklqY2VqTWdLUFFYbDd0dVpaRTkwcDdzU1FOVVQtRWlzZXRhY1JDcmczVzZYbjMyV1d3M0IxRHZtMGtWMXVOanBtNkZrR2hzdw?oc=5) — *Rosario Finanzas*
-- [El riesgo país superó los 1.000 puntos tras la caída de los bonos argentinos en Wall Street](https://news.google.com/rss/articles/CBMiugFBVV95cUxORWkwRGlDOVNBV0ZHT0pVem0taERWWklBYkJKWXBvNVBQOV9VNWRLVDdlaW80R3pfUG1CcnJPcmFnbURkd040SGZIVnJxZllMZENNeS1ZdFNvSWRfczVhckMtOHJCSXR3YUhEWmgwcnRiMGJlMlBWYXhxSF9STkw4ZEJFT1R2UW9HV0M1NjZVN1J2YlVYcWZPSzlIQjFpdUY3RmZBRWxfbXc4bzdhQ1YtNmhfX05wakdEeXfSAcIBQVVfeXFMTWtoT1hSUzhsaVRYN3l5WU1zWFhJMVp0bmJkYjhlUWJTVk1LYXVKcEpuZjc0dlBZWmpSalpEWGptVFBCYVdxT0lTU2w0UVNJTy1nbmUxOWFBRHI0eTBzTnhwTVZneHktLXdlLUR2WC1MSnZJQlhmZXFZMEwySTFyWktKOXI0YVdZV3BfY2wtYVAwSXNaWTNOMVFVZmlnc0Vhc09tOGpVVTl3OG5lM2dxSWlwTURzVWxuam5JaXNZbWFpdkE?oc=5) — *Diario Río Negro*
 - [The Fed Could Spoil a Surprisingly Decent Year for Stocks](https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike](https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike) — *Bloomberg — Economics*
 
 ### EE. UU. — Casa Blanca, Congreso y Tesoro
 - [Treasury Yields Rise; 10-Year Touches 5% Again](https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [BlackRock Says Lofty Treasury Yields to Limit Further Losses](https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses) — *Bloomberg — Markets*
+- [Trump Administration Issues Blunt Warning About China Commercial Ties](https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews) — *The Wall Street Journal — World*
 
 ### Canadá
 - [Carney Warns AI Security Risk Will Grow After Canada Cyberattack](https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach) — *Bloomberg — Technology*
@@ -173,31 +180,33 @@
 - [Analistas sector privado suben pronóstico inflación de México en 2026; mejoran crecimiento PIB: encuesta Banxi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjEwdGp0eHNLck9pWXdpRHZGZTlpTXBkQ3lXbVN1NFFSaGVmSUJxWFlJTGg3RDMyWmJiYmJXTWg1THFtOUxsbjNuRUY3ZXBoeVdiVDMwU3dNaXo5U2NhWVNreXhHdW1aTUFOWENpN0VER2xVY0lVWmpMNkhEWlNhcGNrcHN5MXFmNndQWW0za9IBjwFBVV95cUxQSlhtXzVMUml5UVp0aVpwc2pLellnUzlfWjhVV3Rya29VaUN0NWVhY2dvV0xaZDVaZnY2SkE3Y0xwRzRqY1lNSFEzMXNqYmdScTV5aXNxTGRVZUluUlBwS1VHeFZHOHlaaUtsVzIxVFpwMWVOTi1HekVVUTdYX1NidHlyVUdjNVAzRHpYeW0yTQ?oc=5) — *Milenio*
 - [Costa Rica, México y Colombia: energía 0,9% vs OCDE 17,4%](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdEdzbldFTzdmMklhLVFKeVlVRHYwUlFkcnZqbzhZTnVLT1hjcnRwdDZJQnVRbTNjbHNrWFNfcUdqQ3ZUdm5pX1Nfa3BfeVBsU0RjSGZJLXN1aldiUHdXcjJzVVpDTGIzdkFhczFMVHl1LWVrTlhQMHFaRXVlOEFsTVU1dXVQekZmbHc?oc=5) — *El Ecosistema Startup*
 - [Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja](https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXdKdnNoODdJTkVubG9FakxBbXJfcXIwdlJoNjdjWXdpak1tZjlxYWMzWk1sMXNubDVSeWFfbGh0ZjZLcVBRTjJIcDRvaGt5eV8zNFExa0o4Y3dVM1lnRmhzcHpvbmVWMVlwZXdfRW1jLU10cjBUTk5PS0JXSjJCU09RdmJyRFVhbEhsRFV6Qjc3YnBUcUtjVWZKQ0VNYmZrem5wN0c3NjVnOFhfLWpwVnQ0T05uTzY0LWZtQy1LYjVhOFZZWWtPRWVyNmhVUzYzaWxBaDg2V1M5aEXSAe8BQVVfeXFMT0R3ekJZeGJwbFplLTVhSnNvUXI5Z1A2ODU5V3BpcXJzU2Q1NkJLQ2VDMmQ5eTFpSjVVNmlMMDdBaDJtdGJKeVNHVEQ1UHVlX3RoVWloMF9hUVZ0d2ZzRHJaU05BeUo3Rk1lV2hwYUtZNU45RjFmb1NUY29oTWZZY3hJaXhZZm51N1ZZaGIxd295dW4yaE4xZnFWdjJVaFAwTUx2TmpnTF90Y0RSRHBLTjlrU05QNDItVEV5STZTa3JQbGJ0RWpGcGlfZDIzSEZqZWxBNlVYeFp6STlJOG1NUkVmQUxBbFJpSUFPT00ySms?oc=5) — *Bloomberg Línea*
-- [Analistas elevan a 1.9% el pronóstico de crecimiento de México para 2026](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzhaSkZlRGlVMXZUaXkzcW4zQkN1NDBNbERVVXRJZUx1NTVJX2lpS3ExbHU4bTU0M1ZOMm5XNzR5c1hDNFNaLWI1VG9OeWJuRGQ3UEo2MnBzaGhIeHNjOEN5VC1mSGZYazNCZGxPSlZFRHRoN3QzMkVmWFh6R0RPQTFVbk94WUttOXlxZ2x0enJrMk9zdVMzSlppU1VOaGRnWlJv?oc=5) — *Alto Nivel*
-- [Debilidad del peso y empleo en Estados Unidos impulsan remesas récord a México para un octubre](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEIwM1JEM3UtOFBHOTI2dEpINDNpci1HcloybFVCMnRBZ1VYc2Z4QXV4OXp4c3dlb0VyWGROZUh5dTlQYVpPV0Z3V3VrRDlrT0tOTjlzWEFOWFZWdVFNMXhDVkxUQ1pJd0hENV9DMGpPSVBUZnZIUVd3alF4TjVuTGhxcEFiUm5TaTlNWnpiSEpSVXNxVzdTaXRnUVVWSVZRZmNZX09vREVGRXVCUEpycnJjcmw5enJYUGJaQ3Vra2dlQQ?oc=5) — *Alto Nivel*
 - [Remesas a México trepan en octubre: Banxico](https://news.google.com/rss/articles/CBMic0FVX3lxTE1QcHVSZHpPZlM0bG4xMklwM0Y2SXdocHhlX2dYQjd4NktyUlZfbEhHMWlxWHZ1ak52bXoyNmM5OXdTWDJGX0tXbUNmWWk3NlVkTEVnVzN1OVZxbWNGenl5NzFCemRwT2lGNWdFQWRTWHJERlk?oc=5) — *Forbes México*
 - [México es de los países del orbe con menos alza en combustibles: Sheinbaum](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta0xJTkRXS1hpLVdPN1FKcGxQZEFLZWFZTHFBR1gwc1hibUNPUjE1cTMxV3Y2d09hZ3Y1eDJTZElNMTBiQmx4REszWmM1QUZWSnlfUHgzcENfN3dNZ3BNOEdIcWV3Zw?oc=5) — *La Jornada*
 - [Sector privado eleva previsión de inflación para México en 2026 y mejora expectativa de crecimiento económico](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVRhZFZBVXFMSUh2U1JrejdGTzBIQmt5Q0pvSFNxMU1rMVdIVFhfdnh0RkxiU3JKRzg2a0pFNm8xMlc3QkRjTl94NmNxV1hlM0R2T3U3YWg5QnkwSFVjbWR6TmdDU2J4bTNtdFlnaEpOamhtN1kySGxFR3Q4TmpSaUhoLThybXRtbG1ydHdOVG5ISmhrMG9kT3JyeENGN0lWeFpTNXctOEo5ZG9wT0kzOGJGc0NCQzFvUllHNUlKYWdFNDJtR3YybDBtdlQ?oc=5) — *Forbes México*
+- [Logística en México: La nueva columna vertebral de la economía mexicana](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSG10UXRxQUlyRGwtRTZBZFVudXBLYVk0SUlNLXRFQTNxcEhkMWJKUWZoaU82YnpkLXBWcVVBNDRuMlgwWUFRMXVjaDNuQU41OHV4MFJuUjd4Y0RST2lNczBteEdCV1pRY09Kak5pZ3pfeDQxcEhYQ0Z6Qlp0NGUxVGs3SGs1RS00eTM0c1A1eDE2dlV4MUdTb3pBRDIySTExaWhKcWlxdw?oc=5) — *Líder Empresarial*
 
 ### Brasil
-- [Economía.- Brasil y Venezuela valorarán la deuda pendiente con miras a acuerdos en energía e hidrocarburos](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPczVIZzZ2RWhEeTZhOElLVXpHTGk0c0tXd2Y3bXFRczJRZHhZSG1DRFN3M2xNby1vLWNVVjV0UzVXODFReFk5VGdPNVFycmRYdEhMSzdDaFNNRURCTzhBOUlJRmJlcW5vcndKTU9NV1ZPZ2xxRnFzZTlFRGs1MmI5LWVUdlZSMnAtVlFXN3FQTm5zdVRRRWRSRVkwY05ubEk1UGxFZUw0d3ZuU1l3UDdDZ1hvMmk2amUxSy1iVHpQd0V0cEtUQkpGaTA2SUs5SWxuTE5pMnZIZzFmbTVzLTlyUHNZWVpuenIzU2RV?oc=5) — *notiecuador*
 - [Presidente do conselho da Febraban defende recuperar grau de investimento como meta do Lula 4](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-conselho-da-febraban-defende-recuperar-grau-de-investimento-como-meta-do-lula-4.shtml) — *Folha de S.Paulo — Mercado*
+- [Lula’s Finance Chief Woos Markets With Fiscal Discipline Pledge](https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge) — *Bloomberg — Economics*
+- [Lula da Silva analiza un nuevo paquete de ajuste fiscal para contener el crecimiento de la deuda pública](https://www.ambito.com/economia/lula-da-silva-analiza-un-nuevo-paquete-ajuste-fiscal-contener-el-crecimiento-la-deuda-publica-n6351083) — *Ámbito Financiero*
 
 ### Argentina
 - [Riesgo país de Argentina retoma complejo nivel superior a los 1.000 puntos básicos](https://news.google.com/rss/articles/CBMid0FVX3lxTFA4eFBtakJiYnNTMURyR05yNjg0Y3dtVVIzZmRSRGg0Rlc3dUQyY2owdDI4ZXR0VVZQeE9jcVpoQl9tSVVPN0NHWVhUQVZuU05IcUhUQjVvQUVxMzRWVDdMYllmTk5wMHc5a0xQSXdWUW5ORDFaZW5v?oc=5) — *TradingView*
 - [Argentina vendió casi cuatro veces más trigo al exterior que hace un año](https://news.google.com/rss/articles/CBMipgFBVV95cUxONC1PWXkweVNueVFJSFBzNnJTOHJPSi1DU3I5WkhaSWoydmIxcFZsM2tDYzh1T3VLZnloZzBSS1plUEEtX3VxR1hYbXlXQ01EVEYzMW95MlVrTFhkZTdiblh5YWdIY0JFcTY1WW9kRUI4TExlSUZhYVBLSEVveW9SZGRudzQ3dVp0eS10SWNFcHBCbDdOSHRRTnI1dHFCd09YMFNkUW9n0gGmAUFVX3lxTE40LU9ZeTB5U255UUlIUHM2clM4ck9KLUNTcjlaSFpJajJ2YjFwVmwza0NjOHVPdUtmeWhnMFJLWmVQQS1fdXFHWFhteVdDTURURjMxb3kyVWtMWGRlN2JuWHlhZ0hjQkVxNjVZb2RFQjhMTGVJRmFhUEtIRW95b1JkZG53NDd1WnR5LXRJY0VwcEJsN05IdFFOcjV0cUJ3T1gwU2RRb2c?oc=5) — *Elonce.com*
+- [La Unión Europea confirmó dos nuevas inversiones en la Argentina](https://www.ambito.com/economia/la-union-europea-confirmo-dos-nuevas-inversiones-la-argentina-n6351315) — *Ámbito Financiero*
 
 ### Chile, Perú, Colombia y región andina
-- [Riesgo país de Ecuador cae a 587 puntos tras elecciones seccionales de 2026](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHdRd0ZQWl9hbzZTSjY2QUlpZjNwTVRDRjdxZFZzRmwyQzVmdGQ0eVVwNGZUaDFxbUI0RmpaZlktdnlqek9XdHkwSGM5MFdoU21BaW1DRENXMzZLUktiQ0VLOTRzbG5HbWRWc2dyd0xPZ1ozLUpHbWV6RC1DNzV4eml1S2ZmUGRCY292LTNmdEo0R09yRGdrcmt0dk94cnM3RTNRcU1OUE1qMVcta0RFTHlIbGJZNmo4OFpLNWs1dGdBWTlfVWdXNQ?oc=5) — *Diario La Hora*
-- [Mientras Chile enfrenta la recesión, Perú identifica oportunidades para fortalecer su economía](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDJNYmFSZUUyMzdLOU93NkN1Qk5kQmNqM25ENi01cVF5b0lhcUIyd2pNRExQOExUcTNqLXBSaThLWTZLSFVDSHg4OUhjRjRkb0tDbkstdW9fazItUUs0Q1NZNzBqLXlTUThLSzMxdkEtWTlOYlZOdV9fNUNTYWFfemxhejdibnZxTXBr?oc=5) — *MasContainer*
 - [Peru Inflation Surges to Three-Year High, Tops All Forecasts](https://www.bloomberg.com/news/articles/2026-12-01/peru-inflation-surges-to-three-year-high-topping-all-forecasts) — *Bloomberg — Economics*
 - [Colombia’s oil and gas revival faces stiff competition](https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1) — *Financial Times — Markets*
+
+### Centroamérica y Caribe
+- [Bitcoin investor’s Caribbean enclave to gain sweeping powers](https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1) — *Financial Times — Markets*
 
 ### Otras noticias
 - [Health Care Roundup: Market Talk](https://www.wsj.com/business/health-care-roundup-market-talk-55ce3fa7?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [America’s new chip controls will hit China’s AI industry hard](https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard) — *The Economist — Business*
 
-## 🌏 Asia-Pacífico (154)
+## 🌏 Asia-Pacífico (155)
 
 ### China
 - [North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit](https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html) — *CNBC — Top News*
@@ -223,9 +232,11 @@
 - [Stronger rupee aids Indian bonds amid fears of larger RBI rate hike](https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms) — *The Economic Times (India) — Markets*
 - [Singapore Airlines to inject up to $936 million into Air India to maintain stake](https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms) — *The Economic Times (India) — Markets*
 - [Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms) — *The Economic Times (India) — Markets*
+- [Indian farmers find relief with heat-resistant seeds as El Nino intensifies](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm5Qby1TQnNXd245UGJIdG5Lbk9xUUlWbXdqcDRLLUwzVWJvTDFzcGEwd2tIX3FuMHFQNlptaVdFbnhvNWxvWXhrdFBKNTl0MExQUUIzN3h0ZXR6Qnp3U1c4eFpBeHJjZWpwQzRtUXlobnZrUGRxbGljbWZDSWVtYzdCanVnM25sMEtJQUpGbWJ1aGRfeTRpR2N6TUlnbUhDc04zT0JILUZvLW1BVGNXVEw1cm5XOVpsemhVSA?oc=5) — *Nikkei Asia*
 - [Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says](https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms) — *The Economic Times (India) — Markets*
 
 ### Corea del Sur
+- [France opposes extending &#39;Made in Europe&#39; car scheme to Japan, South Korea](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVZrOXIwUHg3d3pNMS0wYV9waEtyY09VTWduT3dTZjNPQUh4ekFtWjFOUnNUNExvSEdVQjNlM25OMGNPMGVfNWRCOFQ5WFluSVNJNG5GblNDQlVTY2lBMEtuRzhfcVU3eVkwdjExVmxRVE1KekV3MGt5aVRrSzUyNUJBUms4SEQ3MEY4WUtCeWNQelpDeV9ncFI5RXpPUVpjbHByS1VraURJUFJodGVPZXF3T21kYkE?oc=5) — *Nikkei Asia*
 - [Xi Pledges Stronger Ties With North Korea During Kim Visit](https://www.bloomberg.com/news/videos/2026-12-01/xi-pledges-stronger-ties-with-north-korea-in-kim-visit-video) — *Bloomberg — Markets*
 - [South Korea ready to intervene in market with major boost to $8.1bn fund](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQi03MDhsTDd2eXNHRG81dnphbWp4ZU9kamxPaWxyZ2FJS28wZ21sMnI3cVU3eHBRNHdUckw5TnlDQi1IMjdQa1JaM2VYYjl5bWdpZ0RMSEN2M21MLTVqd1BCOFU2U1NXb2h2cWdnSGs2aXVJUHVpUFJjdTc1MXJ4YWx2b1c1ejF5a2FzaDUzVE04Z29xdVNmTUhWM1NTQXdYNGd1cFU5YTVKN2JDSWYtcUVR?oc=5) — *Nikkei Asia*
 
@@ -235,20 +246,17 @@
 ### Australia y Nueva Zelanda
 - [Mainland Chinese firms boost business, lift sentiment in Hong Kong, Australian survey says](https://www.scmp.com/business/china-business/article/3376421/mainland-chinese-firms-boost-business-lift-sentiment-hong-kong-australian-survey-says) — *South China Morning Post — Business*
 
-### Otras noticias
-- [Macroeconomic and Financial Resilience in Asia-Pacific](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZG1mMzRGT3hxT0c4M3FWM2c0djY2UklrV1pYSjB2UUJ3VzBRVFZCQUdPXzV2Q3ZCNmhIZG4xa3pxTlJzQ0lfcm00RTVTMHlIRl9HQmZLZ1FFZDRTQ2dzYklQWVRURlJaVng3b3ZDa3QtaFpwR1BQX2hLV1NQOE1Yc2RHU0FXWHZSVU9KY1VPODdTb00?oc=5) — *BPI (BIS) — comunicados*
-
-## 🕌 Medio Oriente (47)
+## 🕌 Medio Oriente (48)
 
 ### Países del Golfo (CCG)
 - [Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates](https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html) — *CNBC — Top News*
 - [Opec is not breaking up, says Saudi energy minister after reports of Iraq leaving](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGd5ZzAyLWg2V045aTdUU29MbVpQbXRzOVlZaVFlbVIwamtDS01xRld6RzR6bldfb2dnekFZWmZQSjFpNDNTdUJaV3ptd3hpWTJfcHo0d1lGblJ0TmlSYmw1dWY4bWZmaGpxX2ZvQmFhZnk0R3lGMTFtZFpXdnFYRzNfbEhhV0Zxd0NJQ1B0bG1ROE81UUNvWFYtbE9YYTMxQVNwYmZqalVsN2xZU2N4bzRxQnV4THRCV0o2RC1kbnRKUk9Ob1FHR2RJc010OHRhODJuTndIOA?oc=5) — *The National*
-- [Lebanon and UAE sign agreements to deepen economic and tourism ties](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmhwc0s1Q3BTdGk2UVMxTEJLek5VYTlueE5MTTg1T2hQWkVHdHNPdk9fZ05EcDNYN0ZEQUp3Y24yUXJsSkJDQTIwa2tucWFCNm5icXRHUGlvazdpTkRiTTYwNnhWU1BMTXhiTUNHYjEwdE10ZmhFUXpHTFJELUhBNjEtcE5GRF8tSjVYSkxRQkYzakxtajRURHRxOUdiNHZhQUNYTk1zTkhEXzNwSjdJbElBb25Yak1GUmJGbDV3?oc=5) — *The National*
 - [Saudi Arabia’s Cultural Development Fund signs agreement with Aljazira Capital to establish investment fund](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGJ1ZDRpa3VKbzJMZDlvaGVUckd1VVN1Q0FWWmdPMjFrSnNyYUI1RVBkaU9WcnU0MlZhQ1AxVDZvdGJsVWdqOFJ4ZW95M2w2YVF6NjhDeU91T2xCNmlBcWNqTE5KWTRXb3lyNnpQOGNzanJRemo2eW1kVzdpZl9RSC1QMUI0WGhQUUVkLWlhVnE5X1FtbHhNazZEN3dLYXJnRlpJZ0RWaDh0N05uNy1WSHgtbnRqM0NjeTlFYnRWbGVSSjZrWU5DY2ZuTVdscElzVkJiQks0bWpqVzNzM2lUWS1iUQ?oc=5) — *Arab News*
 - [UAE and Japan deepen energy ties with ADNOC oil storage deals](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOHRsTGhlS0FHaU9wT0theEYyX2RuOW9Kc3I0QU80d1NHQUFfYTFNempNaUlPME1nMTAtNHNVMU9FNV9SOC1MLVZ5dng4UU1HNHEzY2JmWTlPY1cyXzJjbVpIVC0yU0tBMFVXNmcwTm5XMjJ6UjBhNzJndURLX216Wnl6dG9LZVNiTGZ2RVR6QkZFUkxFS0l6U2ZMX0tiN0pqQkdNSjJvajQzY0N0NDgyeNIBwwFBVV95cUxQV0J0Qy12cjkxRDZIcmdpdGlHXzVnbVAzT2pkTkZYdFc2MGZlNlZfTjRuSkFzSGloZ0J4MnJtN0dnMWxTZkVQd3BLNzFIQnNwdXpPZjZ2bUFhZ0JnaU9pNnNXTXg1Y1ZtUUtuR0t1VHBxNFNrZk41ZUV1cEdGZi02WU9MajQ3Ry1DeXhzV1lqazJRUnkzemlkR3hzcHRqZER3S1NvdXp3c05rWkJEbVZNWkQwd3BqeDNXNjE5UGF5MG11aFU?oc=5) — *Gulf News*
 - [Houlihan Investigates Head of Special Situations in Middle East](https://www.bloomberg.com/news/articles/2026-12-01/houlihan-investigates-head-of-special-situations-in-middle-east) — *Bloomberg — Markets*
 - [Arriving in Dubai in 1974, this Indian family is taking UAE-made crisps global](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjlxaFZIM0duRGRlUklJeWNjMmJXS0RaOXBkOWJaa3hzUml0SlVMVlQ2RmpkQmhJMk4wMGtma202RnpiQ0hFend1UjNSR0tWOVdTWFcyQ1hQM0JOLWlnaEJJY01UUHFXdW9MY2JPbEhVNG9IQnJIUVVZbVFqaWpZa1NFc1VEVWhONWN5SlUzS19yd3BUV1doYlY3QnU3Qlg2Sk9wQmNIQ0ZobmdiaFBZSnJQS3N3VnkyZHZyVjhJM0ZtVkJzN0tuVHBn?oc=5) — *The National*
 - [UAE&#39;s Ta&#39;ziz and China&#39;s Shanghai Huayi to explore chemicals co-operation](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWFobFIwazh4elM5S3FJTVBxTkgyMnRNS0dXcGtKRWEyZTA3MTRJdVBXWmI5d3VXTHludXhZWmhRcnptQ2c1TzJYVWJ3QXh6V0dkZFF0bmpHUG1SeVQ1bkk3YlROX2pDX3c1bnJnNGE1OU1QZk5Ea3ZfYUN3NWoyRUhORVQwQjQ0WWt1YU5NTVZDSVNtVU1MUDRrVlowUEp1eHhHZVNrRXQzNnN4bDlGeDVGeTBKbk1LdDFhQkZoYzV6TFBuXzQyQXVR?oc=5) — *The National*
+- [Siemens Energy wins $1.5bn deal to supply Saudi power grid equipment](https://news.google.com/rss/articles/CBMirAFBVV95cUxPallwZUFqMmZON0g2VThGVGJneFhFQW81cWt2bjZTaGE5Uzd0RnNhdG5JbXpvcnd4cHlnZkhFS1pTM0lOdmF1NFkwZDU4aGFXcjhWTXBpVUVfbHJIUFFxRXdoVUpUMWRlSmdHekQ1emxZNmlSNHB3R0t3eS1aZXVtUjN2MjdGVFJIdklyYy1RVHZYSy0tZWUxT3k4STJlR25MdlVrc3h0bjllcmFZ?oc=5) — *Arab News*
 
 ### Israel
 - [Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports](https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology) — *The Wall Street Journal — Tech*
@@ -272,6 +280,9 @@
 ### Turquía
 - [Trump Says Turkey Giving Up Russian Missile System to Get F-35](https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews) — *The Wall Street Journal — World*
 
+### Egipto, Levante y Norte de África
+- [Morocco: OCP retains Baa3 investment-grade rating from Moody’s - APAnews](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1XLVYwaldxVmF5RFFmdFJ1WjJ3TU9iMWRUQ1JNdjBfQUpwRHlWMHE4VlFkNC1Ec18wSWE5MGNBdkRtbUoyOXB3NGJsLUpnN0I4UmpfUmQ4SkRZWUhQQmdGTGhITmpGTS1kZ0VKVnY4T0lQVE1VQ0VBWEoyUnBpdVlUOUtodWRa?oc=5) — *APAnews - Agence de Presse Africaine*
+
 ### OPEP+ y geopolítica del crudo
 - [Oil Futures Settles Mixed as Market Considers OPEC+ Decision](https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 
@@ -279,7 +290,7 @@
 - [Oil Prices Soar Amid Persistent Middle East Attacks](https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [Middle East Association roadshow taps &#39;incredibly strong&#39; interest from UK businesses](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQzFtWXZsRXpZRFcyVG1ZTU5YSHNMNkdKS2JLZXFKRVcyQ0JDMUlUUFRlWVhtb3I0YkltMGZHSWUycVpzZ0wyNW56R00waHJIRlhSQ3J1cnUwd2NCMFhLQnFtSnVDNm1KUDd2azA1YVJKaWhxYjdMSkpmb1IydXYzc21jUHVXSGNIZFNESFlXSDRhU19vbU15bjEwVXRTT0JlOEtONFREellsaUtPVkFtbnVyeVNIX0ptcjNrQm5JTTd1U2pXMW5JVFJoUFZCX3hSOUd6YTBB?oc=5) — *www.thenationalnews.com*
 
-## 🌍 África (45)
+## 🌍 África (46)
 
 ### Sudáfrica
 - [South Africa Central Bank Chief Flags Potential Upgrade Gains](https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains) — *Bloomberg — Economics*
@@ -310,6 +321,7 @@
 
 ### Recursos naturales africanos
 - [IMF Executive Board Concludes 2026 Post-Financing Assessment with Angola](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDVKcml3c3dLVUN6YWpiZV9QdjRLWWk4QXZqa25VNDAzcFdGNGN6TU5oTHY1eWVfT3BkQk0zU0t6WGtWMHVnM1VtSTF2eHJQMHNHZEpHUWltZ1VfdVNNenlZU3RreHpnSUZJX1piSEFMTFcwTFhKXzE2QjVxRWVVYjFaMV9yODZlMGRvODB1RDI3SV9mcGJKT09SVWQ0a1p1ZEtxQ3VFRDVJZ3ZiajNFZVdQSU9LYm5XOExCYW9QbHI?oc=5) — *FMI — noticias*
+- [Fitch maintains Zambia’s ‘B-’ credit rating, projects decline in public debt](https://news.google.com/rss/articles/CBMipAFBVV95cUxORGp3M0l6NC1CLTIwLTdYTU9NbGE0VzZsUHJNNm9NMi1rM3cxSjQtMXE5VUNEUDg5S3plbGdqTE1xdUFsUXFQZngxR1E2X0ZadnNZTDQxT1o1M3BpdTZod2xOa0JveXhVeWNWV2EwbjBudjNuS21uT09LRTVZeloxQXByd09pem41Nm5BaFJOcW96TS1ueURKRUVfV3JyWFAwbHlhTA?oc=5) — *Zambia Monitor*
 - [Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery](https://www.mining.com/glomar-minerals-strikes-deal-with-cobalt-blue-on-processing-technology-refinery/) — *MINING.COM*
 
 ### Otras noticias
@@ -319,7 +331,7 @@
 
 # Sectores e industrias
 
-## 💻 Tecnológicas (210)
+## 💻 Tecnológicas (211)
 
 ### Big Tech
 - [Apple esquiva la crisis tecnológica y se consolida como la compañía más valiosa con sus nuevos iPhone](https://elpais.com/economia/2026-12-01/apple-esquiva-la-crisis-tecnologica-y-se-consolida-como-la-compania-mas-valiosa-con-sus-nuevos-iphone.html) — *Cinco Días*
@@ -350,9 +362,10 @@
 ### Ciberseguridad y datos
 - [EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5) — *Reuters — Business &amp; Markets*
 
-## 🌾 Agroalimentarias (72)
+## 🌾 Agroalimentarias (71)
 
 ### Granos y oleaginosas
+- [Sugar, wheat lead declines in agricultural commodities in November](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU3WnV3b01iOUJCRXE4dUZ1WnZwSlp0ZGI1WXRtMkdteUQ2SEtVaTI0Nlp4V01ITFFlV1doMHlLZFlEbkQtUFNSalpQWUFIMjBQR1EzZGh6djFnNzdGSWpBbGE1VnZyb2FKM19FdkROT1BybmRScG4wMzFsQUUteHk5akdrQU5SRk0yOU1pX0hpOUhQeUN3d1F1QVNDUGRDbDJFNV8wODNXR3VUR29BS3hwbmhkVF9HLTlDb1lpSlBmbzlUMzlHSTlWX0wtNUFKckpr0gHiAUFVX3lxTFBXZGZRaXhPZldBYmhrOGZFa2k1OHh6SU9tVHZ1VUUxOGVmMGlKWmdZSkgtcUFxMWNobzVhcXRBTFpOQldnT1k2dEw5Z2VjQk1kcTNhUTRzNC03R1A4M1NsTmRCYlFkb2NDcFVWcnB4UnRoRllLdU5vYTI4WjRtbUhOVjg5M0NGZU03aTN3TllYR2ljbXJSSnp0dHdiUEtaa2lqZDZFNzNzZVJna1k1U1pYQ2lYZ2V5VE1BYXI3TWN5UWdnbHlvNk9kUEFWamNBQmlkclM4N2pLREJCd3pzQW50cVE?oc=5) — *Valor International*
 - [How Corn, Soybean, and Wheat Farmers Stayed Profitable in Lean Years](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkdydFIzaE0zd2NqaUFiaFpiUUJEUFowRmVYVnhaajZla1RfSHhWM0xCWWNVcVVNajVaYnBkV3lTc3djdU9yQ2x4bnE0UmxLcjh5NEV6RWdnMzFSclg1RXlJS2tBUUhLbTVGaWxOaGk3WlNhdFFULTVXQzhQeWoxRk1Wd2hrR0Npa2Y3RzJTdHVycHM3SkdfX0RUb3NFVXRTM1ZLcVNURVJ6LVJkakZ1NA?oc=5) — *Successful Farming*
 - [Granos: la soja y el trigo iniciaron la semana con bajas, mientras mejoraron los precios del maíz de la nueva cosecha](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYTk3T2haMkREemdVTGlHSko5RWRNMVRnQUlZOGIyOFFHZnVQX1lGTGxxaWhGTU1ISlZmY09yVVRrWDAzZTJMUXd1T2R6aWdyMXdpLUhPNjUzY3lvRFpPTVZZY1REdDBn?oc=5) — *Ruralnet*
 - [El Gobierno nacional fijó los nuevos precios del bioetanol de caña de azúcar y maíz para diciembre](https://news.google.com/rss/articles/CBMizwFBVV95cUxNS3JNYjJhNHk4ZE9BTjIyRS1QSE1BX0tuREhxUDExY085VzZBTDlHZVVwSVdkTFotQ1NXX0l0djZTQm1ydFFpanJmV3BSS2F3MEdkOFVHcDg3WFpMMG56RTBueFFtNDVGTzU0eHI0bEM0a2Y2eFcxYVpkYS16N2RtNVVHUWtYMENfc1B4Z1U5N0M5cHlWV1haN2RMNDgzTEFsUkJ4MFdRVnVGNHBXcVN5Q0Ywa2djUUV0NF92M0tkYVk4a092R29XOVBjSldGRWPSAdQBQVVfeXFMUFJZQlNybU9qSTJmLTRXN01kYW02TXZ2T1hoTFcwU2owQXBKQWR3SU8yLUM2WWR2d2ZPMUlnd2E2ZnRmemVTVWtfSlU3SUIzQzZZd1pyWVFlVUM0a0Q1N1IyME8wVUVDVzBvNk5iaFZUOWxuOVBGS2FDbG53VVpORm14Nlg4SW96cjMwTU1hRVQ0UlE4aTBMdEJwbFdrVTZPYm1FaHBSSUhheVBiYVJ3NTc0bnJOczBNeWRsNllWY09mT2NpQ3RiSlNiVTQzWVVkUzlUd1o?oc=5) — *La Gaceta*
@@ -360,7 +373,6 @@
 - [Global wheat market competition intensifies as new crops from Australia and Argentina become available](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHFVWV9rRDQ5cEFIOEpudDRnZEdiU1N2YmhHVGxuOElqbHZJYlN4N2ZqMlRuRjVQZFdCNTJkclliYWRfWWpDUTh2czc1UUhPWTdWNXZmOEFpNU5VUHFrTUlydnE1M2lCa3l3WVR0WnRjQUhqc3UwMDFqMHJfQTVoQUZjejJyaXNUTVl0d3NmeEMtckxGZnE4WEdJbGhwUk5RLWptMXFBVHR0cTNTWnJrWENtUnRVU3NULXhmVmFMUmpKX1BYZGh4azJjR29ESnR3cGtvYQ?oc=5) — *УкрАгроКонсалт*
 - [Argentina vendió casi cuatro veces más trigo al exterior que hace un año](https://news.google.com/rss/articles/CBMipgFBVV95cUxONC1PWXkweVNueVFJSFBzNnJTOHJPSi1DU3I5WkhaSWoydmIxcFZsM2tDYzh1T3VLZnloZzBSS1plUEEtX3VxR1hYbXlXQ01EVEYzMW95MlVrTFhkZTdiblh5YWdIY0JFcTY1WW9kRUI4TExlSUZhYVBLSEVveW9SZGRudzQ3dVp0eS10SWNFcHBCbDdOSHRRTnI1dHFCd09YMFNkUW9n0gGmAUFVX3lxTE40LU9ZeTB5U255UUlIUHM2clM4ck9KLUNTcjlaSFpJajJ2YjFwVmwza0NjOHVPdUtmeWhnMFJLWmVQQS1fdXFHWFhteVdDTURURjMxb3kyVWtMWGRlN2JuWHlhZ0hjQkVxNjVZb2RFQjhMTGVJRmFhUEtIRW95b1JkZG53NDd1WnR5LXRJY0VwcEJsN05IdFFOcjV0cUJ3T1gwU2RRb2c?oc=5) — *Elonce.com*
 - [Grains and Cattle See End of Month Profit Taking with Higher Dollar](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS25XTW81NTJOQjg1aEZKNGtXVVVzVG1MZWNfM2hHcGZmNUlHZ2tpWlNlLTJJcGpoVWNvMkJ2eXZTLXl4djZKWk9Ldmc3Y01wQjFPVlZwSnpXMnFORUh6UDBZc0F4akpCb0hwcWoxbVNZdVJxalhmTTAxRzNVb1dSY081dk9pamYtb0FlNEJSRGkxTjg?oc=5) — *AgWeb*
-- [Corn Farmers Want More Ethanol in Your Gas. Refiners Say You&#39;ll Pay for It](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNXM5NGNtUHNvQWp5blREVmxBOFJwTGhjNGYzRkp2bVp4N1d4YkJOdHJCSWhmRmthNG5QMU1CX0RuaV9IZWZBbTVWSWpxWFFpOFoxSmFuQ2I5Vnh6NTBDdTBBYS1QZmJiMkNJNzgtUFlNS1lFYjhueElrMlJ2SWNPUlNRYkxYQnJUX3hLTVpkV0kxYnJMMi1wWHVENVFWMG1OVUFrNmR2TzNNdlpuRG9RbXlYeW8wckVzWXFaazVMekk2WWpy0gHKAUFVX3lxTE5nRGlxOGRkWWpjbTlsVTRFbTRSZ2JwNGV5Q3J2NHI1cVRMdXJFR3Q3UnhkVk83R0FiRUJEaWI4VFNONmhGbEtGcWlTRjViMDVoSU9sM1FfS0JBVnNTOGswV3hRbjl3elpkcENaLWRLQjdjbm5Wd1lWMWZOOURIOFloSHFNQW9TQUpOVHMycThHR3hKZDhQWVhNbEcxakRrZ0ZNaThGZW1jSlluaUhFNmJkTDQ3Q2ZNemRQVzRlcm5xTS1nRGRxNmxDUFE?oc=5) — *Crude Oil Prices Today | OilPrice.com*
 
 ### Productos tropicales (café, cacao, azúcar, algodón)
 - [Coffee prices remain high as shoppers turn to store brands](https://news.google.com/rss/articles/CBMipwFBVV95cUxNODBleHFhREpDU0NTZmpfbmdwZURwTHV4LTJJNnp6bE5sS2RoVDZjczhnZ1g3S2ZLVzB4NkQ1cmplOGd5dUdaSE9udndWbE1LWG85MDFDdHoyUmpKWmFGVkdNZkQ0eDRQako2MWk1b0NycHlJSkpyZmlGX3lfSkZKdklVYkpaUGxTTFhGMWNxR1gxQWQtbjhJVkRpQ09tYXVEaTdVa1BEMA?oc=5) — *KOAA News 5*
@@ -368,17 +380,16 @@
 - [Interactive: Why your coffee still costs more, even as bean prices drop](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHhldERrUjJHNVR3aEFQUWw2TGViejRwSFV2bkpzRnY0bEVNMXZOaUJzdGU4V0tXNWxFRFFaYm1PdFQzUGx2dkR6bkZyUGRzUng3YmpleE9ZczFXa3JKLW42LV9tb24tbER6c01HQ1VzUVNhVGZJRndmMVdaT2ZQalhWQnZLOWtZWXk2MVZjQTBJYlJLamlPOHo4Sk1JVVhORFlj?oc=5) — *KKTV*
 - [Cocoa Prices Rebound on Dry Conditions in the Ivory Coast](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFBoVmNIUHJGTDh3Nlhjb29RUVJxNXBncFBzSk5tRUtVTk9GV0RjcXFoTnZNeUd5RS1KWmt2TGpKOHB2dXRXbkItV2tYU19LaWs1MjZwSWZTVDM4eWd6SkNVMkxzcllnYjRaZnJRUWNnWTNTZERfTnRMdDhtY0p5RG0xZ3d3MGp4S0dwZl9lbWUtNzBaeDZXNEtJMy1CVTBsN0Fz?oc=5) — *Barchart.com*
 - [Coffee Prices Pressured Amid Signs of Abundant Supplies](https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUtpblFEbXJNakE5ZUhrLWZGMnhwdUQxdWpmZEt2WE9DNEdqU21YX0gtenVpNGNiR21keFlkRWgzU0xfN0Fsd3VnZUpyNi1sdkZPN2VmV195SkF1ZVhVNGxGRW9ITE84Rmc1Rm5lZ05lOXAwQ1pUVGR4UDZqRnlMb0daMjQ2ZkRoNGZKTjU2dUw5M0dnWnlJN1VpQ3g2c21O?oc=5) — *Barchart.com*
-- [Rising coffee bean prices pushes Insomnia&#39;s profits down](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGVEZUo1SmVDWVNSRlEydTlzaFdxLXlVVjhYTHJneDJSTkk2RC1EZFBRUUxHMDdQd3hjdjFfQmhUMUkxWVJ6aXZDdFVZMFpENExGcTd3M3pKRDVIdzduQk1iellWcl83dTEwNkJwRzdfTFhRUEF4X3NTeXI2YVhBaw?oc=5) — *RTE.ie*
 
 ### Ganadería y cárnicos
 - [Free Beef Cattle Dashboards Put Real-Time Market, Drought and Trade Data at Producers’ Fingertips](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZktfN0dhRlhncGIzX1A1cGlPZWJudFpnNExveGVBX3hVUWlNanVxRmtYMVhYSEpPNHM4dDI3V0V4MUtQTkdlM19vcnZpNWsxd29ERVktanA5NXg2THVRQWRvRldncThmR1pjLTlIT2c2R1MxNXhROERjMDhBOUk4czIxY0NXYjNhRGhQWVNFWF9tSUZULV9JMUEwR1owbmNnVUhZN2RMOGpFRmFCUUlwRXBrYm5sRUg3V3BIZ3lB?oc=5) — *Drovers Magazine*
-- [Live Cattle Edges Lower as Tight Herds Keep Tyson Foods (NYSE:TSN) and JBS (NYSE:JBS) Squeezed](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWGwtSEdIemczQmJ2NlAxNGF4aXJDOHFXQ2pfQmVlOGQyM0dLTTNBNzFsR3dIUzgxdzRNSHRxNktHcmg3bk93N082ZjlXY054VWlKMDZGX2xkVUlIeWVfSXpxcF9QLUFCNnBxTldfX0lUVzZsSHFNOFBSTHVnZ3dPOHJqUGg3YXNxOUN6OUZ0R3phcHZHV1pHNnhURHNZamNaMzN0dmgxMmQ3RFFLdFFrUmRFbExJLUdlQjQwVzlqRQ?oc=5) — *kalkine.com*
 - [USDA Cattle Report Dec 1, 2026: Formula Purchases, Steer and Heifer Prices - News and Statistics](https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWs5UzBHcU8wMXloUXRCYmVWLUZxZXNxeUhwTW1ORGNQbmpYaExENTlrdXNzSnA0S1E4TVJrc2hocGlhY01HNFllMGUyZGNoU0hybTVVdXJ2S1M4SS01SzhEWnhfM2NxWnBPanpBTF8yUTMydWVhUHdQMjU1LXZaLURadUw4QUZacUlCOUJucktYTXd4bXJkSWJEZnljQzNuUGxTRlJn?oc=5) — *IndexBox*
 - [Cattle ‌dealers blame bandits, multiple taxation for rising prices of livestock](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFNreVRVTWVDeERYMW1QWDFlal9lcmhCWEFkVkJKYVhsVkdtRkZJdnpoZkdwamt2U3hPd09zNHBWWWg5SG05TGxQSlIyWkJIRVl5ODJ0MHRTaVlXRk1vOXh2SEFoY19NbHhXb2JkUnBIX0doMFVRYWpDZTVhRGM2a0dqMGhRa3pLTjV2QjRZQWUtTHdXQ05ES0d1RUcxUW5XUXRZ?oc=5) — *Peoples Gazette Nigeria*
 - [Tight Cattle Supplies Reshape Beef Industry Outlook](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVhYT242X1FQX0lFbExKR3VhcXVYZU5YNFNmTjNwMmx6SmJlQjJraUJzYjVKenlTSmk0RWViSGVsbVMza212Wm4zVmdaYjUwRTI4UzVVMlB6VjlSSmRWSVlEdmZJWC0zQ3hRdno2TmV4eTRKaGdYTGx1Nmw5WWFXMW1ST3oweXRDSGZSaFdMb2dXZw?oc=5) — *Farms.com*
 - [Cattle Prices Face a 2027 Test as Beef Imports Rise and Herd Supplies Tighten](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaFFHWTluZ3N6aXl5R1RPeTFKaHJXUDNrNFRXY3U5UUVadzRFTllCNUQ4U0tsRjFHWXA4XzFDYlNqbW1wUEtaUVljYzhLb25HU1dYaWViZDQtTk9ZWU9LTlVxQlBPUHRqUGtYTFU4dWplakZKRmp2VkpqYnMtcnJuU0xOQ2JKY0I3SkhvX3oyMHN3M280SUZxdkJkS1ZhOEd1V25jNEt3Q19CbVJUSVY1OU9RZ2x0TmtRd0E?oc=5) — *AgroLatam*
 
 ### Fertilizantes, semillas y maquinaria agrícola
+- [Indian farmers find relief with heat-resistant seeds as El Nino intensifies](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm5Qby1TQnNXd245UGJIdG5Lbk9xUUlWbXdqcDRLLUwzVWJvTDFzcGEwd2tIX3FuMHFQNlptaVdFbnhvNWxvWXhrdFBKNTl0MExQUUIzN3h0ZXR6Qnp3U1c4eFpBeHJjZWpwQzRtUXlobnZrUGRxbGljbWZDSWVtYzdCanVnM25sMEtJQUpGbWJ1aGRfeTRpR2N6TUlnbUhDc04zT0JILUZvLW1BVGNXVEw1cm5XOVpsemhVSA?oc=5) — *Nikkei Asia*
 - [Strait of Hormuz Crisis Threatens Fertilizer and Fuel Costs for Farmers](https://news.google.com/rss/articles/CBMitgFBVV95cUxNd21tWlNFSkQ4aC13LXZUOGFENVllMU1INVN3V24tbzQ5YWNBb3UxLW5hSkdCOFRCcktuRlJtM29CUUYtTGhjQ2xmbW90RWhleEtmblhRcjAzRlVmMHBFRUt2M0tFeU9mZUF4Z1ZwLVltck9Rd1dMVGlSS1lYMlV0RG40eDZCQ3RPZ1dJNVprb0I5QVRqQmZiNWlMZ0I0elZKTENWbmctSk94aWpuRENSc2MtSFhjdw?oc=5) — *AgroLatam*
 - [Farm Groups Urge Federal Probe Into Fertilizer Prices As Diesel Costs Climb](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmRnZU1paFM3dUU1LXRwdUxENmZjdmlSTkNrYW93aHU2Rmh5R2JEenpwZFZORlIxdDhvd2NLS3ktSXYzX19BSlJjOVFjT0hsRjdPb0dua3FucUJkQUozdm0zTTBfU0ZuWXZXOXppWnNQTk0yNW5ERDBmc1BDNzBfbElaOERZQVBtMXN1XzZ3eGthcUxoYlYyN1NOb3RISzljVGc4Rw?oc=5) — *https://en.edairynews.com/*
 - [Fuel &amp; Fertilizer Price Tracker: Dec. 1, 2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EVmd3Y2pLaDBpR0RMTC1zdnY0LUVOVWxoMTBmY29kYnB3Q0d1Q3dUOHpyQWhwQk1sSk9CX2VNcG9IV3RiQkx2QkY3T09ybjJ2b1E5OXRlcnZJYWEzd0dUX0FJWTI2a1pFR0Z1VnJiSQ?oc=5) — *Michigan Farm News*
@@ -394,7 +405,6 @@
 ## 🏭 Industrias tradicionales (71)
 
 ### Automoción y vehículo eléctrico
-- [Ford to end car production in Germany after nearly a century](https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5) — *Reuters — Business &amp; Markets*
 - [Ford to end German car production after 100-year history](https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1) — *Financial Times*
 - [Ford to end car production in Germany after more than 100 years](https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss) — *BBC — Business*
 - [Today: Ford baut bald keine Autos mehr in Deutschland | Blackrocks Anlagestrategie für 2027](https://www.handelsblatt.com/audio/today/podcast-handelsblatt-today-ford-baut-bald-keine-autos-mehr-in-deutschland-blackrocks-anlagestrategie-fuer-2027/100274221.html) — *Handelsblatt*
@@ -402,6 +412,7 @@
 - [Ford to end vehicle production in Germany, take up to $2.2 billion in charges](https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html) — *CNBC — Top News*
 - [Ford-Aus in Köln: Wüst verlangt von Ford „anständiges“ Vorgehen ohne betriebsbedingte Kündigungen](https://www.handelsblatt.com/unternehmen/industrie/koeln-wuest-verlangt-von-ford-anstaendiges-vorgehen/100274051.html) — *Handelsblatt*
 - [Toyota y Hyundai, en alerta por la ofensiva europea “Made in Europe” contra el coche eléctrico chino](https://cincodias.elpais.com/companias/2026-12-01/toyota-y-hyundai-en-alerta-por-la-ofensiva-europea-made-in-europe-contra-el-coche-electrico-chino.html) — *Cinco Días*
+- [Ford pone fin a la producción de coches en Alemania con el cierre de su fábrica en Colonia tras casi 100 años de historia](https://elpais.com/economia/2026-12-01/ford-pone-fin-a-la-produccion-de-coches-en-alemania-con-el-cierre-de-su-fabrica-en-colonia-tras-casi-100-anos-de-historia.html) — *Cinco Días*
 
 ### Química y farmacéutica industrial
 - [China’s WuXi AppTec opens largest US factory as geopolitical risks loom for biotech](https://www.scmp.com/business/china-business/article/3376400/chinas-wuxi-apptec-opens-largest-us-factory-geopolitical-risks-loom-biotech) — *South China Morning Post — Business*
@@ -434,7 +445,7 @@
 - [Swisscanto cambia los chips por la adopción de la IA y busca valor en industriales y sanitarias](https://cincodias.elpais.com/mercados-financieros/2026-12-01/swisscanto-cambia-los-chips-por-la-adopcion-de-la-ia-y-busca-valor-en-industriales-y-sanitarias.html) — *Cinco Días*
 - [Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang&#39;s testimony](https://www.cnbc.com/investingclub/2026/12/01/cramer-on-this-industrial-ai-stock-plus-his-thoughts-on-jensen-huang.html) — *CNBC — Top News*
 
-## 🛢️ Energía y materias primas (88)
+## 🛢️ Energía y materias primas (85)
 
 ### Petróleo
 - [Iraq Asks Oil Majors For More Despite OPEC Fight](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html) — *OilPrice.com*
@@ -458,11 +469,12 @@
 - [Dangote Sees $15 Billion Mining Foray With Copper, Bauxite Focus](https://www.bloomberg.com/news/articles/2026-12-01/dangote-sees-15-billion-mining-foray-with-copper-bauxite-focus) — *Bloomberg — Markets*
 
 ### Otras noticias
+- [Sugar, wheat lead declines in agricultural commodities in November](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU3WnV3b01iOUJCRXE4dUZ1WnZwSlp0ZGI1WXRtMkdteUQ2SEtVaTI0Nlp4V01ITFFlV1doMHlLZFlEbkQtUFNSalpQWUFIMjBQR1EzZGh6djFnNzdGSWpBbGE1VnZyb2FKM19FdkROT1BybmRScG4wMzFsQUUteHk5akdrQU5SRk0yOU1pX0hpOUhQeUN3d1F1QVNDUGRDbDJFNV8wODNXR3VUR29BS3hwbmhkVF9HLTlDb1lpSlBmbzlUMzlHSTlWX0wtNUFKckpr0gHiAUFVX3lxTFBXZGZRaXhPZldBYmhrOGZFa2k1OHh6SU9tVHZ1VUUxOGVmMGlKWmdZSkgtcUFxMWNobzVhcXRBTFpOQldnT1k2dEw5Z2VjQk1kcTNhUTRzNC03R1A4M1NsTmRCYlFkb2NDcFVWcnB4UnRoRllLdU5vYTI4WjRtbUhOVjg5M0NGZU03aTN3TllYR2ljbXJSSnp0dHdiUEtaa2lqZDZFNzNzZVJna1k1U1pYQ2lYZ2V5VE1BYXI3TWN5UWdnbHlvNk9kUEFWamNBQmlkclM4N2pLREJCd3pzQW50cVE?oc=5) — *Valor International*
 - [Russia Targets Ukraine’s Energy Grid as Ceasefire Diplomacy Continues](https://oilprice.com/Geopolitics/Europe/Russia-Targets-Ukraines-Energy-Grid-as-Ceasefire-Diplomacy-Continues.html) — *OilPrice.com*
 - [Costa Rica, México y Colombia: energía 0,9% vs OCDE 17,4%](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdEdzbldFTzdmMklhLVFKeVlVRHYwUlFkcnZqbzhZTnVLT1hjcnRwdDZJQnVRbTNjbHNrWFNfcUdqQ3ZUdm5pX1Nfa3BfeVBsU0RjSGZJLXN1aldiUHdXcjJzVVpDTGIzdkFhczFMVHl1LWVrTlhQMHFaRXVlOEFsTVU1dXVQekZmbHc?oc=5) — *El Ecosistema Startup*
 - [Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja](https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXdKdnNoODdJTkVubG9FakxBbXJfcXIwdlJoNjdjWXdpak1tZjlxYWMzWk1sMXNubDVSeWFfbGh0ZjZLcVBRTjJIcDRvaGt5eV8zNFExa0o4Y3dVM1lnRmhzcHpvbmVWMVlwZXdfRW1jLU10cjBUTk5PS0JXSjJCU09RdmJyRFVhbEhsRFV6Qjc3YnBUcUtjVWZKQ0VNYmZrem5wN0c3NjVnOFhfLWpwVnQ0T05uTzY0LWZtQy1LYjVhOFZZWWtPRWVyNmhVUzYzaWxBaDg2V1M5aEXSAe8BQVVfeXFMT0R3ekJZeGJwbFplLTVhSnNvUXI5Z1A2ODU5V3BpcXJzU2Q1NkJLQ2VDMmQ5eTFpSjVVNmlMMDdBaDJtdGJKeVNHVEQ1UHVlX3RoVWloMF9hUVZ0d2ZzRHJaU05BeUo3Rk1lV2hwYUtZNU45RjFmb1NUY29oTWZZY3hJaXhZZm51N1ZZaGIxd295dW4yaE4xZnFWdjJVaFAwTUx2TmpnTF90Y0RSRHBLTjlrU05QNDItVEV5STZTa3JQbGJ0RWpGcGlfZDIzSEZqZWxBNlVYeFp6STlJOG1NUkVmQUxBbFJpSUFPT00ySms?oc=5) — *Bloomberg Línea*
 
-## 🏦 Banca, seguros y gestión de activos (57)
+## 🏦 Banca, seguros y gestión de activos (59)
 
 ### Banca comercial y de inversión
 - [Citi to hire up to 40 in Shanghai after winning approval for wholly owned securities unit](https://www.scmp.com/business/banking-finance/article/3376392/citi-hire-40-shanghai-after-winning-approval-wholly-owned-securities-unit) — *South China Morning Post — Business*
@@ -522,7 +534,7 @@
 - [Alarma en EEUU: la quiebra de un banco con activos por u$s5.900 millones expone los riesgos de la deuda inmobiliaria](https://www.ambito.com/economia/eeuu-otra-vez-bancos-regionales-la-picota-n6351023) — *Ámbito Financiero*
 - [Nigeria drafts rules to let creators borrow against their intellectual property](https://news.google.com/rss/articles/CBMib0FVX3lxTE5TcUMxOHdGUi1Gd3MxSEJZQmZCTlNJTG5VUmRvT01Bdk5XME05c1pLUU9NOGk4eEFETEdFRllrbXNvOTlXQ09GYndxRG9zMm9vNG1PSS04bVd3NENfV3ExM1VTUHVMZTVIcjEtSzRTTQ?oc=5) — *Techpoint Africa*
 
-## 🛒 Consumo, distribución y turismo (16)
+## 🛒 Consumo, distribución y turismo (15)
 
 ### Distribución y gran consumo
 - [Black Friday and Cyber Monday spending stays strong despite inflation](https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html) — *CNBC — Top News*
@@ -539,7 +551,6 @@
 ### Turismo, hoteles y ocio
 - [Cruise boom lifts Ocean Terminal passenger numbers by 50% amid Hong Kong tourism recovery](https://www.scmp.com/business/article/3376381/cruise-boom-lifts-ocean-terminal-passenger-numbers-50-amid-hong-kong-tourism-recovery) — *South China Morning Post — Business*
 - [Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates](https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html) — *CNBC — Top News*
-- [Lebanon and UAE sign agreements to deepen economic and tourism ties](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmhwc0s1Q3BTdGk2UVMxTEJLek5VYTlueE5MTTg1T2hQWkVHdHNPdk9fZ05EcDNYN0ZEQUp3Y24yUXJsSkJDQTIwa2tucWFCNm5icXRHUGlvazdpTkRiTTYwNnhWU1BMTXhiTUNHYjEwdE10ZmhFUXpHTFJELUhBNjEtcE5GRF8tSjVYSkxRQkYzakxtajRURHRxOUdiNHZhQUNYTk1zTkhEXzNwSjdJbElBb25Yak1GUmJGbDV3?oc=5) — *The National*
 - [El hotel Majestic de Barcelona ultima su macrorreforma tras invertir 10 millones de euros](https://cincodias.elpais.com/companias/2026-12-01/el-hotel-majestic-de-barcelona-ultima-su-ultima-macrorreforma-tras-invertir-10-millones-de-euros.html) — *Cinco Días*
 
 ### Otras noticias
@@ -566,7 +577,7 @@
 
 # Mercados y riesgo
 
-## ⚠️ Riesgo país (63)
+## ⚠️ Riesgo país (65)
 
 ### Calificaciones crediticias soberanas
 - [South Africa Central Bank Chief Flags Potential Upgrade Gains](https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains) — *Bloomberg — Economics*
@@ -579,20 +590,16 @@
 - [The goal is to upgrade Vietnam&#39;s credit rating to investment grade.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWW1mZlJlYnJTc18wZHp1RjQ4ZUUxTUpFcnp3Ulk3T1ZEd01meF9UelVKb2JkZ0F3OU9uQ25RX01uM3NLUW94b3ZXcm9kTzhuZlZleUZDaS1Lc2FLVkNXVW5CWkZzajFvYzRjUFhBSTl0M3Z4ZXY3SmI2VHhLMnRBTzNJbHI?oc=5) — *Vietnam.vn*
 
 ### Diferenciales, CDS y EMBI
-- [El riesgo país vuelve a superar los 1.000 puntos y caen los bonos - Mi 8](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHJ1RFFsWEZCWThlNVVmaUhPeEd1RVo2S1BjNDVfcEEyZ1FlNTIxMjg2WEVBNHB5U1JhcHQwYnVJUkhQMVI2RWFYc2FjR3JTbDlyR1JlYXZrUTY4N2VjYVdwUUQxYWVfN1l5eWZfeXZqQzluclN5YVdMczg4bmswcWY0MVIwb21XZlc2eG13?oc=5) — *Mi 8 - Mar del Plata*
-- [El riesgo país volvió a superar los 1.000 puntos y llegó a 1.016](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0xJSUgtUnJYNkkzQ0tWa2hlTlh4N1ZtZDlKcjFISjVUbFpqS0pzeXZlQkk3bktiaEpWOGo3TDg4enY5eTZhTmRBUXBHT2FWT25oaFRqWVR1c1pRdi1mWGR0R3RTS0VMckNCc1dTTzE2X183Z21xNlJsbWdtYm1EOTRST3oxczZKS1BqU0hnM0RzcWNvaVAyYzJINnZfSmY5dUFVc21NMUprVGNXSHc?oc=5) — *Diario Nuevo Día*
+- [El riesgo país vuelve a superar los 1.000 puntos](https://news.google.com/rss/articles/CBMimwFBVV95cUxNekxKZTlpQzFMam91WU5aeHdVZlJvajYxVy1KWTFVRHZJVXFDT01fbXdZbVJKR19wUnZJeGpCcXlIZlcyWlExcUc5ekd6NVdhVkx5NWhNUXNYbTIzcDlhaW9VTDZQR1RPSzl6YlpJckJKYXVoUWVvMXJUSTBmSDJnS2J2cnNLc1ZoNG82UERTaGN6WDN4UDF4Ri1HTQ?oc=5) — *La Nueva Provincia*
 - [En el arranque de diciembre el riesgo país supera los 1.000 puntos y el dólar sube a $ 1.640](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUnV0ZjVBUzNyclNZNG4wek1UTzkwRWJJODlLb1pXSi03VmNCOUpQV09XY0RudGlOYmkyVXlrZnN2RHJIT0ViNUxjd0YyaVRzZFhqMDhWR0tTVGM5cGtPVks3MHFyUDQyTklZSjZGOHlVWkJTclcxLTMydUluTnVQeEV4YzlubmlHT1d3V3UyZ3RpUW9VczJaRmdDVXhJWlFUeklNekdVNTdFektzWTduM2RVSmI5X2p5SVJjeVFYWjV4dkgwanQwRWxEeXB0Z0lNOF9paVIzNFE4X2ozV21sdQ?oc=5) — *Diario Digital Conclusión*
 - [El riesgo país supera los 1.000 puntos tras una nueva caída de los bonos en los mercados](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVE9XUGM4MGJySGFfZ2s4ZUtkWjFnXzBBeVNtcGpObVM0SHFtNzJRcU54SDZXWjVhRF81aTk4RUZGVjNVZUdzdFpwck1CRHRHdnhNYjNsdGhPM01fdzUxUzVXVmFHN3dOSk1XbzJ0bGpvZnRwZktqNk81TV9oQWJKbVMxd3dGbjVQU1hobUtzdGJhUlZ2Sjg4MFdWQzAyXzFuVWIzU0RkY01UclhRdnBOT0QzcFJNY0pELURGUGR6SW5GQmY5dW5oSTRaTDczOVE?oc=5) — *Mirador Provincial*
 - [El riesgo país salta otra vez y supera los 1000 puntos](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZDBqaXU4cG1SUjVjSWFUbW9BUTVkbDlkQkxPYUswdzJxZENKQkVLb25IY3hXT3U3THNCVVdwY0ZPMzRXSkpDWW1wdE5VNTBoVkJEUFpkUmtDSEU4N1NpeXRqaGhqWUpQSkVCWWtnRUg4ZkU0Q2hPcDZuQWhCWHRaVU1ZZmw?oc=5) — *Radio del Plata*
+- [El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNjVSRVhBMHZQeFZOVzBJdDZkUmVqeE54aDFOaGxEY2hvZVE0ZHhHZ21sZFprQS10bFRLUmd6dGpYUU9VMm01VURBTzBLYlFKOXByRlJBeTRYVWZFYTVDWWJVWUVnZWxTUGduLTNJWlVYYXJwTGJPTXlkSnNNV2VPZk1vUGhLNHowXzVvb3VLWEUydzlycFFTY0NDNXNQRno2THkzeG5qZWduWVRRYUVPRWVSdDdYc3gzaEhzeUhjdDduU3Q3T0xXYmtJcEpwZENT0gHrAUFVX3lxTE54bnNYOXp5aWNwcjNYTnQzNnNhTFlZR19NNUxTb1dVTXFBanNuM3BrcjBpcWM0aHRtUGlvTW13c0xmRkN2VTZ0eU9NOFJGcm15UHRvb01YT0V0Vkk5ZXUxOEI2SF9YX3ZRYXFOWFNPTGdneWRNbExXRnB4bm41bXpUUTRnUjUxUC1jTFlZZWZTeFdxLVduYnBCUUdwUXl1eWlnSUlQNEI1a1BhWEZVSVFMblNsMmxKOXg5UmdaWElXMjlGV3dUeVpzbWhFeFpzYzBxUkdwbXZhLUdwcXB0QmZvSWFyYVpiZTBLekk?oc=5) — *Infobae*
 - [Riesgo país de Argentina retoma complejo nivel superior a los 1.000 puntos básicos](https://news.google.com/rss/articles/CBMid0FVX3lxTFA4eFBtakJiYnNTMURyR05yNjg0Y3dtVVIzZmRSRGg0Rlc3dUQyY2owdDI4ZXR0VVZQeE9jcVpoQl9tSVVPN0NHWVhUQVZuU05IcUhUQjVvQUVxMzRWVDdMYllmTk5wMHc5a0xQSXdWUW5ORDFaZW5v?oc=5) — *TradingView*
 - [Riesgo país supera los 1000 puntos y acciones argentinas rebotan en Wall Street](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczZtTndzaHVXeThZWFg3R1FjSkFVOEluVjN1eDBEOV9sTWJGajAzRC0zbERtWHN1a1BkRHU0Qk9fV0JBUjFQNnE5SW9iRzhhcmdSRE5jdGVpOE5BYjE1UlNxRmJRa0Q4VXRIUkFFSklqY2VqTWdLUFFYbDd0dVpaRTkwcDdzU1FOVVQtRWlzZXRhY1JDcmczVzZYbjMyV1d3M0IxRHZtMGtWMXVOanBtNkZrR2hzdw?oc=5) — *Rosario Finanzas*
-- [El riesgo país superó los 1.000 puntos tras la caída de los bonos argentinos en Wall Street](https://news.google.com/rss/articles/CBMiugFBVV95cUxORWkwRGlDOVNBV0ZHT0pVem0taERWWklBYkJKWXBvNVBQOV9VNWRLVDdlaW80R3pfUG1CcnJPcmFnbURkd040SGZIVnJxZllMZENNeS1ZdFNvSWRfczVhckMtOHJCSXR3YUhEWmgwcnRiMGJlMlBWYXhxSF9STkw4ZEJFT1R2UW9HV0M1NjZVN1J2YlVYcWZPSzlIQjFpdUY3RmZBRWxfbXc4bzdhQ1YtNmhfX05wakdEeXfSAcIBQVVfeXFMTWtoT1hSUzhsaVRYN3l5WU1zWFhJMVp0bmJkYjhlUWJTVk1LYXVKcEpuZjc0dlBZWmpSalpEWGptVFBCYVdxT0lTU2w0UVNJTy1nbmUxOWFBRHI0eTBzTnhwTVZneHktLXdlLUR2WC1MSnZJQlhmZXFZMEwySTFyWktKOXI0YVdZV3BfY2wtYVAwSXNaWTNOMVFVZmlnc0Vhc09tOGpVVTl3OG5lM2dxSWlwTURzVWxuam5JaXNZbWFpdkE?oc=5) — *Diario Río Negro*
+- [Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy martes 1 de diciembre](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdWtTVVBNb0lnUzQ4UXVBaWhXRURSc0VwN3BSWEotTWk0SDhNNzdDSFBTNnFiLU94TDJjRW0yblVfV1N1WWk1STJmdzJncGNzclNxUlZUZ1ZqdHpHLTduY0U4U0xBYnRYMTFvTFl5QVJSNUJUMnFnUjNNYXN5amU4ZTBHV1NDMEdwS0pJeF9IMFNyR3Z4STdMRjJlWjFsYmw0WGx3WFhpVXRNWDhHSnJLVzlQNHpBd1Zhb3lueUUwMjdXbE1oWVBubTlDY3hadWxsa0VhbS0yM3RfZ9IB3wFBVV95cUxQOVFUZExFWDFEQ1VndnRFNHo3UmozZmp4dVc0SHAzUEN3ZjFOUkVBYzlDQndwaVEtWS0zWVQzLWZZaGtCSUJZSWZhajF0T3ctWnpNN1VGbHo3S2pWM0U4SU4tOVVGaEpPenFlU0hITHcweTEzTjJoUVFic2Y0WHdhbm5KczREOXQydzNDR0FtTV9naDkzbTNjdVB4X1duUk02THZ4SVgzS3pqWUF6U3JuRXhISFdLMFZHUW5iX2tQYUk3OHRrSlhycFNTd1JVZGE3Y1Rqa3NKNHFPaWsyWEhj?oc=5) — *El Observador Argentina*
 
-### Riesgo político e institucional
-- [Riesgo país de Ecuador cae a 587 puntos tras elecciones seccionales de 2026](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHdRd0ZQWl9hbzZTSjY2QUlpZjNwTVRDRjdxZFZzRmwyQzVmdGQ0eVVwNGZUaDFxbUI0RmpaZlktdnlqek9XdHkwSGM5MFdoU21BaW1DRENXMzZLUktiQ0VLOTRzbG5HbWRWc2dyd0xPZ1ozLUpHbWV6RC1DNzV4eml1S2ZmUGRCY292LTNmdEo0R09yRGdrcmt0dk94cnM3RTNRcU1OUE1qMVcta0RFTHlIbGJZNmo4OFpLNWs1dGdBWTlfVWdXNQ?oc=5) — *Diario La Hora*
-- [Krugman liga la derrota de Sánchez al regreso de Trump: “Es una protesta contra el encarecimiento de los precios”](https://cincodias.elpais.com/mercados-financieros/2026-12-01/krugman-liga-la-derrota-de-sanchez-al-regreso-de-trump-es-una-protesta-contra-el-encarecimiento-de-los-precios.html) — *Cinco Días*
-
-## 💱 Mercados monetarios (90)
+## 💱 Mercados monetarios (87)
 
 ### Bancos centrales y política monetaria
 - [South Africa Central Bank Chief Flags Potential Upgrade Gains](https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains) — *Bloomberg — Economics*
@@ -625,20 +632,23 @@
 ## 📈 Mercados financieros (72)
 
 ### Renta fija y bonos soberanos
-- [El riesgo país vuelve a superar los 1.000 puntos y caen los bonos - Mi 8](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHJ1RFFsWEZCWThlNVVmaUhPeEd1RVo2S1BjNDVfcEEyZ1FlNTIxMjg2WEVBNHB5U1JhcHQwYnVJUkhQMVI2RWFYc2FjR3JTbDlyR1JlYXZrUTY4N2VjYVdwUUQxYWVfN1l5eWZfeXZqQzluclN5YVdMczg4bmswcWY0MVIwb21XZlc2eG13?oc=5) — *Mi 8 - Mar del Plata*
 - [El riesgo país supera los 1.000 puntos tras una nueva caída de los bonos en los mercados](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVE9XUGM4MGJySGFfZ2s4ZUtkWjFnXzBBeVNtcGpObVM0SHFtNzJRcU54SDZXWjVhRF81aTk4RUZGVjNVZUdzdFpwck1CRHRHdnhNYjNsdGhPM01fdzUxUzVXVmFHN3dOSk1XbzJ0bGpvZnRwZktqNk81TV9oQWJKbVMxd3dGbjVQU1hobUtzdGJhUlZ2Sjg4MFdWQzAyXzFuVWIzU0RkY01UclhRdnBOT0QzcFJNY0pELURGUGR6SW5GQmY5dW5oSTRaTDczOVE?oc=5) — *Mirador Provincial*
 - [Treasury Yields Rise; 10-Year Touches 5% Again](https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main) — *The Wall Street Journal — Markets*
+- [El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNjVSRVhBMHZQeFZOVzBJdDZkUmVqeE54aDFOaGxEY2hvZVE0ZHhHZ21sZFprQS10bFRLUmd6dGpYUU9VMm01VURBTzBLYlFKOXByRlJBeTRYVWZFYTVDWWJVWUVnZWxTUGduLTNJWlVYYXJwTGJPTXlkSnNNV2VPZk1vUGhLNHowXzVvb3VLWEUydzlycFFTY0NDNXNQRno2THkzeG5qZWduWVRRYUVPRWVSdDdYc3gzaEhzeUhjdDduU3Q3T0xXYmtJcEpwZENT0gHrAUFVX3lxTE54bnNYOXp5aWNwcjNYTnQzNnNhTFlZR19NNUxTb1dVTXFBanNuM3BrcjBpcWM0aHRtUGlvTW13c0xmRkN2VTZ0eU9NOFJGcm15UHRvb01YT0V0Vkk5ZXUxOEI2SF9YX3ZRYXFOWFNPTGdneWRNbExXRnB4bm41bXpUUTRnUjUxUC1jTFlZZWZTeFdxLVduYnBCUUdwUXl1eWlnSUlQNEI1a1BhWEZVSVFMblNsMmxKOXg5UmdaWElXMjlGV3dUeVpzbWhFeFpzYzBxUkdwbXZhLUdwcXB0QmZvSWFyYVpiZTBLekk?oc=5) — *Infobae*
 - [BlackRock Says Lofty Treasury Yields to Limit Further Losses](https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses) — *Bloomberg — Markets*
 - [US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount](https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains) — *Bloomberg — Markets*
 - [U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data](https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [The Bond Market Is Flashing a New Warning on AI](https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap](https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates) — *Bloomberg — Markets*
 
+### Crédito corporativo y high yield
+- [Morocco: OCP retains Baa3 investment-grade rating from Moody’s - APAnews](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1XLVYwaldxVmF5RFFmdFJ1WjJ3TU9iMWRUQ1JNdjBfQUpwRHlWMHE4VlFkNC1Ec18wSWE5MGNBdkRtbUoyOXB3NGJsLUpnN0I4UmpfUmQ4SkRZWUhQQmdGTGhITmpGTS1kZ0VKVnY4T0lQVE1VQ0VBWEoyUnBpdVlUOUtodWRa?oc=5) — *APAnews - Agence de Presse Africaine*
+
 ### Derivados y volatilidad
 - [U.S. Natural Gas Futures Rebound With Help From Weather](https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main) — *The Wall Street Journal — Markets*
-- [Warning for Nvidia Investors: S&amp;P Puts Its AA Credit Rating on Watch as Default Swaps Hit a Record](https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVduXzVTU0Z5ZDl4UzJYN2haV25mNGVRLUhPZS1UNU95clJUUjVKVEV5MUwxTmtQYzY5dkZTSkhyWFVWVnMxaHVDNEZ5Qzk1TU5RNVdSWEhMWnRHV2ZvRWxJcWVUUjJOUVg2d2Z5Z0p5SkE5Z2d5VDRDdk5KSTMwQkNubHR6Zl9MMG05NFNFWFhhX3IzLVJfTmt0VVFHakZTdDNycUNFRWVBVjlfM2R1dTd5V1g?oc=5) — *TIKR.com*
-- [Are Corn and Soybean Futures Finding a Floor After 12 Weeks of ‘Relentless’ Selling?](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1UX3I1aTVjeGY5R1dOcDVDNWpZZ29Za0dMdml3WkFGZU4xQ3pDOXp0bmIwZjVrWTlUYU1fVXE2OFFMekN4QUs3R29MZDdwZEdIZGg1X3J2SDRVMUhvWWdCQ2FHbm5zdWdGUkxBRkZSUi1OWV9wUVlmVWVyckdYRFNzTEdITllTZ2xPTGRyY0JhcWNqeVF0aDEyRnR2WUJYNFNmaEs1MFJyUDhXdHBaVnVqSUVqT0pwVHc?oc=5) — *Successful Farming*
+- [Warning for Nvidia Investors: S&amp;P Puts Its AA Credit Rating on Watch as Default Swaps Hit a Record](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFRvMTFUX1FLRl9WcDVRQ3d2RW5iQnN6STV6bmxqZlJSWGpET3pvX2ZLYkNfRzJQXzZuN2FhNnoyVkFheHRqdG83T3AxS1NaRDloUkVaX2JHdkhyQlNDNG1tY3gyNUJIRjZZVEY5M1JLeWlkYVZnREZ3VHdXZF9Pdy1WblAzTGtRaE1lbmM1Yw?oc=5) — *TIKR.com*
 - [Oil Futures Settles Mixed as Market Considers OPEC+ Decision](https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main) — *The Wall Street Journal — Markets*
+- [Are Corn and Soybean Futures Finding a Floor After 12 Weeks of ‘Relentless’ Selling?](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTi1UX3I1aTVjeGY5R1dOcDVDNWpZZ29Za0dMdml3WkFGZU4xQ3pDOXp0bmIwZjVrWTlUYU1fVXE2OFFMekN4QUs3R29MZDdwZEdIZGg1X3J2SDRVMUhvWWdCQ2FHbm5zdWdGUkxBRkZSUi1OWV9wUVlmVWVyckdYRFNzTEdITllTZ2xPTGRyY0JhcWNqeVF0aDEyRnR2WUJYNFNmaEs1MFJyUDhXdHBaVnVqSUVqT0pwVHc?oc=5) — *Successful Farming*
 - [HKEX adds 7-day repo rate to Swap Connect to hedge against yuan risks](https://www.scmp.com/business/banking-finance/article/3376326/hkex-adds-7-day-repo-rate-swap-connect-hedge-against-yuan-risks) — *South China Morning Post — Business*
 
 ### Fondos, ETF y flujos de inversión
@@ -655,7 +665,7 @@
 - [Investors Seek Shelter in Housing Stocks](https://www.wsj.com/finance/investing/investors-seek-shelter-in-housing-stocks-1766382e?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [New Beijing gambling rules lead investors to rethink stock bets](https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets) — *South China Morning Post — Business*
 
-## 📊 Bolsas (100)
+## 📊 Bolsas (99)
 
 ### Wall Street
 - [S&amp;P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms) — *The Economic Times (India) — Markets*
@@ -665,7 +675,7 @@
 - [S&amp;P Dow Jones, MSCI set to redraw global index classifications in 2028](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlJ4VVZTejRqTldESnMxaFVncEpnNmpLeHhJS2xabmxfbjB2aFEzRUNLc2NKMW1RN3hRZkdWenlqY3J0dVFHb1luTE9mdmpPd2gyRnM3OTVoOHdBTDJsNTBkSWlqLUhUaUI5dEF2cXFtVzNFcXJiWWQ0Q0NVY09hMVVyUjBkaGstUzVHdW90WUNmdnVPMjNUSUJtQXFaMktDTmJRR0ZCYWg3RjdBMEVGUmNSUQ?oc=5) — *Reuters — Business &amp; Markets*
 - [Nasdaq Climbs as Markets Continue to Stabilize](https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [Nasdaq jumps over 1% as AI stocks help Wall Street recoup more losses: Stock Market Live Updates](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms) — *The Economic Times (India) — Markets*
-- [El riesgo país superó los 1.000 puntos tras la caída de los bonos argentinos en Wall Street](https://news.google.com/rss/articles/CBMiugFBVV95cUxORWkwRGlDOVNBV0ZHT0pVem0taERWWklBYkJKWXBvNVBQOV9VNWRLVDdlaW80R3pfUG1CcnJPcmFnbURkd040SGZIVnJxZllMZENNeS1ZdFNvSWRfczVhckMtOHJCSXR3YUhEWmgwcnRiMGJlMlBWYXhxSF9STkw4ZEJFT1R2UW9HV0M1NjZVN1J2YlVYcWZPSzlIQjFpdUY3RmZBRWxfbXc4bzdhQ1YtNmhfX05wakdEeXfSAcIBQVVfeXFMTWtoT1hSUzhsaVRYN3l5WU1zWFhJMVp0bmJkYjhlUWJTVk1LYXVKcEpuZjc0dlBZWmpSalpEWGptVFBCYVdxT0lTU2w0UVNJTy1nbmUxOWFBRHI0eTBzTnhwTVZneHktLXdlLUR2WC1MSnZJQlhmZXFZMEwySTFyWktKOXI0YVdZV3BfY2wtYVAwSXNaWTNOMVFVZmlnc0Vhc09tOGpVVTl3OG5lM2dxSWlwTURzVWxuam5JaXNZbWFpdkE?oc=5) — *Diario Río Negro*
+- [S&amp;P 500 bear market, AI defeats inflation? A fund manager&#39;s most &#39;outrageous&#39; 2027 predictions](https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html) — *CNBC — Top News*
 
 ### Bolsas europeas
 - [Dax aktuell: Dax schließt im Plus – MDax-Aktie steigt um fast zwölf Prozent](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html) — *Handelsblatt*
@@ -690,12 +700,12 @@
 
 ### Otras noticias
 - [Franklin Templeton&#39;s Dudley Sees Strong Year for Stocks in 2027](https://www.bloomberg.com/news/videos/2026-12-01/franklin-templeton-s-dudley-sees-strong-year-for-stocks-video) — *Bloomberg — Markets*
-- [The Fed Could Spoil a Surprisingly Decent Year for Stocks](https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap](https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates) — *Bloomberg — Markets*
+- [The Fed Could Spoil a Surprisingly Decent Year for Stocks](https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [Investors Seek Shelter in Housing Stocks](https://www.wsj.com/finance/investing/investors-seek-shelter-in-housing-stocks-1766382e?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 - [European Stock Indexes Higher as Industrials, Banks Gain](https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main) — *The Wall Street Journal — Markets*
 
-## 🪙 Criptoactivos y finanzas digitales (41)
+## 🪙 Criptoactivos y finanzas digitales (42)
 
 ### Bitcoin, Ether y altcoins
 - [Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?](https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-and-altcoins-how-did-their-performance-compare-in-2026/articleshow/136317320.cms) — *The Economic Times (India) — Markets*
@@ -718,11 +728,11 @@
 - [As Trump-linked crypto token plummets, investor losses hit $1.8 billion](https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5) — *Reuters — Business &amp; Markets*
 - [Anthropic descobre método teórico para resolver cálculos complexos usados em criptografia](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-descobre-metodo-teorico-para-resolver-calculos-complexos-usados-em-criptografia.shtml) — *Folha de S.Paulo — Mercado*
 - [Anthropic says cryptography standards are vulnerable, but it poses no immediate threat](https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html) — *CNBC — Top News*
+- [Alvo de operação por esquema com criptomoedas, Onilx soma R$ 300 milhões em ações por perdas](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/alvo-de-operacao-por-esquema-com-criptomoedas-onilx-soma-r-300-milhoes-em-acoes-por-perdas.shtml) — *Folha de S.Paulo — Mercado*
 - [Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme](https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme) — *CoinDesk*
 - [Venezuelanos recorrem a dólares digitais, e transações com criptomoedas superam US$ 1 bi por mês](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/venezuelanos-recorrem-a-dolares-digitais-e-transacoes-com-criptomoedas-superam-us-1-bi-por-mes.shtml) — *Folha de S.Paulo — Mercado*
 - [Russia blocks crypto purchases by investors from &#39;unfriendly&#39; countries for six months](https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months) — *CoinDesk*
 - [Trump family’s WLFI token sinks to record low amid scrutiny of financing](https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1) — *Financial Times — Markets*
-- [Anthropic avança em pesquisa sobre criptografia, mas não ameaça segurança de dados](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-avanca-em-pesquisa-sobre-criptografia-mas-nao-ameaca-seguranca-de-dados.shtml) — *Folha de S.Paulo — Mercado*
 
 ---
 
@@ -737,8 +747,8 @@
 - [Sector privado eleva previsión de inflación para México en 2026 y mejora expectativa de crecimiento económico](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVRhZFZBVXFMSUh2U1JrejdGTzBIQmt5Q0pvSFNxMU1rMVdIVFhfdnh0RkxiU3JKRzg2a0pFNm8xMlc3QkRjTl94NmNxV1hlM0R2T3U3YWg5QnkwSFVjbWR6TmdDU2J4bTNtdFlnaEpOamhtN1kySGxFR3Q4TmpSaUhoLThybXRtbG1ydHdOVG5ISmhrMG9kT3JyeENGN0lWeFpTNXctOEo5ZG9wT0kzOGJGc0NCQzFvUllHNUlKYWdFNDJtR3YybDBtdlQ?oc=5) — *Forbes México*
 - [US Construction Spending on Data Centers Eclipses $100 Billion](https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion) — *Bloomberg — Economics*
 - [Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike](https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike) — *Bloomberg — Economics*
-- [Mientras Chile enfrenta la recesión, Perú identifica oportunidades para fortalecer su economía](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDJNYmFSZUUyMzdLOU93NkN1Qk5kQmNqM25ENi01cVF5b0lhcUIyd2pNRExQOExUcTNqLXBSaThLWTZLSFVDSHg4OUhjRjRkb0tDbkstdW9fazItUUs0Q1NZNzBqLXlTUThLSzMxdkEtWTlOYlZOdV9fNUNTYWFfemxhejdibnZxTXBr?oc=5) — *MasContainer*
 - [Analistas mejoran PIB de México; no se sentirá en bolsillos de los mexicanos por más inflación y tipo de cambio más caro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQXFvWm13V3ppSVJScXpKMGdidGVKV0NLMlM2ME91cjFoWlBZZG5DWG4zTnpWM0JnMndUVjR4ZWVfZzBVZjByNWZBeWlhX1NKTUpGUEJKV1pyVjJJRlRGT3VBcjhPRjg0MkNLaXVEZTFIMDZ2d1FnVEg3ZlNZMW9uOVU5Y2FDMkp4Y3YtcVBJY3R4R1BmeXVEc1UwbVBoZkRzQTlOalVVblgtSHNZa1ZyQnBBSGlfSU1BTm9NbmU3bWkyd1JVQVZ1XzF2YVlLd3ZIeDJiRGRpQ0psSURWdWFXUExwUXluNHBJNWxxNnExU2rSAYQCQVVfeXFMTnl6TGR3b3J0VHlWVGpCME1OUmROcHZPcFVmbkVHRjZBZFRlYlVhcEhIM0xqOHljSGFBUTRFUXdWbnhPWDR4VEk5cWFMem9uYnpHa29zSHdoRmd4ZnVJdWc1T2ZGbnpzTDgteGtiV2gyMDJLZlhXOTg2Tmx0Z1ByNjRmRnE2cXZRb2lzYmFENzBrRE1XaDRsbW53ODZCeWhnOE5wZTdhSWV4UURCNE50X2t2anl0VURYR3VQWXpudXRuMzBjNGx3TUdEaTM0Y0EwbEdMWDh5X3UtMkFNLVNQVS1UTXJvU1A0X195azRhWVlQbXMydFRvTnR2VEdfNmJKbEcxTDQ?oc=5) — *El Universal*
+- [España dará un giro migratorio, pero frenará su crecimiento](https://cincodias.elpais.com/opinion/2026-12-01/espana-dara-un-giro-migratorio-pero-frenara-su-crecimiento.html) — *El País — Economía*
 
 ### Inflación y precios
 - [South Africa Central Bank Chief Flags Potential Upgrade Gains](https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains) — *Bloomberg — Economics*
@@ -752,7 +762,6 @@
 
 ### Empleo y mercado laboral
 - [US Job Openings Rise to Highest Since 2024, Layoffs Drop](https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years) — *Bloomberg — Economics*
-- [Debilidad del peso y empleo en Estados Unidos impulsan remesas récord a México para un octubre](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEIwM1JEM3UtOFBHOTI2dEpINDNpci1HcloybFVCMnRBZ1VYc2Z4QXV4OXp4c3dlb0VyWGROZUh5dTlQYVpPV0Z3V3VrRDlrT0tOTjlzWEFOWFZWdVFNMXhDVkxUQ1pJd0hENV9DMGpPSVBUZnZIUVd3alF4TjVuTGhxcEFiUm5TaTlNWnpiSEpSVXNxVzdTaXRnUVVWSVZRZmNZX09vREVGRXVCUEpycnJjcmw5enJYUGJaQ3Vra2dlQQ?oc=5) — *Alto Nivel*
 
 ### PMI, producción y actividad
 - [UK Factories Expand Most Since May on AI, Defense, PMI Shows](https://www.bloomberg.com/news/articles/2026-12-01/uk-factories-expand-most-since-may-on-ai-defense-pmi-shows) — *Bloomberg — Economics*
@@ -762,13 +771,12 @@
 ### Otras noticias
 - [A Tax on Public Trust: Why Fighting Corruption Matters for Growth and People](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUzVFTExKbVJWY3JFMnpjV0J2b3dMeWw4SUQ1Rl93LVNhMnNUUkY2SExBTGVrUkgzLUlpd1BFZGtMbGxmUEdXQTNYZGVQcXdYdzZPaWNWUUtRZ29rVEZuNl9fUEc5elhBRjB4MG55eWpCMXpQLTBqaGJ6enBWd1RxcWJTeFdadU1QYVdHZjNMNnVmUXBmLUFqaVJMdE1QVGxLN3J0MEMtX21FRDNpbWxnejFmbFdmQS1ZZ3RvdFhZMjJYSUlVbVFPOXZlclU?oc=5) — *FMI — noticias*
 - [12th Annual Richard Goode Lecture: Innovation, Growth, and the State: Designing Policies for Dynamic Economies](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVmMyS1kzX3JINU1vMk1jTU1uTTd2SUMyMi1VS1pYb09aRzFlVGRYcXNSbU5zUVEtT1l3dWVCRzE1Ry1VNzhtM3B5alhUSzBpLUpyZDVwVTNTNGgwcldwaW5RVnVXTFVZV2d6VEJseGRfNjY2RmJ5UERmcXB3VGczdXNMdE1CWmxSYV93emFiY2VKZEx6NldFYQ?oc=5) — *FMI — noticias*
-- [Analistas elevan a 1.9% el pronóstico de crecimiento de México para 2026](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzhaSkZlRGlVMXZUaXkzcW4zQkN1NDBNbERVVXRJZUx1NTVJX2lpS3ExbHU4bTU0M1ZOMm5XNzR5c1hDNFNaLWI1VG9OeWJuRGQ3UEo2MnBzaGhIeHNjOEN5VC1mSGZYazNCZGxPSlZFRHRoN3QzMkVmWFh6R0RPQTFVbk94WUttOXlxZ2x0enJrMk9zdVMzSlppU1VOaGRnWlJv?oc=5) — *Alto Nivel*
 - [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) — *Banco Central Europeo — comunicados*
 - [Chile Economy Unexpectedly Contracts as Downturn Spreads](https://www.bloomberg.com/news/articles/2026-12-01/chile-s-economy-unexpectedly-shrinks-at-start-of-fourth-quarter) — *Bloomberg — Economics*
 - [Nikkei Asia - Business, Politics, Economy and Tech News &amp; Analysis](https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5) — *Nikkei Asia*
 - [Lagarde Is Set to Be Named WEF Chief After Leaving the ECB](https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting) — *Bloomberg — Economics*
 
-## 🏛️ Política fiscal y regulación (27)
+## 🏛️ Política fiscal y regulación (28)
 
 ### Presupuestos y déficit
 - [España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas](https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html) — *El País — Economía*
@@ -788,6 +796,7 @@
 ### Deuda pública y gestión del Tesoro
 - [Lula’s Finance Chief Woos Markets With Fiscal Discipline Pledge](https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge) — *Bloomberg — Economics*
 - [Lula da Silva analiza un nuevo paquete de ajuste fiscal para contener el crecimiento de la deuda pública](https://www.ambito.com/economia/lula-da-silva-analiza-un-nuevo-paquete-ajuste-fiscal-contener-el-crecimiento-la-deuda-publica-n6351083) — *Ámbito Financiero*
+- [Fitch maintains Zambia’s ‘B-’ credit rating, projects decline in public debt](https://news.google.com/rss/articles/CBMipAFBVV95cUxORGp3M0l6NC1CLTIwLTdYTU9NbGE0VzZsUHJNNm9NMi1rM3cxSjQtMXE5VUNEUDg5S3plbGdqTE1xdUFsUXFQZngxR1E2X0ZadnNZTDQxT1o1M3BpdTZod2xOa0JveXhVeWNWV2EwbjBudjNuS21uT09LRTVZeloxQXByd09pem41Nm5BaFJOcW96TS1ueURKRUVfV3JyWFAwbHlhTA?oc=5) — *Zambia Monitor*
 
 ### Regulación económica y competencia
 - [Facebook Co-Founder Says ‘Not an Option’ to Skip AI Regulation](https://www.bloomberg.com/news/videos/2026-12-01/facebook-co-founder-no-ai-regulation-is-not-an-option-video) — *Bloomberg — Technology*

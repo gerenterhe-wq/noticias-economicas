@@ -1,57 +1,57 @@
 {
  "fecha": "2026-12-01",
  "fecha_larga": "Martes, 1 de diciembre de 2026",
- "generado": "2026-12-01T18:48+00:00",
+ "generado": "2026-12-01T18:51+00:00",
  "totales": {
-  "noticias": 992,
+  "noticias": 996,
   "fuentes_ok": 47,
   "fuentes_total": 47,
-  "medios_distintos": 171,
+  "medios_distintos": 169,
   "idiomas": {
-   "en": 636,
-   "es": 225,
+   "en": 642,
+   "es": 223,
    "de": 40,
    "fr": 40,
    "pt": 40,
    "it": 11
   },
   "por_seccion": {
-   "internacional": 84,
-   "europa": 209,
+   "internacional": 86,
+   "europa": 211,
    "america": 186,
-   "asia-pacifico": 154,
-   "medio-oriente": 47,
-   "africa": 45,
-   "tecnologicas": 210,
-   "agroalimentarias": 72,
+   "asia-pacifico": 155,
+   "medio-oriente": 48,
+   "africa": 46,
+   "tecnologicas": 211,
+   "agroalimentarias": 71,
    "industrias-tradicionales": 71,
-   "energia": 88,
-   "banca-seguros": 57,
+   "energia": 85,
+   "banca-seguros": 59,
    "inmobiliario": 13,
-   "consumo-turismo": 16,
+   "consumo-turismo": 15,
    "sostenibilidad": 6,
-   "riesgo-pais": 63,
-   "mercados-monetarios": 90,
+   "riesgo-pais": 65,
+   "mercados-monetarios": 87,
    "mercados-financieros": 72,
-   "bolsas": 100,
-   "criptoactivos": 41,
+   "bolsas": 99,
+   "criptoactivos": 42,
    "macroeconomia": 95,
-   "politica-fiscal": 27
+   "politica-fiscal": 28
   }
  },
  "destacados": [
+  "14d3f9c167e8",
   "cb45e37a9acf",
-  "feb62dbf99df",
-  "1b1b57549556",
   "c0cd0e5b0645",
   "846b62f12d6d",
   "ef06a1f1ec49",
   "ff047ba20120",
+  "425679749047",
   "a26c9f2219e0",
   "2f054df8c863",
   "00f587ce7542",
-  "6f7cf8bb4fa0",
-  "f1fb92ce3660"
+  "f1fb92ce3660",
+  "9782dcf276a4"
  ],
  "radar": [
   {
@@ -72,7 +72,7 @@
   {
    "id": "petroleo",
    "nombre": "Petróleo (Brent / WTI)",
-   "total": 13,
+   "total": 12,
    "articulos": [
     "4a09c9fd1793",
     "8a8274b0b66a",
@@ -96,16 +96,16 @@
   {
    "id": "soja-trigo",
    "nombre": "Soja, trigo y maíz",
-   "total": 28,
+   "total": 30,
    "articulos": [
     "8218ef247e89",
+    "c92c83b338f8",
     "9894f9ddd393",
     "c2634571c9e9",
     "7fb45819971b",
     "cbe36dfe31cf",
     "5c70fc9b9e9f",
-    "34b754a743ea",
-    "970796643f34"
+    "34b754a743ea"
    ]
   },
   {
@@ -121,7 +121,7 @@
   {
    "id": "ia-chips",
    "nombre": "IA y semiconductores",
-   "total": 70,
+   "total": 69,
    "articulos": [
     "c0cd0e5b0645",
     "2f054df8c863",
@@ -150,7 +150,8 @@
   "7f182425aaed",
   "f9b9a71647be",
   "a17f414d39e7",
-  "fe5cb018f646",
+  "a19fc731f672",
+  "17d91dd762c1",
   "5084671fc64d",
   "af00e09d81da"
  ],
@@ -164,7 +165,7 @@
      "nombre": "Internacional",
      "icono": "🌐",
      "descripcion": "Economía global, organismos multilaterales, comercio y geopolítica.",
-     "total": 84,
+     "total": 86,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -241,7 +242,7 @@
      "nombre": "Europa",
      "icono": "🇪🇺",
      "descripcion": "Unión Europea, zona euro, Reino Unido y economías europeas.",
-     "total": 209,
+     "total": 211,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -278,7 +279,6 @@
        "nombre": "Alemania",
        "articulos": [
         "81f7a4a6a9a9",
-        "6f7cf8bb4fa0",
         "4adc4c66a4be",
         "bf77929506a6",
         "bc72e62791fb",
@@ -291,6 +291,7 @@
        "id": "francia",
        "nombre": "Francia",
        "articulos": [
+        "b63401424ff5",
         "345eef8b4d64"
        ]
       },
@@ -359,7 +360,6 @@
         "3377c49b7fec",
         "e0e9929018c0",
         "fc9cc53228a9",
-        "807eba04daef",
         "81d06cf37531",
         "97f8d7eddac6"
        ]
@@ -369,7 +369,8 @@
        "nombre": "EE. UU. — Casa Blanca, Congreso y Tesoro",
        "articulos": [
         "281df4a6ce00",
-        "34150729e74c"
+        "34150729e74c",
+        "1b2ea33b7a57"
        ]
       },
       {
@@ -387,19 +388,19 @@
         "f1fb92ce3660",
         "9c91e756ea54",
         "a03aa4d0d3fb",
-        "4975cc21a2bc",
-        "9650cd53846d",
         "698f9ef22e83",
         "573e893cdae7",
-        "3e836e427411"
+        "3e836e427411",
+        "0c7ae61ee524"
        ]
       },
       {
        "id": "brasil",
        "nombre": "Brasil",
        "articulos": [
-        "cecb5dbb9692",
-        "16667af06ac5"
+        "16667af06ac5",
+        "0e727e2752c7",
+        "dda9c5fcdeb5"
        ]
       },
       {
@@ -407,17 +408,23 @@
        "nombre": "Argentina",
        "articulos": [
         "dad96d60905e",
-        "8218ef247e89"
+        "8218ef247e89",
+        "546d25cb1c84"
        ]
       },
       {
        "id": "andinos",
        "nombre": "Chile, Perú, Colombia y región andina",
        "articulos": [
-        "bafb027b1d55",
-        "f499e0ef2022",
         "7619d8e359ed",
         "ebd4783ae9e0"
+       ]
+      },
+      {
+       "id": "centroamerica-caribe",
+       "nombre": "Centroamérica y Caribe",
+       "articulos": [
+        "c3a1974291ab"
        ]
       },
       {
@@ -446,7 +453,7 @@
      "nombre": "Asia-Pacífico",
      "icono": "🌏",
      "descripcion": "China, Japón, India, Corea, Sudeste Asiático y Oceanía.",
-     "total": 154,
+     "total": 155,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -466,7 +473,6 @@
         "f21a63c5c50b",
         "d1e61ca6366a",
         "847fc0fa5ebf",
-        "91808a9b191a",
         "9d918be82bfe"
        ]
       },
@@ -495,6 +501,7 @@
         "5126766dad04",
         "e62449e86e95",
         "c9017a439128",
+        "88ad94a50bea",
         "573de34cb1cf"
        ]
       },
@@ -502,6 +509,7 @@
        "id": "corea",
        "nombre": "Corea del Sur",
        "articulos": [
+        "b63401424ff5",
         "fef0c884fcf4",
         "2509731164de"
        ]
@@ -518,13 +526,6 @@
        "nombre": "Australia y Nueva Zelanda",
        "articulos": [
         "9489f2818458"
-       ]
-      },
-      {
-       "id": "general",
-       "nombre": "Otras noticias",
-       "articulos": [
-        "423402d3364f"
        ]
       }
      ],
@@ -543,7 +544,7 @@
      "nombre": "Medio Oriente",
      "icono": "🕌",
      "descripcion": "Países del Golfo, Israel, Irán, Turquía, Egipto y OPEP.",
-     "total": 47,
+     "total": 48,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -552,7 +553,6 @@
        "articulos": [
         "66bce0a86a79",
         "ce67e2897e6f",
-        "9c3f0cc6509e",
         "229a648cedd6",
         "592fc5ab5983",
         "0ff9fe8c5912",
@@ -598,6 +598,13 @@
        ]
       },
       {
+       "id": "egipto-levante",
+       "nombre": "Egipto, Levante y Norte de África",
+       "articulos": [
+        "ddd0cd921274"
+       ]
+      },
+      {
        "id": "opep",
        "nombre": "OPEP+ y geopolítica del crudo",
        "articulos": [
@@ -627,7 +634,7 @@
      "nombre": "África",
      "icono": "🌍",
      "descripcion": "África subsahariana: economías emergentes, materias primas y deuda.",
-     "total": 45,
+     "total": 46,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -660,8 +667,7 @@
         "939a975dc45f",
         "7abaefa4cfac",
         "e0735282852d",
-        "e968df7d98c7",
-        "711056b83512"
+        "e968df7d98c7"
        ]
       },
       {
@@ -680,6 +686,7 @@
        "nombre": "Recursos naturales africanos",
        "articulos": [
         "8646411dd50c",
+        "f22aed07e3be",
         "4ca6d9407944"
        ]
       },
@@ -709,7 +716,7 @@
      "nombre": "Tecnológicas",
      "icono": "💻",
      "descripcion": "Big Tech, inteligencia artificial, semiconductores, telecomunicaciones, startups y fintech.",
-     "total": 210,
+     "total": 211,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -789,13 +796,14 @@
      "nombre": "Agroalimentarias",
      "icono": "🌾",
      "descripcion": "Granos, ganadería, insumos agrícolas, clima, seguridad alimentaria e industria de alimentos.",
-     "total": 72,
+     "total": 71,
      "mostradas": 30,
      "subsecciones": [
       {
        "id": "granos",
        "nombre": "Granos y oleaginosas",
        "articulos": [
+        "c92c83b338f8",
         "9894f9ddd393",
         "5c70fc9b9e9f",
         "c2634571c9e9",
@@ -803,10 +811,10 @@
         "cbe36dfe31cf",
         "8218ef247e89",
         "94d5e800e97b",
-        "4e6de96bd779",
         "ff0a9633f15f",
         "4f175bf8cbf9",
-        "34b754a743ea"
+        "34b754a743ea",
+        "970796643f34"
        ]
       },
       {
@@ -817,8 +825,7 @@
         "565137441dc5",
         "4d6e9df2c5d6",
         "60f9d49ee485",
-        "6ff96aaa922e",
-        "469626a846c2"
+        "6ff96aaa922e"
        ]
       },
       {
@@ -826,7 +833,6 @@
        "nombre": "Ganadería y cárnicos",
        "articulos": [
         "8457242c499c",
-        "ba4af9fc4ed7",
         "67995e275411",
         "c1f4caf1bdff",
         "6171abd0fc1c",
@@ -837,6 +843,7 @@
        "id": "insumos",
        "nombre": "Fertilizantes, semillas y maquinaria agrícola",
        "articulos": [
+        "88ad94a50bea",
         "73347cecf2e5",
         "d909693bafaf",
         "7d3190dfcab6"
@@ -882,7 +889,6 @@
        "id": "automocion",
        "nombre": "Automoción y vehículo eléctrico",
        "articulos": [
-        "6f7cf8bb4fa0",
         "9693f6576334",
         "5f6ac45c0f13",
         "81f7a4a6a9a9",
@@ -892,6 +898,7 @@
         "d1e61ca6366a",
         "f95076785a53",
         "d583562b8e9b",
+        "9f86f41dae23",
         "1fd2cfea976c"
        ]
       },
@@ -967,7 +974,7 @@
      "nombre": "Energía y materias primas",
      "icono": "🛢️",
      "descripcion": "Petróleo, gas, electricidad, renovables, metales preciosos e industriales, minerales críticos.",
-     "total": 88,
+     "total": 85,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -982,8 +989,8 @@
         "d22477cc84f6",
         "ce67e2897e6f",
         "147ff89b74af",
-        "70b253ca6890",
         "590546e18823",
+        "70b253ca6890",
         "66c3d086df3b",
         "287b9e418a67",
         "28bfbef2d9ac",
@@ -994,8 +1001,7 @@
         "50ae1aa3655b",
         "c46f078d2033",
         "ab29f9be1b41",
-        "ebd4783ae9e0",
-        "b0022e9e4fbb"
+        "ebd4783ae9e0"
        ]
       },
       {
@@ -1025,6 +1031,7 @@
        "id": "general",
        "nombre": "Otras noticias",
        "articulos": [
+        "c92c83b338f8",
         "aab95b1ad6e3",
         "9c91e756ea54",
         "a03aa4d0d3fb"
@@ -1046,7 +1053,7 @@
      "nombre": "Banca, seguros y gestión de activos",
      "icono": "🏦",
      "descripcion": "Bancos, aseguradoras, gestoras, crédito privado y supervisión financiera.",
-     "total": 57,
+     "total": 59,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -1182,8 +1189,8 @@
      "nombre": "Consumo, distribución y turismo",
      "icono": "🛒",
      "descripcion": "Retail, comercio electrónico, gasto del consumidor, turismo y ocio.",
-     "total": 16,
-     "mostradas": 16,
+     "total": 15,
+     "mostradas": 15,
      "subsecciones": [
       {
        "id": "retail",
@@ -1211,7 +1218,6 @@
        "articulos": [
         "0fee1221986e",
         "66bce0a86a79",
-        "9c3f0cc6509e",
         "bb6aaf3576cd"
        ]
       },
@@ -1282,7 +1288,7 @@
      "nombre": "Riesgo país",
      "icono": "⚠️",
      "descripcion": "Calificaciones soberanas, diferenciales, deuda, impagos y riesgo político.",
-     "total": 63,
+     "total": 65,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -1300,37 +1306,31 @@
         "9cc91224485c",
         "b11768ec7e81",
         "9fd0dc851739",
+        "f22aed07e3be",
         "d8d436ddc983",
         "4589e814a877",
         "93c8b0b11604",
-        "3ee8e4a99054",
+        "0b4b3558b1b8",
+        "ddd0cd921274",
+        "2692e92849f0",
         "b566431e785c",
+        "4e02c8772e8f",
         "f1259614f87a",
-        "23cf77e1b42a",
-        "58984388fdac"
+        "23cf77e1b42a"
        ]
       },
       {
        "id": "diferenciales",
        "nombre": "Diferenciales, CDS y EMBI",
        "articulos": [
-        "feb62dbf99df",
-        "1b1b57549556",
+        "14d3f9c167e8",
         "846b62f12d6d",
         "ef06a1f1ec49",
         "ff047ba20120",
+        "425679749047",
         "dad96d60905e",
         "fc9cc53228a9",
-        "807eba04daef",
         "7a4d6f75a413"
-       ]
-      },
-      {
-       "id": "riesgo-politico",
-       "nombre": "Riesgo político e institucional",
-       "articulos": [
-        "bafb027b1d55",
-        "be123972862b"
        ]
       }
      ],
@@ -1348,7 +1348,7 @@
      "nombre": "Mercados monetarios",
      "icono": "💱",
      "descripcion": "Bancos centrales, tipos de interés, divisas, liquidez e inflación esperada.",
-     "total": 90,
+     "total": 87,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -1427,15 +1427,14 @@
        "id": "renta-fija",
        "nombre": "Renta fija y bonos soberanos",
        "articulos": [
-        "feb62dbf99df",
         "ef06a1f1ec49",
         "281df4a6ce00",
+        "425679749047",
         "34150729e74c",
         "3377c49b7fec",
         "f0d4312f742a",
         "97eb50be6c45",
         "27d3f7ff4c1b",
-        "807eba04daef",
         "b8673ce4d1cb",
         "0962ffc8a1a1",
         "5126766dad04",
@@ -1443,13 +1442,20 @@
        ]
       },
       {
+       "id": "credito-corporativo",
+       "nombre": "Crédito corporativo y high yield",
+       "articulos": [
+        "ddd0cd921274"
+       ]
+      },
+      {
        "id": "derivados-volatilidad",
        "nombre": "Derivados y volatilidad",
        "articulos": [
         "a4ecedd39e3c",
-        "3ee8e4a99054",
-        "7fb45819971b",
+        "0b4b3558b1b8",
         "c7adae368f08",
+        "7fb45819971b",
         "f21a63c5c50b"
        ]
       },
@@ -1492,7 +1498,7 @@
      "nombre": "Bolsas",
      "icono": "📊",
      "descripcion": "Renta variable mundial: índices, resultados, salidas a bolsa y operaciones corporativas.",
-     "total": 100,
+     "total": 99,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -1506,13 +1512,13 @@
         "1935a0c7a7f8",
         "a3564bd927ce",
         "b0c0a49127f1",
-        "807eba04daef",
         "e36721b6314f",
         "1c8fc33debff",
         "bfc74968d1d9",
         "57c0f01d8c61",
         "4a30e053ac18",
-        "43beebd86575"
+        "43beebd86575",
+        "e0e9929018c0"
        ]
       },
       {
@@ -1561,8 +1567,8 @@
        "nombre": "Otras noticias",
        "articulos": [
         "e8e86e3e8bf0",
-        "81d06cf37531",
         "27d3f7ff4c1b",
+        "81d06cf37531",
         "56f22c258d6d",
         "8dae447ec3e5"
        ]
@@ -1584,7 +1590,7 @@
      "nombre": "Criptoactivos y finanzas digitales",
      "icono": "🪙",
      "descripcion": "Bitcoin, stablecoins, tokenización y regulación cripto.",
-     "total": 41,
+     "total": 42,
      "mostradas": 30,
      "subsecciones": [
       {
@@ -1629,6 +1635,7 @@
         "137866b682ac",
         "3c2ea83916f5",
         "f55ed90e88b9",
+        "d692812e4b7c",
         "c46d7a54a351",
         "ca42db3b149b",
         "08a384c8dc41",
@@ -1637,8 +1644,7 @@
         "9372165543e3",
         "a3c7297a143b",
         "b003d391311c",
-        "9ac471366f36",
-        "90c2b1fbbbc7"
+        "9ac471366f36"
        ]
       }
      ],
@@ -1672,9 +1678,9 @@
         "3e836e427411",
         "384f942d2ffe",
         "97f8d7eddac6",
-        "f499e0ef2022",
         "d0c4b8d12979",
-        "86b15c239726"
+        "86b15c239726",
+        "da6c6502e83c"
        ]
       },
       {
@@ -1689,15 +1695,16 @@
         "6e6c1a16c49f",
         "a03aa4d0d3fb",
         "e54fc28c1835",
-        "edce90d64a43"
+        "edce90d64a43",
+        "ae96005d89c6",
+        "e36721b6314f"
        ]
       },
       {
        "id": "empleo",
        "nombre": "Empleo y mercado laboral",
        "articulos": [
-        "537595b32a6a",
-        "9650cd53846d"
+        "537595b32a6a"
        ]
       },
       {
@@ -1715,7 +1722,6 @@
        "articulos": [
         "c9f4af9f9634",
         "a58b559da5d1",
-        "4975cc21a2bc",
         "cab1d3303d16",
         "b2d72c777a93",
         "5a8bec4181e1",
@@ -1737,8 +1743,8 @@
      "nombre": "Política fiscal y regulación",
      "icono": "🏛️",
      "descripcion": "Presupuestos, impuestos, deuda pública, ayudas de Estado y regulación económica.",
-     "total": 27,
-     "mostradas": 27,
+     "total": 28,
+     "mostradas": 28,
      "subsecciones": [
       {
        "id": "presupuestos",
@@ -1769,7 +1775,8 @@
        "nombre": "Deuda pública y gestión del Tesoro",
        "articulos": [
         "0e727e2752c7",
-        "dda9c5fcdeb5"
+        "dda9c5fcdeb5",
+        "f22aed07e3be"
        ]
       },
       {
@@ -1816,7 +1823,24 @@
   }
  ],
  "panel": {
-  "cotizaciones": [],
+  "cotizaciones": [
+   {
+    "nombre": "Bitcoin",
+    "grupo": "Cripto",
+    "cierre": 60817.0,
+    "variacion": 4.21,
+    "fecha": "2026-12-01",
+    "proveedor": "CoinGecko"
+   },
+   {
+    "nombre": "Ether",
+    "grupo": "Cripto",
+    "cierre": 1690.49,
+    "variacion": 3.53,
+    "fecha": "2026-12-01",
+    "proveedor": "CoinGecko"
+   }
+  ],
   "bce": {
    "fecha": "2026-12-01",
    "tasas": [
@@ -1874,9 +1898,7 @@
     }
    ]
   },
-  "avisos": [
-   "cotizaciones: no disponible (RuntimeError)"
-  ]
+  "avisos": []
  },
  "fuentes": [
   {
@@ -2011,7 +2033,7 @@
    "pais": "US",
    "idioma": "en",
    "ok": true,
-   "articulos": 2,
+   "articulos": 3,
    "error": "feed principal vacío; vía Google News"
   },
   {
@@ -2209,7 +2231,7 @@
    "pais": "INT",
    "idioma": "en",
    "ok": true,
-   "articulos": 24,
+   "articulos": 30,
    "error": ""
   },
   {
@@ -2272,7 +2294,7 @@
    "pais": "CA",
    "idioma": "en",
    "ok": true,
-   "articulos": 14,
+   "articulos": 13,
    "error": ""
   },
   {
@@ -2347,7 +2369,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.08,
+   "relevancia": 6.07,
    "id": "8f520b899b62"
   },
   "de902a228986": {
@@ -2455,7 +2477,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 6.36,
+   "relevancia": 6.35,
    "id": "e0845b319a14"
   },
   "c2971c433c67": {
@@ -2552,7 +2574,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.95,
+   "relevancia": 6.94,
    "id": "00eab452cd5f"
   },
   "4f06e65adf0f": {
@@ -2882,7 +2904,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 8.12,
+   "relevancia": 8.11,
    "id": "6564db3831c2"
   },
   "ec1f55cdeff4": {
@@ -2986,7 +3008,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.01,
+   "relevancia": 6.0,
    "id": "3d1a8e0c3564"
   },
   "e939b1576617": {
@@ -3009,7 +3031,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.31,
+   "relevancia": 6.3,
    "id": "e939b1576617"
   },
   "c46f078d2033": {
@@ -3168,7 +3190,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.3,
+   "relevancia": 6.29,
    "id": "fd5625b94256"
   },
   "6d79ff744f88": {
@@ -3290,7 +3312,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.88,
+   "relevancia": 6.87,
    "id": "bc72e62791fb"
   },
   "88b869464be3": {
@@ -3402,7 +3424,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.47,
+   "relevancia": 7.46,
    "id": "147ff89b74af"
   },
   "61537b2b4777": {
@@ -3608,7 +3630,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 8.35,
+   "relevancia": 8.34,
    "id": "0227abcaf596"
   },
   "e3695fb841c4": {
@@ -3631,7 +3653,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.25,
+   "relevancia": 6.24,
    "id": "e3695fb841c4"
   },
   "e4dce4c696bd": {
@@ -3756,7 +3778,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.94,
+   "relevancia": 5.93,
    "id": "451a163d35f7"
   },
   "81f7a4a6a9a9": {
@@ -3784,7 +3806,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.74,
+   "relevancia": 7.73,
    "id": "81f7a4a6a9a9"
   },
   "c1b5b72ce0c3": {
@@ -3858,7 +3880,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.93,
+   "relevancia": 5.92,
    "id": "912921039f65"
   },
   "e75e8e28ed55": {
@@ -4047,6 +4069,29 @@
    "relevancia": 6.81,
    "id": "98829cfd3839"
   },
+  "b3515fb9603d": {
+   "titulo": "The Forgotten Prehistory of Private Funds",
+   "enlace": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main",
+   "resumen": "Plus, is there any way of escaping the AI trade?",
+   "publicado": "2026-12-01T15:55:00+00:00",
+   "fuente_id": "wsj-mercados",
+   "fuente_nombre": "The Wall Street Journal — Markets",
+   "idioma": "en",
+   "pais": "US",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "america",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.9,
+   "id": "b3515fb9603d"
+  },
   "b1b34b34be2f": {
    "titulo": "The Silicon Valley Investor Who Knows Absolutely Everyone",
    "enlace": "https://www.wsj.com/tech/ai/sarah-guo-conviction-ai-startups-vc-f3180fc0?mod=rss_Technology",
@@ -4072,31 +4117,8 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.71,
+   "relevancia": 7.7,
    "id": "b1b34b34be2f"
-  },
-  "b3515fb9603d": {
-   "titulo": "The Forgotten Prehistory of Private Funds",
-   "enlace": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main",
-   "resumen": "Plus, is there any way of escaping the AI trade?",
-   "publicado": "2026-12-01T15:55:00+00:00",
-   "fuente_id": "wsj-mercados",
-   "fuente_nombre": "The Wall Street Journal — Markets",
-   "idioma": "en",
-   "pais": "US",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.91,
-   "id": "b3515fb9603d"
   },
   "ee6ae71f44c7": {
    "titulo": "Deep Read: Wie Londons Finanzelite vom Brexit profitiert hat",
@@ -4123,7 +4145,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.21,
+   "relevancia": 6.2,
    "id": "ee6ae71f44c7"
   },
   "0d1d77d9174e": {
@@ -4379,7 +4401,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.87,
+   "relevancia": 5.86,
    "id": "20275ea9ea77"
   },
   "22c458a93c97": {
@@ -4407,7 +4429,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.77,
+   "relevancia": 6.76,
    "id": "22c458a93c97"
   },
   "121601233ce2": {
@@ -4591,7 +4613,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.85,
+   "relevancia": 5.84,
    "id": "49a73d95dbde"
   },
   "d48770178026": {
@@ -4614,7 +4636,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.85,
+   "relevancia": 5.84,
    "id": "d48770178026"
   },
   "997dd53cff0e": {
@@ -4741,7 +4763,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.14,
+   "relevancia": 6.13,
    "id": "92e63d444f74"
   },
   "3bd578382fa1": {
@@ -4764,7 +4786,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.84,
+   "relevancia": 5.83,
    "id": "3bd578382fa1"
   },
   "0d8224ba6f7e": {
@@ -5042,7 +5064,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.69,
+   "relevancia": 6.68,
    "id": "847fc0fa5ebf"
   },
   "7619d8e359ed": {
@@ -5238,7 +5260,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.96,
+   "relevancia": 6.95,
    "id": "a478b9401871"
   },
   "96f09f1d502b": {
@@ -5293,7 +5315,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 8.15,
+   "relevancia": 8.14,
    "id": "76b86b948bba"
   },
   "3cf2491e2149": {
@@ -5587,7 +5609,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.58,
+   "relevancia": 6.57,
    "id": "ab29f9be1b41"
   },
   "ebd4783ae9e0": {
@@ -5615,7 +5637,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.55,
+   "relevancia": 6.54,
    "id": "ebd4783ae9e0"
   },
   "c651ae77a8d9": {
@@ -5643,7 +5665,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.25,
+   "relevancia": 6.24,
    "id": "c651ae77a8d9"
   },
   "53af0b6897db": {
@@ -5666,7 +5688,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.25,
+   "relevancia": 6.24,
    "id": "53af0b6897db"
   },
   "34150729e74c": {
@@ -5699,7 +5721,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 8.05,
+   "relevancia": 8.04,
    "id": "34150729e74c"
   },
   "9693f6576334": {
@@ -5881,7 +5903,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.53,
+   "relevancia": 6.52,
    "id": "b2d72c777a93"
   },
   "81d06cf37531": {
@@ -5916,7 +5938,7 @@
     "dolar-fed"
    ],
    "tambien_en": [],
-   "relevancia": 6.52,
+   "relevancia": 6.51,
    "id": "81d06cf37531"
   },
   "56f22c258d6d": {
@@ -5949,7 +5971,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.51,
+   "relevancia": 6.5,
    "id": "56f22c258d6d"
   },
   "e54fc28c1835": {
@@ -6056,7 +6078,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.59,
+   "relevancia": 5.58,
    "id": "7ec968a0f97a"
   },
   "d4833253cb3e": {
@@ -6084,7 +6106,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.19,
+   "relevancia": 6.18,
    "id": "d4833253cb3e"
   },
   "9489f2818458": {
@@ -6198,7 +6220,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.65,
+   "relevancia": 7.64,
    "id": "97eb50be6c45"
   },
   "6e6c1a16c49f": {
@@ -6226,7 +6248,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.42,
+   "relevancia": 6.41,
    "id": "6e6c1a16c49f"
   },
   "c34b457b45f1": {
@@ -6317,7 +6339,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.11,
+   "relevancia": 6.1,
    "id": "6f13008f9e80"
   },
   "c8b84f7f9cc0": {
@@ -6480,7 +6502,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.55,
+   "relevancia": 7.54,
    "id": "f05f26876763"
   },
   "8dae447ec3e5": {
@@ -6556,7 +6578,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.64,
+   "relevancia": 6.63,
    "id": "158552deac91"
   },
   "c65070ab1c04": {
@@ -6719,7 +6741,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.15,
+   "relevancia": 6.14,
    "id": "9a276704f82b"
   },
   "673c0187675b": {
@@ -6780,7 +6802,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.02,
+   "relevancia": 7.01,
    "id": "9ed62258bb0f"
   },
   "01a6e6910ece": {
@@ -6788,8 +6810,8 @@
    "enlace": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
    "resumen": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
    "publicado": "2026-12-01T05:00:38+00:00",
-   "fuente_id": "ft",
-   "fuente_nombre": "Financial Times",
+   "fuente_id": "ft-mercados",
+   "fuente_nombre": "Financial Times — Markets",
    "idioma": "en",
    "pais": "GB",
    "prioridad": 1,
@@ -6841,6 +6863,34 @@
    "relevancia": 6.08,
    "id": "15f537f2dcb7"
   },
+  "dd2021315687": {
+   "titulo": "World’s biggest miners suffer $500bn hit as AI boom fades",
+   "enlace": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+   "resumen": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
+   "publicado": "2026-12-01T05:00:28+00:00",
+   "fuente_id": "ft-mercados",
+   "fuente_nombre": "Financial Times — Markets",
+   "idioma": "en",
+   "pais": "GB",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "industrias-tradicionales",
+     "subseccion": "mineria",
+     "puntos": 4
+    },
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "ia",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.78,
+   "id": "dd2021315687"
+  },
   "7e9579d674eb": {
    "titulo": "Trump is making his tariff wall impossible to dismantle",
    "enlace": "https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f",
@@ -6870,34 +6920,6 @@
    "tambien_en": [],
    "relevancia": 6.08,
    "id": "7e9579d674eb"
-  },
-  "dd2021315687": {
-   "titulo": "World’s biggest miners suffer $500bn hit as AI boom fades",
-   "enlace": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
-   "resumen": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
-   "publicado": "2026-12-01T05:00:28+00:00",
-   "fuente_id": "ft-mercados",
-   "fuente_nombre": "Financial Times — Markets",
-   "idioma": "en",
-   "pais": "GB",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "industrias-tradicionales",
-     "subseccion": "mineria",
-     "puntos": 4
-    },
-    {
-     "seccion": "tecnologicas",
-     "subseccion": "ia",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.78,
-   "id": "dd2021315687"
   },
   "3c1899769fe5": {
    "titulo": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
@@ -7043,34 +7065,6 @@
    "relevancia": 6.06,
    "id": "75457c572ea1"
   },
-  "86b15c239726": {
-   "titulo": "España dará un giro migratorio, pero frenará su crecimiento",
-   "enlace": "https://cincodias.elpais.com/opinion/2026-12-01/espana-dara-un-giro-migratorio-pero-frenara-su-crecimiento.html",
-   "resumen": "PP y Vox carecen de alternativa clara para un modelo que ha sostenido la expansión económica",
-   "publicado": "2026-12-01T04:40:00+00:00",
-   "fuente_id": "elpais-economia",
-   "fuente_nombre": "El País — Economía",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "espana",
-     "puntos": 5
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "pib",
-     "puntos": 5
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 6.06,
-   "id": "86b15c239726"
-  },
   "c3c0d7ff8da1": {
    "titulo": "Keynes y Hayek libran una oportuna guerra teatral",
    "enlace": "https://cincodias.elpais.com/opinion/2026-12-01/keynes-y-hayek-libran-una-oportuna-guerra-teatral.html",
@@ -7096,31 +7090,8 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.46,
+   "relevancia": 5.45,
    "id": "c3c0d7ff8da1"
-  },
-  "703937f4e152": {
-   "titulo": "Las claves: el difícil equilibrio entre el poder tecnológico y el democrático",
-   "enlace": "https://cincodias.elpais.com/opinion/2026-12-01/las-claves-el-dificil-equilibrio-entre-el-poder-tecnologico-y-el-democratico.html",
-   "resumen": "Jensen Huang comparecerá ante varios comités de la Cámara de Representantes y del Senado",
-   "publicado": "2026-12-01T04:40:00+00:00",
-   "fuente_id": "elpais-economia",
-   "fuente_nombre": "El País — Economía",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "tecnologicas",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.46,
-   "id": "703937f4e152"
   },
   "7437f7de8f8b": {
    "titulo": "Cien días para cambiar de tono y una legislatura para los retos estructurales",
@@ -7142,8 +7113,59 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.16,
+   "relevancia": 5.15,
    "id": "7437f7de8f8b"
+  },
+  "703937f4e152": {
+   "titulo": "Las claves: el difícil equilibrio entre el poder tecnológico y el democrático",
+   "enlace": "https://cincodias.elpais.com/opinion/2026-12-01/las-claves-el-dificil-equilibrio-entre-el-poder-tecnologico-y-el-democratico.html",
+   "resumen": "Jensen Huang comparecerá ante varios comités de la Cámara de Representantes y del Senado",
+   "publicado": "2026-12-01T04:40:00+00:00",
+   "fuente_id": "elpais-economia",
+   "fuente_nombre": "El País — Economía",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "general",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.45,
+   "id": "703937f4e152"
+  },
+  "86b15c239726": {
+   "titulo": "España dará un giro migratorio, pero frenará su crecimiento",
+   "enlace": "https://cincodias.elpais.com/opinion/2026-12-01/espana-dara-un-giro-migratorio-pero-frenara-su-crecimiento.html",
+   "resumen": "PP y Vox carecen de alternativa clara para un modelo que ha sostenido la expansión económica",
+   "publicado": "2026-12-01T04:40:00+00:00",
+   "fuente_id": "elpais-economia",
+   "fuente_nombre": "El País — Economía",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "espana",
+     "puntos": 5
+    },
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "pib",
+     "puntos": 5
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 6.05,
+   "id": "86b15c239726"
   },
   "0fee1221986e": {
    "titulo": "Cruise boom lifts Ocean Terminal passenger numbers by 50% amid Hong Kong tourism recovery",
@@ -7170,7 +7192,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.36,
+   "relevancia": 6.35,
    "id": "0fee1221986e"
   },
   "360380a0a2c8": {
@@ -7216,7 +7238,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.45,
+   "relevancia": 5.44,
    "id": "d2418ebf1d23"
   },
   "2a15e08ff0b0": {
@@ -7239,7 +7261,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.15,
+   "relevancia": 5.14,
    "id": "2a15e08ff0b0"
   },
   "b0f406958922": {
@@ -7295,7 +7317,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.94,
+   "relevancia": 6.93,
    "id": "09c800706e0f"
   },
   "1b3710bfd843": {
@@ -7320,6 +7342,29 @@
    "tambien_en": [],
    "relevancia": 5.73,
    "id": "1b3710bfd843"
+  },
+  "345eef8b4d64": {
+   "titulo": "La crisis del fuel se ceba con las ‘low cost’ y acelera la integración del sector aéreo en Europa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-crisis-del-fuel-se-ceba-con-las-low-cost-y-acelera-la-integracion-del-sector-aereo-en-europa.html",
+   "resumen": "Un informe de la agencia Scope Ratings aprecia una mayor resistencia de IAG, Lufthansa y Air France-KLM por su margen para trasladar la presión de los costes al precio de los billetes",
+   "publicado": "2026-12-01T04:15:00+00:00",
+   "fuente_id": "elpais-economia",
+   "fuente_nombre": "El País — Economía",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "francia",
+     "puntos": 6
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 6.33,
+   "id": "345eef8b4d64"
   },
   "434fa7f233a0": {
    "titulo": "La banca confía en que el nuevo Gobierno ponga fin al impuesto al sector en los próximos meses",
@@ -7348,29 +7393,6 @@
    "tambien_en": [],
    "relevancia": 6.03,
    "id": "434fa7f233a0"
-  },
-  "345eef8b4d64": {
-   "titulo": "La crisis del fuel se ceba con las ‘low cost’ y acelera la integración del sector aéreo en Europa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-crisis-del-fuel-se-ceba-con-las-low-cost-y-acelera-la-integracion-del-sector-aereo-en-europa.html",
-   "resumen": "Un informe de la agencia Scope Ratings aprecia una mayor resistencia de IAG, Lufthansa y Air France-KLM por su margen para trasladar la presión de los costes al precio de los billetes",
-   "publicado": "2026-12-01T04:15:00+00:00",
-   "fuente_id": "elpais-economia",
-   "fuente_nombre": "El País — Economía",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "francia",
-     "puntos": 6
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 6.33,
-   "id": "345eef8b4d64"
   },
   "fe15ff531f9e": {
    "titulo": "Carney Warns AI Security Risk Will Grow After Canada Cyberattack",
@@ -7445,7 +7467,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.05,
+   "relevancia": 5.04,
    "id": "51bc2220eea4"
   },
   "0d4963cab983": {
@@ -7679,7 +7701,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.76,
+   "relevancia": 5.75,
    "id": "a7f779bf445a"
   },
   "2218d047447b": {
@@ -7702,7 +7724,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.75,
+   "relevancia": 5.74,
    "id": "2218d047447b"
   },
   "9782dcf276a4": {
@@ -7763,7 +7785,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.11,
+   "relevancia": 5.1,
    "id": "bf62af1b79cb"
   },
   "0fad0d15c6bb": {
@@ -7847,7 +7869,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.99,
+   "relevancia": 5.98,
    "id": "1b2ea33b7a57"
   },
   "5e0413d43a61": {
@@ -7901,29 +7923,6 @@
    "relevancia": 6.88,
    "id": "038109fb4cef"
   },
-  "82e19ccb5dc8": {
-   "titulo": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-   "enlace": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
-   "resumen": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend trading starting in January.",
-   "publicado": "2026-11-30T22:57:00+00:00",
-   "fuente_id": "wsj-tech",
-   "fuente_nombre": "The Wall Street Journal — Tech",
-   "idioma": "en",
-   "pais": "US",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "tecnologicas",
-     "subseccion": "ia",
-     "puntos": 6
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.98,
-   "id": "82e19ccb5dc8"
-  },
   "1e93b630819a": {
    "titulo": "Opinion | An Affordable Housing Credit Warning",
    "enlace": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a?mod=rss_markets_main",
@@ -7944,8 +7943,31 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.08,
+   "relevancia": 5.07,
    "id": "1e93b630819a"
+  },
+  "82e19ccb5dc8": {
+   "titulo": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+   "enlace": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
+   "resumen": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend trading starting in January.",
+   "publicado": "2026-11-30T22:57:00+00:00",
+   "fuente_id": "wsj-tech",
+   "fuente_nombre": "The Wall Street Journal — Tech",
+   "idioma": "en",
+   "pais": "US",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "ia",
+     "puntos": 6
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.97,
+   "id": "82e19ccb5dc8"
   },
   "0463c18dba66": {
    "titulo": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
@@ -8027,7 +8049,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 7.72,
+   "relevancia": 7.71,
    "id": "88a75d7ae129"
   },
   "8ebb5af5d6ff": {
@@ -8149,7 +8171,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.18,
+   "relevancia": 6.17,
    "id": "6ea92db0799e"
   },
   "c7adae368f08": {
@@ -8500,7 +8522,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.29,
+   "relevancia": 5.28,
    "id": "5c89f770a0f0"
   },
   "88a8eadf1a7b": {
@@ -8546,7 +8568,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.68,
+   "relevancia": 4.67,
    "id": "685c5c8a6e6e"
   },
   "4a56dd3e6e7a": {
@@ -8671,7 +8693,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.24,
+   "relevancia": 4.23,
    "id": "b5eec978dfe6"
   },
   "b882aa464095": {
@@ -8887,7 +8909,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.56,
+   "relevancia": 5.55,
    "id": "6fc1392c3ad6"
   },
   "776060131873": {
@@ -9035,7 +9057,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.39,
+   "relevancia": 6.38,
    "id": "b4e8bb0a00c2"
   },
   "ef149ce2db98": {
@@ -9140,39 +9162,6 @@
    "relevancia": 6.37,
    "id": "5cc00fc40bc3"
   },
-  "6f7cf8bb4fa0": {
-   "titulo": "Ford to end car production in Germany after nearly a century",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T16:49:59+00:00",
-   "fuente_id": "reuters",
-   "fuente_nombre": "Reuters — Business & Markets",
-   "idioma": "en",
-   "pais": "GB",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "industrias-tradicionales",
-     "subseccion": "automocion",
-     "puntos": 6
-    },
-    {
-     "seccion": "europa",
-     "subseccion": "alemania",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [
-    {
-     "fuente": "The Guardian — Business",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUdvWmlFdmJIYVN6YThpRUVaWFZlUnRBLUZQYVZQTVlGM3pIU3ROREEyM0duT21Kaks0WVBKTEZyR1Ywb0dkeTBmTngtTzVFaU94dk1KSXlOWXR2aWUyWS04TDRTbWM2N2E0YzdpSEZGNXU2bWFGbXRIc3Z5RWV0aTFsNG9vTDU4cmhfQTBBN25mVTBOSGtlZDlabHQ2UlE?oc=5"
-    }
-   ],
-   "relevancia": 9.17,
-   "id": "6f7cf8bb4fa0"
-  },
   "3abe86b17534": {
    "titulo": "Douloureuse purge immobilière",
    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGU5TkJnV1ZMSURKal9mdndfZ19fOXRrY0FyRlN2ODctMFZyQ1Z2OXFOdUpjSmw2VkhZaFhWX3dpNUtOYkl3THVoZTVzdThWX1AxTVRFdHcydGJxUVlaLW5wdzVaYlhiSVRCTzVoVENGdFZDQmN4REtxcGxHdnZUNXdVeUVGVWNKMVBmMDBqSzc2ZlFW?oc=5",
@@ -9193,7 +9182,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.47,
+   "relevancia": 5.46,
    "id": "3abe86b17534"
   },
   "a9725b028ccd": {
@@ -9216,7 +9205,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.46,
+   "relevancia": 5.45,
    "id": "a9725b028ccd"
   },
   "bc8015fd49c6": {
@@ -9320,7 +9309,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 6.35,
+   "relevancia": 6.34,
    "id": "d768fe722a17"
   },
   "eaa9cdde3919": {
@@ -9366,7 +9355,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.42,
+   "relevancia": 5.41,
    "id": "64a62e73eeef"
   },
   "c9f4af9f9634": {
@@ -9496,7 +9485,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.41,
+   "relevancia": 5.4,
    "id": "2bd4c0a0e236"
   },
   "e0b45cd9a957": {
@@ -9519,7 +9508,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.31,
+   "relevancia": 6.3,
    "id": "e0b45cd9a957"
   },
   "40631cd0dcfa": {
@@ -9557,7 +9546,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.7,
+   "relevancia": 5.69,
    "id": "40631cd0dcfa"
   },
   "74a2e1902885": {
@@ -9631,7 +9620,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.25,
+   "relevancia": 6.24,
    "id": "fca199fd9a30"
   },
   "fca1eb571c4a": {
@@ -9654,7 +9643,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.35,
+   "relevancia": 5.34,
    "id": "fca1eb571c4a"
   },
   "522e9fff11d4": {
@@ -9723,7 +9712,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.61,
+   "relevancia": 5.6,
    "id": "83ce0068969a"
   },
   "5aefec0a3d67": {
@@ -9746,7 +9735,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.31,
+   "relevancia": 5.3,
    "id": "5aefec0a3d67"
   },
   "5b0b7684e137": {
@@ -9795,6 +9784,34 @@
    "relevancia": 5.28,
    "id": "a82720c17fd6"
   },
+  "b63401424ff5": {
+   "titulo": "France opposes extending 'Made in Europe' car scheme to Japan, South Korea",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVZrOXIwUHg3d3pNMS0wYV9waEtyY09VTWduT3dTZjNPQUh4ekFtWjFOUnNUNExvSEdVQjNlM25OMGNPMGVfNWRCOFQ5WFluSVNJNG5GblNDQlVTY2lBMEtuRzhfcVU3eVkwdjExVmxRVE1KekV3MGt5aVRrSzUyNUJBUms4SEQ3MEY4WUtCeWNQelpDeV9ncFI5RXpPUVpjbHByS1VraURJUFJodGVPZXF3T21kYkE?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T13:44:00+00:00",
+   "fuente_id": "nikkei-asia",
+   "fuente_nombre": "Nikkei Asia",
+   "idioma": "en",
+   "pais": "JP",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "asia-pacifico",
+     "subseccion": "corea",
+     "puntos": 11
+    },
+    {
+     "seccion": "europa",
+     "subseccion": "francia",
+     "puntos": 6
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 7.96,
+   "id": "b63401424ff5"
+  },
   "57da850fcfa8": {
    "titulo": "MARIA TERESA JUNQUERA ROMERO Información del ejecutivo o administrador y su cargo.",
    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXhFRFk2dUpkaktENlhZcjFqVzB5TzllMTItanFZN2pZVzhmcDNQMmdET0ZDS2N5QVYtRE9sd0VhRkRCYnZ1QjZiQVJya29EOWc5eWJVWDZub1pkZm1xejNpel9wcXl0SWhaM29SekZhaWtrcUE3WFN3UFE5Mmk2YnU3eGFQNkp2Q2FPWURaTmRQZVpQVzhSdzV3?oc=5",
@@ -9815,7 +9832,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.26,
+   "relevancia": 5.25,
    "id": "57da850fcfa8"
   },
   "02ee78098d8b": {
@@ -9838,7 +9855,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.26,
+   "relevancia": 5.25,
    "id": "02ee78098d8b"
   },
   "6edf56d21d2d": {
@@ -9861,7 +9878,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.25,
+   "relevancia": 5.24,
    "id": "6edf56d21d2d"
   },
   "58bbd95086e3": {
@@ -9884,7 +9901,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.24,
+   "relevancia": 5.23,
    "id": "58bbd95086e3"
   },
   "db19e4194617": {
@@ -9935,7 +9952,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.52,
+   "relevancia": 5.51,
    "id": "436910496ee8"
   },
   "179db2489828": {
@@ -9986,7 +10003,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.1,
+   "relevancia": 6.09,
    "id": "1f55524b86e1"
   },
   "29ef4f21d99b": {
@@ -10009,7 +10026,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.2,
+   "relevancia": 5.19,
    "id": "29ef4f21d99b"
   },
   "5a8bec4181e1": {
@@ -10165,6 +10182,29 @@
    "relevancia": 5.16,
    "id": "776133a89c47"
   },
+  "507c55fcb467": {
+   "titulo": "ADRIANA MOLINA GIMENEZ Información del ejecutivo o administrador y su cargo.",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUlNWTHhoZlV1WXljZmdHdURxOGxDb1N3b05uUDVMZUpsLU9yeGJubkRVeTJfeFBmVUNnV1NaWktkMzAzeGhpdUtOSGNhcHJYQ0tIV2o0OEs1SkxmNGI3Q01DdG5wU0dXc3ZmZDNDa1pNQ2xBamYwREl3V1BUcHdVelhYWHpmcU15RlU0Z3dEcUk?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T12:01:30+00:00",
+   "fuente_id": "expansion",
+   "fuente_nombre": "Expansión",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.14,
+   "id": "507c55fcb467"
+  },
   "8ca35415a956": {
    "titulo": "Ford tourne la page d'un siècle d'histoire à Cologne, symbole de la crise de l'automobile européenne face à la Chine",
    "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNmk2UURYcGpCbFFJdXQ5Z09WY0NOTFZUVXhQa1dCVXZ6NkRQcjRzbHB1ZXZLVlBqeURKUDB1Tk1hZW91TWtTdTFDNEJkTzRxMTN5cmUwOGFZcnZKTG1QSnA5RzMwQjRqYnliakpZMW5jV1pOWFktV1NRT2NacGFrNEFaYWk4N2pFTTZrNTNwNkxJRzlfTGUxaC1VclRvSktBUF94UWYwY1FvMVItQktnb3JJYlZObzQ3Ui02MG5QWU9OMWxsbVo1X2dpOVVzZ2NDNURjcXMwSHdkcTFXQXZLaUJFc2JNWFpweVpRQk43Q0xyM0JWV3VtU21ka1lmTXh6b05vbkpB?oc=5",
@@ -10185,7 +10225,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.45,
+   "relevancia": 5.44,
    "id": "8ca35415a956"
   },
   "b9880b4a9547": {
@@ -10208,7 +10248,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.13,
+   "relevancia": 5.12,
    "id": "b9880b4a9547"
   },
   "33b284840818": {
@@ -10323,7 +10363,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.39,
+   "relevancia": 5.38,
    "id": "68d745d72d1e"
   },
   "1344bfd1e0f7": {
@@ -10372,6 +10412,29 @@
    "relevancia": 5.08,
    "id": "e31cd486c783"
   },
+  "84b014490272": {
+   "titulo": "JAVIER HERNANDEZ MIGUEL Información del ejecutivo o administrador y su cargo.",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjhjdm5Ubzh4b0R2U3VBajdqbVVXTlVmenFPek5WWDNIWHZzY3lLZm5uUk5ldjczRzltY0VFWXo3U2Y1QVlLVGI4dVVQS1RXNmlJRFhXREZ2VU5tZWlsX2Ztc3p0R2ZPR3JrSVRWemc2MEZXOTlRdzg1QTZFcFJQellCVm55MV9EdVFBaWoyanVhTk41?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T10:53:21+00:00",
+   "fuente_id": "expansion",
+   "fuente_nombre": "Expansión",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.07,
+   "id": "84b014490272"
+  },
   "db8a01471f71": {
    "titulo": "MARIA REYES CERREDA CASTELAO Información del ejecutivo o administrador y su cargo.",
    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjg2NktTMTFtQ1lqNXd6aHRWMkVoLTdXMjVFQy1HaTlCN01Qb3BDb0lTYUlvSVZlNE12cWxNb1g3ZW5BOU1aV0lXNmlGUnNpX0JBTnNtUTZJWGVLdnI4eHFraUdQN2F4dUEwTV9NbnBCcWdoMHVTWnczdlMwQXdQUW1RVHdiSExYbUdJYlNjcndCTVJZTGptOElGWQ?oc=5",
@@ -10395,29 +10458,6 @@
    "relevancia": 5.07,
    "id": "db8a01471f71"
   },
-  "e97c4e3e9024": {
-   "titulo": "FRANCISCO JAVIER ARGAYA LARCUEN Información del ejecutivo o administrador y su cargo.",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxObnhZZ3VhWkJLcXpjZXhFSHlmVGpYb2hqY29wQ01YSnlTMlZhVDkxNGdSNmhqRUt6ZlFaMW5QbVJlVk9CcXBZNDdpN2pEUXBEaFp3MndtRFRCZTltejVJa1ZVeVU3WHk5OERFMFVEeU9YVkpGVGQwaUJJamtvb3ZBVHFBWkVfUEFiNEhveEZWaENYdGc1ZG0yNVloV3VLUQ?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T10:53:20+00:00",
-   "fuente_id": "expansion",
-   "fuente_nombre": "Expansión",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.07,
-   "id": "e97c4e3e9024"
-  },
   "f87174e6a180": {
    "titulo": "GONZALO SANCHEZ GASTON Información del ejecutivo o administrador y su cargo.",
    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWNIUDhhUE9lYjQyaDdVRkVoTWRSQlR4YnhLZ0Z4Mk1HTXQ3ZGdMMFFOb2d1NmtqM0tNbGlEZ19ZZWRBc3luNFVCdjFzTjgyRHd0YjVMZW00dDBWelVRWmo5aXdWTGY3R3h0VTY3UWpSQTBwMUpwdEd6ZzMtZVlYVXJLUTRETW5vbHVsT2JublZEUzA?oc=5",
@@ -10440,29 +10480,6 @@
    "tambien_en": [],
    "relevancia": 5.97,
    "id": "f87174e6a180"
-  },
-  "83edc250cd48": {
-   "titulo": "RAFAEL CANO GALLARDO Información del ejecutivo o administrador y su cargo.",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjVTT3N5WnIyZk1uZW45cW1idkdHR3pTVm5PM1lkME9aSmpoUXhYeklWdHZDcERmNDNXODhHRGlpaXpvVldJekRFeVpJcjFDclc4SXhGS0xOODkxT2E5U0JiMEI0SFZBa254WVFzVlZLSGlYbk5iTU9GbmhNMlZFYTdnUkF3V1BGTEFUV05n?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T10:53:20+00:00",
-   "fuente_id": "expansion",
-   "fuente_nombre": "Expansión",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.07,
-   "id": "83edc250cd48"
   },
   "915920dd9151": {
    "titulo": "MANUEL AHICART MINGOTE Información del ejecutivo o administrador y su cargo.",
@@ -10556,6 +10573,29 @@
    "relevancia": 5.07,
    "id": "092da5f87ade"
   },
+  "ad7cfbdbf677": {
+   "titulo": "RAFAEL ABENOZA CAMPODARVE Información del ejecutivo o administrador y su cargo.",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbk9Xd3RMQkIxNDFPckg5U0EyMlcxVF9xMjdzazVkUGVhZHhrdFp4LTUzWFExNVlGbFVNcUxWN25hLVNNX2xIRXJXZmZxckxRT09wTmJBc2RUMDNoZVBoT0pvU3BfUWhYekozUk4xOWNrcEVuWXpVdG9TLXFpUV92U205UzJBbUYyY1ZHSVFXcTdCZUJi?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T10:53:19+00:00",
+   "fuente_id": "expansion",
+   "fuente_nombre": "Expansión",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.07,
+   "id": "ad7cfbdbf677"
+  },
   "a6b8ad16c0ce": {
    "titulo": "Malaysia backs US chip controls but rejects investment restrictions",
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeW1JZGtSa1RuZ0FDcllzT2FMS0V5dmdHak04bHVoWmFCaUUyNEg5YmYwYm8zT3RpbmdhWm5vNjBUMGJQTHJPVklwRENfdjNQNU9td0F2RldoVW9qcjJXQ0dXYnEzSjdWWXYySDZSbEtDcFdoOWdJdC0tMHBVbVBqTC1oalFlbTdRbDV2OU5xNnJ5bFhJSUdrS0ZNZExpSmRGMDViYlA4VVEtd09Zci1zRl9aazFXZnVrZHFCQ3hXQ3AtNnBCUDBHdWF0MXMxeENQVmU0bE03RTZ3QQ?oc=5",
@@ -10581,7 +10621,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.93,
+   "relevancia": 5.92,
    "id": "a6b8ad16c0ce"
   },
   "2b719633e935": {
@@ -10673,7 +10713,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.0,
+   "relevancia": 4.99,
    "id": "44b2cac34461"
   },
   "fb2a53ef470b": {
@@ -10823,7 +10863,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.86,
+   "relevancia": 5.85,
    "id": "8fe20fc40dd0"
   },
   "cf970affbe01": {
@@ -10920,7 +10960,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.2,
+   "relevancia": 5.19,
    "id": "a8752aaa53ea"
   },
   "f17710136d34": {
@@ -10989,7 +11029,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.88,
+   "relevancia": 4.87,
    "id": "d8fa4df23442"
   },
   "667304624015": {
@@ -11035,7 +11075,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.85,
+   "relevancia": 4.84,
    "id": "b919f5c22855"
   },
   "154c93786321": {
@@ -11084,75 +11124,6 @@
    "relevancia": 4.84,
    "id": "afc5ca291231"
   },
-  "77aed1a53c8e": {
-   "titulo": "BREMEN TITO VERGARA QUIÑONEZ Información del ejecutivo o administrador y su cargo.",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSk83SnZ1Ym5aVk03OEt4dHJGbWQ3bldDcllOdDc5OFBteEVsbDhSelhLaTdMQUFKdFY4OHZJdHBQUzhwNGp5VlAwYjJFcjhrcm9yWV9rQ3pwaVJrUUdETTFhTGZWdjFJY0Fva250MHRlQjVDOUNocm1xZ2h2eWcyLXpheXZPZWlpNExkbERONXh2QlJjd3V0SnRhVQ?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T07:22:04+00:00",
-   "fuente_id": "expansion",
-   "fuente_nombre": "Expansión",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 4.84,
-   "id": "77aed1a53c8e"
-  },
-  "776c9cba9ad8": {
-   "titulo": "LIDIA MARIA CAMPILLO AGUILAR Información del ejecutivo o administrador y su cargo.",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2ZHV09Qa3ZyTGExSVcweUVVMGdVeDE4bTNKOGZEX3JxemppSFN4YWdsVkVBS19DM2lHN29zM0c1Q0JLbEIySGV4dG5idmV5VzNaME45SWxVUHJ3RzFGSk5EbDJ3TWxSTUtuRTNlVVV2R0EwM1dUUERpb040bDFIQ0owOFNNb001UUt3WFpKTUNNQzdRUVFyRDJGdw?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T07:22:04+00:00",
-   "fuente_id": "expansion",
-   "fuente_nombre": "Expansión",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 4.84,
-   "id": "776c9cba9ad8"
-  },
-  "c1f2b3e09e35": {
-   "titulo": "CARMINE MICHELE PANETTIERE Información del ejecutivo o administrador y su cargo.",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeld4NmtVQmNfTlZnSjA1bUtzNEI4SXRUdG1hMzd4OGk0S2duVlBKbUpXN1llR2FIZGE5emRCWnhxZ1hsZ29YeGVNMGFJNXZDZU92dllwc2NmTGZfV1N2N0c1ZFFNZnlDSVVNai0xVkJ1ekFNUlpIdWVlYjVkbGRUcXQtNy1JLUhQa0M2dV8wNUhPdWRySDhUcg?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T07:22:04+00:00",
-   "fuente_id": "expansion",
-   "fuente_nombre": "Expansión",
-   "idioma": "es",
-   "pais": "ES",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "europa",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 4.84,
-   "id": "c1f2b3e09e35"
-  },
   "0b142e25902b": {
    "titulo": "VinFast buys its way into Mexico amid stalled US factory plan",
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlpsQ1FNUi1kUmZaYmtJQXROQW93MTc3WTdjUWlaUmpGaWhwZlRUVnBHM2J4OVc4WnJVSzFleGtsdVhrbkZoemJjN015MkJFTktHdkY3R3hXZGJYY080YWJraG13Y0piUkVSUnF0NnFmTEgya2wzdktnc0Vwakw2NkExRENPR2l1SnJid1BrZDd1UTIxZ2VVR0g5X1JManh6R3pDUXF1WUZvdw?oc=5",
@@ -11178,7 +11149,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.13,
+   "relevancia": 5.12,
    "id": "0b142e25902b"
   },
   "a87ad56b0831": {
@@ -11237,6 +11208,34 @@
    "relevancia": 5.12,
    "id": "274ea87d7878"
   },
+  "88ad94a50bea": {
+   "titulo": "Indian farmers find relief with heat-resistant seeds as El Nino intensifies",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm5Qby1TQnNXd245UGJIdG5Lbk9xUUlWbXdqcDRLLUwzVWJvTDFzcGEwd2tIX3FuMHFQNlptaVdFbnhvNWxvWXhrdFBKNTl0MExQUUIzN3h0ZXR6Qnp3U1c4eFpBeHJjZWpwQzRtUXlobnZrUGRxbGljbWZDSWVtYzdCanVnM25sMEtJQUpGbWJ1aGRfeTRpR2N6TUlnbUhDc04zT0JILUZvLW1BVGNXVEw1cm5XOVpsemhVSA?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T07:02:00+00:00",
+   "fuente_id": "nikkei-asia",
+   "fuente_nombre": "Nikkei Asia",
+   "idioma": "en",
+   "pais": "JP",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "agroalimentarias",
+     "subseccion": "insumos",
+     "puntos": 9
+    },
+    {
+     "seccion": "asia-pacifico",
+     "subseccion": "india",
+     "puntos": 5
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 6.91,
+   "id": "88ad94a50bea"
+  },
   "9603f7ad7e7d": {
    "titulo": "De Dior a Guerlain: los calendarios de Adviento más deseados",
    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXVxdnZqb01NdDBoai1DSjlEVVZoWTRXWHFkcWJTeW5MTjVwU3V3UXdsYTVDWHV6eHhJd1ZUT0o3eFFMMXctMVUxeUd5MkRmUHVWN0F0NWlqQmM5UElyZHAyazRNV1V1dXpuWnAxcndYUm5EZWdMUHh3anFPQ2dMMmZEaEF2cTRoU0pZMVJyMl9ISlU5MXEySXJIRzBVVmxzYW90R1BNSTkybFRWaW5nWlZtdWpEUdIBtgFBVV95cUxNWHo3a3NFb190dlp6WDJmWFRhNGpFWnl1aWRLNFRuN3YxanVxYUJHS1RzenAwVlJ0UHJpYWY3NC1nNkRKLXgzbW1tOTRwaExSNWVLLTRaZEtxRlJhUHNPamRaZFV5VGIyUEt2cFNQN3pESENRTHhRQXM0Ml9BeXhCbDVLNFFsTVVkMXBpc282cEdnMnRYeW1GZExwSTBUQzRGQXBmRTZwbVVjZ1M1NzZvVk1lRmlJZw?oc=5",
@@ -11283,6 +11282,29 @@
    "relevancia": 5.11,
    "id": "9db1ffc3f944"
   },
+  "98a2c176dcd0": {
+   "titulo": "Indonesia's Danantara investment chief quits in latest high-level exit",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFhkRXJNVThZbXczb040S0NORTUtd2xZV0JZckVOdXNmYjliMWVVVGIwRW9kNEtBd0lIbVpBS3dmT3U4bGM2QXZfSDJ1a1p0dmVvbW1VQ1c3c3ZiLXRieWhPX3JERGJGMEZhUll2bld4dTJKbkMzdWZVWWRZX1BwOVRzZWtWal9LZnNSbnByVDE4dlRSTnVQZ1RadXlfNElocThIV0lQM3lJR1lPWlVjaHZJelVHV0EtRWtvTA?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T06:58:00+00:00",
+   "fuente_id": "reuters",
+   "fuente_nombre": "Reuters — Business & Markets",
+   "idioma": "en",
+   "pais": "GB",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "asia-pacifico",
+     "subseccion": "asean",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.11,
+   "id": "98a2c176dcd0"
+  },
   "3dd2a54c4944": {
    "titulo": "Hong Kong court weighs confiscation of Jimmy Lai's assets",
    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTF3ZFFZUUJvalhFY0JnR0dVXzBzUmFKR0hmbzFuLXFPZjdLdHZJdG1oRk5KRGp6QVpJUXpMTjRickd6RUU5QkdjNkt1X1JKNHhYb3lDSUpieS1yc2ltVXQyemwtRjhISW81UjE3bXBoTWpDLWhaZmFfSnEwSFUydVlfTlpTRTNpblFrRmw3b08xbi1RQWNuRTVNMlRvRXJOdWZyZE5IV29rbzlSYTBYMG9aY1A?oc=5",
@@ -11303,7 +11325,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.7,
+   "relevancia": 5.69,
    "id": "3dd2a54c4944"
   },
   "32579e9e85c8": {
@@ -11451,7 +11473,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.02,
+   "relevancia": 5.01,
    "id": "563e4b320b92"
   },
   "b066441679e2": {
@@ -11619,7 +11641,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.81,
+   "relevancia": 5.8,
    "id": "0cba5c628499"
   },
   "1cbe55b15e5d": {
@@ -11649,6 +11671,29 @@
    "tambien_en": [],
    "relevancia": 5.8,
    "id": "1cbe55b15e5d"
+  },
+  "5509be352894": {
+   "titulo": "JOSE AGUSTIN VILAPLANA ARIAS Información del ejecutivo o administrador y su cargo.",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEJuOWc1ejl0R2NQTzBwRDF6cTM0WldyVFZPYkNsTE5UVHNNendoVTJaQUxLOHU2bzczR3RZYjZFd3R3Y2NZVTNEUC1wZTNrUlZSTFQwLXhYbTNtQ2Q4WUdadXl1Q00zdHdGLXhpb1FwS3ZMNWNtaEY0ZVBqU0NYY1I4Zkl6WWRxODliQ2ltRFVnRHFtdUpMSVNTSQ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T03:45:37+00:00",
+   "fuente_id": "expansion",
+   "fuente_nombre": "Expansión",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.59,
+   "id": "5509be352894"
   },
   "8fcd69f48a6f": {
    "titulo": "Jensen Huang is back. What now for Nvidia?",
@@ -11728,7 +11773,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.45,
+   "relevancia": 5.44,
    "id": "802663358372"
   },
   "fdf0603028cd": {
@@ -11861,6 +11906,52 @@
    "relevancia": 4.73,
    "id": "f0961ec4049c"
   },
+  "3aff16969308": {
+   "titulo": "ARIANNE LLAMA GARCIA Información del ejecutivo o administrador y su cargo.",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNm5fQ3NENUpTVnpOUTlpb2l6Q25ubFRDd3dXcmQzNUcxUlJPNHhWdkQ4LWxWaXMyRlkxYlBqMm1BNTl6REZKV1c4dnlkUG9hMkVmcUdJa1cyUEpreV9XYl9mN25LMW5RWFR1SVgxYmM4WGpnNkhLSE5Oa2JqLW1iNFpVdGhYQWlrd1Q3SDNNRU8?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T01:11:06+00:00",
+   "fuente_id": "expansion",
+   "fuente_nombre": "Expansión",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.42,
+   "id": "3aff16969308"
+  },
+  "3af0240c1965": {
+   "titulo": "MARC HERRERA LLIBRE Información del ejecutivo o administrador y su cargo.",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZU1xTTI3cE9ucHU0bDNEdlpWMTEtYUE3Qm1GWW9ITWtKT0c2UmhsSHBNeXlUSVhUZVdSU0pRWkZpNmR2WHdQdExONS1wVmRpb2FNQjlGejJqLTZPLWJuSG5xbmphdUdPRnJsWjJGdHoxNGFGcU9oMURxM0VVVTdxN09VdFhTYWtFdmtnZHJvcw?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T01:09:16+00:00",
+   "fuente_id": "expansion",
+   "fuente_nombre": "Expansión",
+   "idioma": "es",
+   "pais": "ES",
+   "prioridad": 1,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "europa",
+     "subseccion": "general",
+     "puntos": 2
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.42,
+   "id": "3af0240c1965"
+  },
   "df054b29101d": {
    "titulo": "Nvidia chief faces Congress over Alice Huang and China chip flows",
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb0ItN01icnpEUlVEa3pwazk0VkRfT3BVODdUYWtGOFA2VmhkODF3Z21ydVpVdksxLUxkRExtSnJJOFlic3hJcXhjWnliQXhwRkdySFNyZldXNDB4Z1EteTZCalNkcXNBcXB5Snh2ZzBYb1BkWWRBS0piUmNpZkNNNjNsVUJoR1E0eHJPaHdrVjJ2OXVORDVwT1loazNCR0tzbDltQkxYUnNsWE5ZcDRUNHBaeWtBeDBRR0E?oc=5",
@@ -11893,7 +11984,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.6,
+   "relevancia": 5.59,
    "id": "df054b29101d"
   },
   "59da11a8dfde": {
@@ -12066,7 +12157,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.54,
+   "relevancia": 5.53,
    "id": "2d76d0b80e61"
   },
   "c1a421f067ba": {
@@ -12229,7 +12320,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.5,
+   "relevancia": 5.49,
    "id": "137866b682ac"
   },
   "54b6f1364aa9": {
@@ -12262,7 +12353,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.18,
+   "relevancia": 5.17,
    "id": "54b6f1364aa9"
   },
   "c5e2ff0ce085": {
@@ -12297,7 +12388,7 @@
     "dolar-fed"
    ],
    "tambien_en": [],
-   "relevancia": 5.47,
+   "relevancia": 5.46,
    "id": "c5e2ff0ce085"
   },
   "95ae9e548534": {
@@ -12422,7 +12513,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.56,
+   "relevancia": 4.55,
    "id": "5e74b6d42483"
   },
   "3fd09f46c6a1": {
@@ -12450,7 +12541,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.06,
+   "relevancia": 6.05,
    "id": "3fd09f46c6a1"
   },
   "22db4bac68eb": {
@@ -12552,7 +12643,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.52,
+   "relevancia": 5.51,
    "id": "d6d2ab506a87"
   },
   "ba8ad7d2e526": {
@@ -12626,7 +12717,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.95,
+   "relevancia": 5.94,
    "id": "2d010ca90c2f"
   },
   "c2115917b41f": {
@@ -12749,29 +12840,6 @@
    "relevancia": 4.39,
    "id": "e0a0c2206728"
   },
-  "5a953c4565b0": {
-   "titulo": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWZDOVFNdlJ4T29vNmRFaEVEUmJqV0hKdUtDRGJkSWMyOThhU1N1SlB6MGpDdlR4QUFnbGdFN2d3dEliTGxuT1RfZFB1dkRuUTF2NW9DTDJtY1JsczBPZ0ItWGdMLWRLaVhQRmlaT1JhNTI1UTFkUnZ0S014eThNMXk0aENJV1l2aW1tSzJTZEUxZ1k?oc=5",
-   "resumen": "",
-   "publicado": "2026-11-30T20:05:00+00:00",
-   "fuente_id": "nikkei-asia",
-   "fuente_nombre": "Nikkei Asia",
-   "idioma": "en",
-   "pais": "JP",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "asia-pacifico",
-     "subseccion": "asean",
-     "puntos": 5
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 4.98,
-   "id": "5a953c4565b0"
-  },
   "b2d324fe7bff": {
    "titulo": "KKR co-CEO: Restructuring can help Japan close profitability gap with US",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1V5TVNmcDk4M3d5TUVXOTZYSldHSldOX3Jyb2pGQkluM0R2WTBmalBfckMtS0xNS3Z0UDVBb1dXdFFwMGl4TkhMMFJUX29SdlNrMmF6bkxUQXRmRkJwNnAwZ2lHeHVvOWx4WnpKVVBfS01PUUEwRFBzd1BmRW9sbE1HRy04MDRCZFYtTV9oRjVfODlSMy1DYVJ4UzlGbVhtQVBLbEZqUWZqaHRpdWRHaXI3TEZaZFRtN0R5bw?oc=5",
@@ -12810,29 +12878,6 @@
    "relevancia": 4.98,
    "id": "b2d324fe7bff"
   },
-  "10b6b46d6502": {
-   "titulo": "Suzuki to launch robotic cart business early next year",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdElFLTNaYTNSNWxzY1pmdmlRMFE5Ri1Ca1U0cHU2UE05Y2FxQmY4SHp5dFAzdENsWTFzV2g1M0pRRWRYRGpQT3A0NUlhZ0wtVnlNZ2lRUVV3Q2dnQnZTc1NNYXlPQmV6eGtjU0dwSlFBdm5WMlpuUmRxN3BEaXZjTFJqS2JOVUNNMDM3MG9LNGEtU1diQlV6NWNldXlhWlBf?oc=5",
-   "resumen": "",
-   "publicado": "2026-11-30T19:51:00+00:00",
-   "fuente_id": "nikkei-asia",
-   "fuente_nombre": "Nikkei Asia",
-   "idioma": "en",
-   "pais": "JP",
-   "prioridad": 1,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "asia-pacifico",
-     "subseccion": "general",
-     "puntos": 2
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 4.07,
-   "id": "10b6b46d6502"
-  },
   "cab1d3303d16": {
    "titulo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
@@ -12866,11 +12911,11 @@
    "relevancia": 7.41,
    "id": "cab1d3303d16"
   },
-  "fe5cb018f646": {
+  "a19fc731f672": {
    "titulo": "Financial Accounts Guide",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWpzYmJOV3RmaDBHTEN5YmpjNmtOdGxhTXh3X0hhenc4UWVkNGlsRlUtWmxDbVJsVGJkN1hYSTFuaXlqRmJ3QWF6SF82YnloY0FqM2ZhWm1EMFpuV2dXb0RaX1ZDeW1MVzEyLXF3bVR4TGFoeGZ1ZnY0V3J5bmlKRDREekdDdXRoeml4ZkZoZ1hqcU1wZjgybkg4Tk1wbS1FYjBleVJfdUZtNzdJZlh4SA?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRHpQRnZQbEpidGxJN2YwQXhMRlIxcHF0aWduSWIxaTdxMjMxVFoxeVIwSTBjeDZZclVpcUNQR0g4dDZSRkRNXzg1aFFOd2RHa0xZcy0tVi1BUUdoOFlXS2czYlE4N3pxbVh3eTY3MDc4c2R5S2FLSmhfb00teVBxNjhSU0liZHhmdXdNMEtXX0VoN3JGcnR3bjNVZW5aY3lIakFPNWZkbHpZTkJidjFIX3RKYVRZR3hHWTVHN1J4dF9Xb0t6aF9xUWJoSnhZbzdyR0FRWnlXZDhNb3NTREN1Xy1mUGtkT1E?oc=5",
    "resumen": "",
-   "publicado": "2026-11-29T05:03:07+00:00",
+   "publicado": "2026-11-29T23:22:07+00:00",
    "fuente_id": "fed",
    "fuente_nombre": "Reserva Federal — comunicados",
    "idioma": "en",
@@ -12887,7 +12932,30 @@
    "radar": [],
    "tambien_en": [],
    "relevancia": 4.9,
-   "id": "fe5cb018f646"
+   "id": "a19fc731f672"
+  },
+  "17d91dd762c1": {
+   "titulo": "Financial Accounts Guide",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGswempVMlNRTFFiSm9UaVRnYjJuS0JUeGN2czFnd0lBR1RfQjZfcFVaSEhkYTlTQjlfN3JaOGhMbVU5VzlHRDRfZ0VOTF81QkhVWFNYVklnS2RPNDJBUTRRY0Foc2wxX29xVUIwUVJ3d083aW1mZkQxRl8zQ2Q0OUpkaVd2Y2VjdUcyZjF3b1Y5bDNHQUdkY1dMZjBKd3hwb0hIZVBLb0N5YS1FYk5jMHptMzltblU1SGxmRGJSZlE?oc=5",
+   "resumen": "",
+   "publicado": "2026-11-28T23:33:20+00:00",
+   "fuente_id": "fed",
+   "fuente_nombre": "Reserva Federal — comunicados",
+   "idioma": "en",
+   "pais": "US",
+   "prioridad": 1,
+   "oficial": true,
+   "asignaciones": [
+    {
+     "seccion": "mercados-monetarios",
+     "subseccion": "general",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.9,
+   "id": "17d91dd762c1"
   },
   "5084671fc64d": {
    "titulo": "Boris Vujčić: Interview with Kurier",
@@ -12940,6 +13008,52 @@
    "relevancia": 4.9,
    "id": "af00e09d81da"
   },
+  "ccd1a50762c9": {
+   "titulo": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+   "enlace": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+   "resumen": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+   "publicado": "2026-12-01T18:50:33+00:00",
+   "fuente_id": "cnbc",
+   "fuente_nombre": "CNBC — Top News",
+   "idioma": "en",
+   "pais": "US",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "america",
+     "subseccion": "eeuu-politica",
+     "puntos": 5
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 6.0,
+   "id": "ccd1a50762c9"
+  },
+  "d692812e4b7c": {
+   "titulo": "Alvo de operação por esquema com criptomoedas, Onilx soma R$ 300 milhões em ações por perdas",
+   "enlace": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/alvo-de-operacao-por-esquema-com-criptomoedas-onilx-soma-r-300-milhoes-em-acoes-por-perdas.shtml",
+   "resumen": "As ações judiciais contra a Onilx, empresa de criptoativos investigada pela Polícia Federal por suspeita de pirâmide financeira , somam R$ 300 milhões, segundo levantamento do advogado Bernardo Regueira Campos. Desse total, R$ 70 milhões correspondem a processos conduzidos por ele, que representa…",
+   "publicado": "2026-12-01T18:47:00+00:00",
+   "fuente_id": "folha-mercado",
+   "fuente_nombre": "Folha de S.Paulo — Mercado",
+   "idioma": "pt",
+   "pais": "BR",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "criptoactivos",
+     "subseccion": "general",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.4,
+   "id": "d692812e4b7c"
+  },
   "25fc43a5f08e": {
    "titulo": "Vagas em aberto nos EUA atingem maior nível em quase dois anos e meio",
    "enlace": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/vagas-em-aberto-nos-eua-atingem-maior-nivel-em-quase-dois-anos-e-meio.shtml",
@@ -12988,7 +13102,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.69,
+   "relevancia": 5.68,
    "id": "44b8edaf04ec"
   },
   "e9fbad5f248b": {
@@ -13011,7 +13125,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.99,
+   "relevancia": 5.98,
    "id": "e9fbad5f248b"
   },
   "a3950b5a36f7": {
@@ -13041,7 +13155,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.69,
+   "relevancia": 5.68,
    "id": "a3950b5a36f7"
   },
   "6e372171294d": {
@@ -13163,7 +13277,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.27,
+   "relevancia": 6.26,
    "id": "897b65be41ab"
   },
   "edce90d64a43": {
@@ -13489,7 +13603,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.21,
+   "relevancia": 6.2,
    "id": "1d9739f9009c"
   },
   "546d25cb1c84": {
@@ -13545,7 +13659,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.2,
+   "relevancia": 6.19,
    "id": "c1c99eba9bea"
   },
   "e2421c8331e1": {
@@ -13568,7 +13682,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.3,
+   "relevancia": 5.29,
    "id": "e2421c8331e1"
   },
   "58b4fca39bfe": {
@@ -13591,7 +13705,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.0,
+   "relevancia": 4.99,
    "id": "58b4fca39bfe"
   },
   "bb6aaf3576cd": {
@@ -13668,8 +13782,8 @@
    "enlace": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
    "resumen": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
    "publicado": "2026-12-01T17:01:17+00:00",
-   "fuente_id": "cnbc",
-   "fuente_nombre": "CNBC — Top News",
+   "fuente_id": "cnbc-economia",
+   "fuente_nombre": "CNBC — Economy",
    "idioma": "en",
    "pais": "US",
    "prioridad": 2,
@@ -13759,31 +13873,8 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.28,
+   "relevancia": 5.27,
    "id": "779380296787"
-  },
-  "ccd1a50762c9": {
-   "titulo": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-   "enlace": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-   "resumen": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
-   "publicado": "2026-12-01T16:51:39+00:00",
-   "fuente_id": "cnbc",
-   "fuente_nombre": "CNBC — Top News",
-   "idioma": "en",
-   "pais": "US",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "eeuu-politica",
-     "puntos": 5
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.87,
-   "id": "ccd1a50762c9"
   },
   "16667af06ac5": {
    "titulo": "Presidente do conselho da Febraban defende recuperar grau de investimento como meta do Lula 4",
@@ -13805,7 +13896,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.17,
+   "relevancia": 6.16,
    "id": "16667af06ac5"
   },
   "fca4da11c16e": {
@@ -13907,7 +13998,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.46,
+   "relevancia": 6.45,
    "id": "1c8fc33debff"
   },
   "ba62f7b6d690": {
@@ -14004,7 +14095,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.93,
+   "relevancia": 4.92,
    "id": "97f8566c6b8d"
   },
   "2968a855915a": {
@@ -14129,7 +14220,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.92,
+   "relevancia": 4.91,
    "id": "1840ab798adc"
   },
   "be4008c072d9": {
@@ -14277,7 +14368,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.21,
+   "relevancia": 5.2,
    "id": "fea2514c328a"
   },
   "c9017a439128": {
@@ -14328,7 +14419,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.2,
+   "relevancia": 5.19,
    "id": "7e7d819f0c47"
   },
   "04146894a619": {
@@ -14416,7 +14507,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.49,
+   "relevancia": 5.48,
    "id": "ff1a5d92515c"
   },
   "bf89227b0f1e": {
@@ -14507,7 +14598,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.78,
+   "relevancia": 5.77,
    "id": "709153915b47"
   },
   "369d65be2a71": {
@@ -14530,7 +14621,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.88,
+   "relevancia": 4.87,
    "id": "369d65be2a71"
   },
   "ea5d154b8fc1": {
@@ -14618,7 +14709,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 6.07,
+   "relevancia": 6.06,
    "id": "3c2ea83916f5"
   },
   "a5816dfb2b33": {
@@ -14646,7 +14737,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.37,
+   "relevancia": 6.36,
    "id": "a5816dfb2b33"
   },
   "d7face04d775": {
@@ -14699,7 +14790,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 6.96,
+   "relevancia": 6.95,
    "id": "91808a9b191a"
   },
   "e62449e86e95": {
@@ -14727,7 +14818,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.96,
+   "relevancia": 6.95,
    "id": "e62449e86e95"
   },
   "5d05aef05891": {
@@ -14806,7 +14897,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.15,
+   "relevancia": 5.14,
    "id": "27c297337043"
   },
   "f7f6c6d0a8ec": {
@@ -14829,7 +14920,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.75,
+   "relevancia": 5.74,
    "id": "f7f6c6d0a8ec"
   },
   "e5d20d75eb81": {
@@ -14898,7 +14989,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.04,
+   "relevancia": 6.03,
    "id": "91cd6dbb3513"
   },
   "856849c94449": {
@@ -14926,7 +15017,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.14,
+   "relevancia": 5.13,
    "id": "856849c94449"
   },
   "ba661e13ea0a": {
@@ -14977,7 +15068,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.42,
+   "relevancia": 5.41,
    "id": "f55ed90e88b9"
   },
   "f4912db232d7": {
@@ -15211,7 +15302,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.1,
+   "relevancia": 5.09,
    "id": "29194dc21feb"
   },
   "28821fa2caca": {
@@ -15234,7 +15325,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.7,
+   "relevancia": 5.69,
    "id": "28821fa2caca"
   },
   "ee3c716fda4a": {
@@ -15474,7 +15565,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.07,
+   "relevancia": 5.06,
    "id": "0e886037d149"
   },
   "40a3d3272187": {
@@ -15756,7 +15847,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.73,
+   "relevancia": 4.72,
    "id": "397aa1ec2fb1"
   },
   "347eaab9bb10": {
@@ -15781,7 +15872,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.33,
+   "relevancia": 5.32,
    "id": "347eaab9bb10"
   },
   "64ae2ce64619": {
@@ -15804,7 +15895,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.73,
+   "relevancia": 4.72,
    "id": "64ae2ce64619"
   },
   "cf06fae85e7a": {
@@ -15860,7 +15951,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.22,
+   "relevancia": 6.21,
    "id": "8a1193ff7e5e"
   },
   "a3c7297a143b": {
@@ -16008,7 +16099,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.5,
+   "relevancia": 6.49,
    "id": "1e3d87ba4346"
   },
   "b8673ce4d1cb": {
@@ -16041,7 +16132,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.4,
+   "relevancia": 7.39,
    "id": "b8673ce4d1cb"
   },
   "b2a24ed2e1c3": {
@@ -16242,7 +16333,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.16,
+   "relevancia": 6.15,
    "id": "f95076785a53"
   },
   "3504366f62fd": {
@@ -16288,7 +16379,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.25,
+   "relevancia": 5.24,
    "id": "5c3d25a8ed06"
   },
   "4ae4dcf2f55c": {
@@ -16311,33 +16402,8 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.65,
+   "relevancia": 4.64,
    "id": "4ae4dcf2f55c"
-  },
-  "3a07701f1354": {
-   "titulo": "Megaspeed tem US$ 13 bilhões em contratos de equipamentos de IA",
-   "enlace": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/megaspeed-tem-us-13-bilhoes-em-contratos-de-equipamentos-de-ia.shtml",
-   "resumen": "Envolvida no escândalo de um possível contrabando de chips, a Megaspeed registrou US$ 13,3 bilhões (R$ 74,07 bilhões) em contratos envolvendo equipamentos de inteligência artificial da Nvidia sujeitos aos controles de exportação dos EUA para a China , incluindo transações com uma subsidiária da…",
-   "publicado": "2026-12-01T11:57:00+00:00",
-   "fuente_id": "folha-mercado",
-   "fuente_nombre": "Folha de S.Paulo — Mercado",
-   "idioma": "pt",
-   "pais": "BR",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "tecnologicas",
-     "subseccion": "ia",
-     "puntos": 6
-    }
-   ],
-   "radar": [
-    "ia-chips"
-   ],
-   "tambien_en": [],
-   "relevancia": 5.84,
-   "id": "3a07701f1354"
   },
   "e36721b6314f": {
    "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
@@ -16412,7 +16478,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.84,
+   "relevancia": 5.83,
    "id": "dda9c5fcdeb5"
   },
   "bd70efd7b53a": {
@@ -16524,7 +16590,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.81,
+   "relevancia": 5.8,
    "id": "c41db6b5722f"
   },
   "2abcd3b7cff8": {
@@ -16709,7 +16775,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 5.44,
+   "relevancia": 5.43,
    "id": "1e1be0b6fe0d"
   },
   "9c0e455ebef3": {
@@ -17047,7 +17113,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.32,
+   "relevancia": 5.31,
    "id": "b0d9205a832e"
   },
   "ed7669a97ff7": {
@@ -17235,7 +17301,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.61,
+   "relevancia": 4.6,
    "id": "1e515b5aea2e"
   },
   "ff23da6e1d21": {
@@ -17327,7 +17393,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.15,
+   "relevancia": 5.14,
    "id": "3130b9688355"
   },
   "4fb030aa537e": {
@@ -17355,7 +17421,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.15,
+   "relevancia": 5.14,
    "id": "4fb030aa537e"
   },
   "5126766dad04": {
@@ -17477,7 +17543,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.79,
+   "relevancia": 4.78,
    "id": "2b22162732a8"
   },
   "c27fabc86546": {
@@ -17500,7 +17566,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.15,
+   "relevancia": 4.14,
    "id": "c27fabc86546"
   },
   "6ef7f70b1391": {
@@ -17660,7 +17726,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.05,
+   "relevancia": 4.04,
    "id": "9fa447933581"
   },
   "598c5ab35994": {
@@ -17759,7 +17825,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.63,
+   "relevancia": 3.62,
    "id": "ea33f5c21b58"
   },
   "ed8344588d88": {
@@ -17805,7 +17871,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.78,
+   "relevancia": 3.77,
    "id": "4cc3c0287482"
   },
   "ea0c24b39479": {
@@ -17833,7 +17899,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.52,
+   "relevancia": 5.51,
    "id": "ea0c24b39479"
   },
   "2f4eae0f117c": {
@@ -17866,7 +17932,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.62,
+   "relevancia": 3.61,
    "id": "2f4eae0f117c"
   },
   "349066f1f77e": {
@@ -17953,6 +18019,66 @@
    "relevancia": 6.68,
    "id": "67995e275411"
   },
+  "14d3f9c167e8": {
+   "titulo": "El riesgo país vuelve a superar los 1.000 puntos",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNekxKZTlpQzFMam91WU5aeHdVZlJvajYxVy1KWTFVRHZJVXFDT01fbXdZbVJKR19wUnZJeGpCcXlIZlcyWlExcUc5ekd6NVdhVkx5NWhNUXNYbTIzcDlhaW9VTDZQR1RPSzl6YlpJckJKYXVoUWVvMXJUSTBmSDJnS2J2cnNLc1ZoNG82UERTaGN6WDN4UDF4Ri1HTQ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T18:29:20+00:00",
+   "fuente_id": "riesgo-pais-es",
+   "fuente_nombre": "La Nueva Provincia",
+   "idioma": "es",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "diferenciales",
+     "puntos": 6
+    }
+   ],
+   "radar": [],
+   "tambien_en": [
+    {
+     "fuente": "Forbes Argentina",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenFMVm8tcU9GNEZ2Z3MtbTY0WVBWdDlsSS11RmJNcWRkV2EydGZUU2k2Rmo1OUJvMWhBV01hZ3JxS3kxRTE3VU5UTDM2Y0RIcWx2bFMzYmgtNFIyVXRfZ1ppUWVvU0lGZXRobm9SWjlPb0RWbFRpdmJEYWFwTmRMQi0zeG9QS1VmYlFITV9tX1dSQmQzWTlneWEzaHZRUEpxN0QzYURDUTZYSW9hZ016S9IBtgFBVV95cUxNZVJ0YWJaWUhuWHZGQ3duc2s0QzlodTBpT1dMWVpvU1R0NC1FdWJKM3ZQbm9pQm9kRjhPUjlkSlEzWkNiSzJVRWNQUGtmbnZISldEUVJIZW9ldld4N1BTNTZfT2ZOUEFJUWZVVFVtTWkxMWtPYXIzR25zbHZUNnhEa0RtZkpXUW5BVzh2dVV0VU50NXZ1QllZQ2dFX3UyOEdLczA4ekI0ZXZHX1VZa2gweURFMTZZQQ?oc=5"
+    },
+    {
+     "fuente": "Diario Nuevo Día",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0xJSUgtUnJYNkkzQ0tWa2hlTlh4N1ZtZDlKcjFISjVUbFpqS0pzeXZlQkk3bktiaEpWOGo3TDg4enY5eTZhTmRBUXBHT2FWT25oaFRqWVR1c1pRdi1mWGR0R3RTS0VMckNCc1dTTzE2X183Z21xNlJsbWdtYm1EOTRST3oxczZKS1BqU0hnM0RzcWNvaVAyYzJINnZfSmY5dUFVc21NMUprVGNXSHc?oc=5"
+    },
+    {
+     "fuente": "Noticias de Bariloche",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEc1bUZMNTJmMExSOVQ0Q2paclYzd21rdC1fSDZyamJhQjlIal9hbWxtbzdqU3QxYkNNOUhlVGtpQ2p6TXNYcVloRVNMY0dqbmNnbUszb2R4Sk10blpEMTdxZVRBZ0lvQlVMSzhWc0VQcUFubk41d24wWUtMenNST0pnZm4wTVFwY1dRbGc0a3FWQ1RYbS1V0gGXAUFVX3lxTE44RzVtRkw1MmYwTFI5VDRDalpyVjN3bWt0LV9INnJqYmFCOUhqX2FtbG1vN2pTdDFiQ005SGVUa2lDanpNc1hxWWhFU0xjR2puY2dtSzNvZHhKTXRuWkQxN3FlVEFnSW9CVUxLOFZzRVBxQW5uTjV3bjBZS0x6c1JPSmdmbjBNUXBjV1FsZzRrcVZDVFhtLVU?oc=5"
+    },
+    {
+     "fuente": "El Litoral",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT25HOGJ5MmRsVnRwaUg4S1Q2ajhoV2xITndmQ3RhUko5dFZ5SEtORElDcFNjUVNvWXBWMlhONllrbzdTVmZ2RE9uSllEdXFCZEhKQ21iYjZDVnRuNlJEZHB2cXBzNGxsb1RTSDBJdHg0Z3ltTFJJRUNDNzdaVFprRWtySEc2REVfR01RcGpVMlY2NFdESEpJLWFGR045RmJpMVJjQ1Y0YzRIOU1LY2s3d1IwOWJNWHdMTWs1Yl9BMXFDSEtuaW1xVTNEU3VXZ2tVSGV0bVl0M3UzenNuZVhadWJ2RGpJY05fNzFMczZJMEp6Y1V5b0htYWxCVQ?oc=5"
+    },
+    {
+     "fuente": "Mi 8 - Mar del Plata",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHJ1RFFsWEZCWThlNVVmaUhPeEd1RVo2S1BjNDVfcEEyZ1FlNTIxMjg2WEVBNHB5U1JhcHQwYnVJUkhQMVI2RWFYc2FjR3JTbDlyR1JlYXZrUTY4N2VjYVdwUUQxYWVfN1l5eWZfeXZqQzluclN5YVdMczg4bmswcWY0MVIwb21XZlc2eG13?oc=5"
+    },
+    {
+     "fuente": "Perfil",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYVpkYlZSemdpLU1aQlZ0UVdGSzFRLVlSTVZhbVNPdGRqbndoM0RUOVpmX3FIRXZfZnQ2Mkp0LWY0dWRDRnpka0VXOG4zOW9yaG91UlpxSm9IbUREa0wxQmNhbHlqbjJpSHFxb3JnWjc2RzNMVHV2UzRnSm00clQzUmpDZGt5MzZJMHhJSGVPTnZDeE5HQUR0dkxBcXF0TklvMGp3VExoR0ZFMlBzSzlYOEd4aFVIT3gzeDNQTU1pLXE1Z3pMU1FUYw?oc=5"
+    },
+    {
+     "fuente": "El Diario de Madryn",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODh0eTFOQWJJdzQxOW5Fb3RtS0JBWE0zVkdBcXQ2UkdISjByY0Jscms3bkk5ZzhZdk9YX0F1NFR0VkVMTkVRUGR1RzdnR1FYejRoWk5CNmNxWUVleDNsSEsyM3VJQWVtWUtVR1NCVmg5cmRMZWZLRnNrWHItUGZFZmdfT0hFbFFzR0xTblBR?oc=5"
+    },
+    {
+     "fuente": "Radio Continental",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVlSelZ1eldJbGxtSHNKMDRLay1fLUktWnVINW1HUm9xYXVGang4a0VGbk1GOE4yTUYxeWZrQ1daMmxmS1N5OWx1MWc4Q0J2Rlk2VEppaVBwdVBNd1kxUGlXVUh5MGRUdWZDc2Y3ajR0Y3Jyd3MwcGxFdjdLMlNaZFZYRVZVejlWY21tdkFCdXRZVGNFU3g0S3V5RDc?oc=5"
+    },
+    {
+     "fuente": "https://www.noticiero9.com.ar/",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlFzZXJqdm1SUVZJeWlGZlRPSkgxNHl6dGxmTFI1TG9lR3d3aEFXN0R5am00UU83a0ZKSFRhS2pjY3gxcXVETUFCVXVsRUR5Uk1uNlQ4WXFVZVk3cFR6Rm9yVTlNbjd2bEZxTG5BY1UzbVdUV2hsRnkzaUlGMG5KU05OQ3hVSThKMzdwbGdkcV9hcGJ5emN4Ul9ONXdseWlOMHMwLUl1RXNNbXRONlJlOTAtSThVQVk?oc=5"
+    }
+   ],
+   "relevancia": 28.28,
+   "id": "14d3f9c167e8"
+  },
   "d0c4b8d12979": {
    "titulo": "Analistas mejoran PIB de México; no se sentirá en bolsillos de los mexicanos por más inflación y tipo de cambio más caro",
    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQXFvWm13V3ppSVJScXpKMGdidGVKV0NLMlM2ME91cjFoWlBZZG5DWG4zTnpWM0JnMndUVjR4ZWVfZzBVZjByNWZBeWlhX1NKTUpGUEJKV1pyVjJJRlRGT3VBcjhPRjg0MkNLaXVEZTFIMDZ2d1FnVEg3ZlNZMW9uOVU5Y2FDMkp4Y3YtcVBJY3R4R1BmeXVEc1UwbVBoZkRzQTlOalVVblgtSHNZa1ZyQnBBSGlfSU1BTm9NbmU3bWkyd1JVQVZ1XzF2YVlLd3ZIeDJiRGRpQ0psSURWdWFXUExwUXluNHBJNWxxNnExU2rSAYQCQVVfeXFMTnl6TGR3b3J0VHlWVGpCME1OUmROcHZPcFVmbkVHRjZBZFRlYlVhcEhIM0xqOHljSGFBUTRFUXdWbnhPWDR4VEk5cWFMem9uYnpHa29zSHdoRmd4ZnVJdWc1T2ZGbnpzTDgteGtiV2gyMDJLZlhXOTg2Tmx0Z1ByNjRmRnE2cXZRb2lzYmFENzBrRE1XaDRsbW53ODZCeWhnOE5wZTdhSWV4UURCNE50X2t2anl0VURYR3VQWXpudXRuMzBjNGx3TUdEaTM0Y0EwbEdMWDh5X3UtMkFNLVNQVS1UTXJvU1A0X195azRhWVlQbXMydFRvTnR2VEdfNmJKbEcxTDQ?oc=5",
@@ -17978,7 +18104,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.78,
+   "relevancia": 5.77,
    "id": "d0c4b8d12979"
   },
   "846b62f12d6d": {
@@ -18017,39 +18143,6 @@
    ],
    "relevancia": 10.77,
    "id": "846b62f12d6d"
-  },
-  "2c4be0e4b85e": {
-   "titulo": "Economía | Otra vez se dispara el Riesgo País arriba de los 1.000 puntos y el dólar a $1.635",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZnprYnpTLVFXM2lhbENKS29sZkx4V1FjSG1iM0xDSGF5OFZwNXg0VUhjM1R6X1V6a05Wb0VPWlBQZzFySzhWUDZzMWc4OWxxWFcxNVE1dHpIUG82R0pHcEh3REhCU2VrNEJjbzlSQkV0aFJqN3ZSSjJpVUZlUFZ1ZDRYMGp4eG1Bbzd2bTBicF8tdW1YNGpNWWxZS01CSlNYY2JFZExKcGNhcDlkWmJsN1A0aHRrb1NSN3JpNUFCR0didUxUMWxVYW9n?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T18:23:00+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "cazador de noticias",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "riesgo-pais",
-     "subseccion": "diferenciales",
-     "puntos": 6
-    },
-    {
-     "seccion": "mercados-monetarios",
-     "subseccion": "divisas",
-     "puntos": 3
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.77,
-   "id": "2c4be0e4b85e"
   },
   "d495320300b7": {
    "titulo": "It’s time for Burnham to choose his poison at Thames Water | Nils Pratley",
@@ -18105,39 +18198,11 @@
     },
     {
      "fuente": "Rosario Finanzas",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlRXc1VxSU5JVzBoSWNnbTlwUzhER3NfN2ZSSUIzSjZ2V05qdUw2clRjN2VDMktNSE5qWUNEQWRhQlA0S3h4TjZpeE5NdGp3c1VsX0xTLXRDUzVsd3pwRXA1RUtIa3BjbHFzMHEyWno3MVhwbGJ6Z3FITndQeDQyTW1jZ01YSlVqMExBRGgwMFNSVm5MQ24wLWZEc0tXSW5SeFBVMGNtNnU?oc=5"
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ0dDUnBLVTAwaEJqT3Vlc1NYeEVTQVZMZTBVNl9NckNFYS1UNGpuM0JMdkNROVViazNWZU94QXI4bzRPZFVGWlJXY0hEVTdCRXFNay00b0JzWjRFMXFUaVBWbVlWQ1JaZXZGVTBVSVMtOFB3S2FaWC1HdEhRdGVNWU51R0VvODhCdU5oTE1tNWFRMWZOYWpac1dDM2hkRUF5S0E?oc=5"
     }
    ],
    "relevancia": 10.76,
    "id": "ef06a1f1ec49"
-  },
-  "e0090bf41754": {
-   "titulo": "El riesgo país vuelve a superar los 1.000 puntos y el dólar marca otro récord",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenFMVm8tcU9GNEZ2Z3MtbTY0WVBWdDlsSS11RmJNcWRkV2EydGZUU2k2Rmo1OUJvMWhBV01hZ3JxS3kxRTE3VU5UTDM2Y0RIcWx2bFMzYmgtNFIyVXRfZ1ppUWVvU0lGZXRobm9SWjlPb0RWbFRpdmJEYWFwTmRMQi0zeG9QS1VmYlFITV9tX1dSQmQzWTlneWEzaHZRUEpxN0QzYURDUTZYSW9hZ016S9IBtgFBVV95cUxNZVJ0YWJaWUhuWHZGQ3duc2s0QzlodTBpT1dMWVpvU1R0NC1FdWJKM3ZQbm9pQm9kRjhPUjlkSlEzWkNiSzJVRWNQUGtmbnZISldEUVJIZW9ldld4N1BTNTZfT2ZOUEFJUWZVVFVtTWkxMWtPYXIzR25zbHZUNnhEa0RtZkpXUW5BVzh2dVV0VU50NXZ1QllZQ2dFX3UyOEdLczA4ekI0ZXZHX1VZa2gweURFMTZZQQ?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T17:57:55+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "Forbes Argentina",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "riesgo-pais",
-     "subseccion": "diferenciales",
-     "puntos": 6
-    },
-    {
-     "seccion": "mercados-monetarios",
-     "subseccion": "divisas",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.74,
-   "id": "e0090bf41754"
   },
   "f1fb92ce3660": {
    "titulo": "Analistas sector privado suben pronóstico inflación de México en 2026; mejoran crecimiento PIB: encuesta Banxi",
@@ -18258,7 +18323,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.74,
+   "relevancia": 5.73,
    "id": "749029865bce"
   },
   "9e91f0f2e1ce": {
@@ -18312,34 +18377,6 @@
    "relevancia": 5.73,
    "id": "de35089af40e"
   },
-  "bafb027b1d55": {
-   "titulo": "Riesgo país de Ecuador cae a 587 puntos tras elecciones seccionales de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHdRd0ZQWl9hbzZTSjY2QUlpZjNwTVRDRjdxZFZzRmwyQzVmdGQ0eVVwNGZUaDFxbUI0RmpaZlktdnlqek9XdHkwSGM5MFdoU21BaW1DRENXMzZLUktiQ0VLOTRzbG5HbWRWc2dyd0xPZ1ozLUpHbWV6RC1DNzV4eml1S2ZmUGRCY292LTNmdEo0R09yRGdrcmt0dk94cnM3RTNRcU1OUE1qMVcta0RFTHlIbGJZNmo4OFpLNWs1dGdBWTlfVWdXNQ?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T17:42:34+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "Diario La Hora",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "riesgo-pais",
-     "subseccion": "riesgo-politico",
-     "puntos": 12
-    },
-    {
-     "seccion": "america",
-     "subseccion": "andinos",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 7.53,
-   "id": "bafb027b1d55"
-  },
   "6fe46353e37f": {
    "titulo": "Oil up nearly 5% on supply concerns amid rising regional tension",
    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDBKSWlDNVRoQzNWNVBlNlBWWUpqeW1BOEJsWnJJLTFZT1ZNc0E1R2ZoZ2xQYXpDS25tNHVJalI0VjU2clN5bC1jOWtZRVI1TGVtRjlJZ0hDWVBMVjc0VzJ3Q0RBYjhNaEwwVExLVUVkc25WSkVCYkRZMXpHOHlIbVNNWnd4elY1TS1ITjJkRXMyVndUN1FQRDRkU2lNSVptSkx4eFRVMDRnUWhfaUJiZGpZRGJVbkVZRkI3U2N4S3c?oc=5",
@@ -18360,7 +18397,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.83,
+   "relevancia": 4.82,
    "id": "6fe46353e37f"
   },
   "c48a37861740": {
@@ -18397,42 +18434,6 @@
    "tambien_en": [],
    "relevancia": 4.81,
    "id": "c48a37861740"
-  },
-  "1b1b57549556": {
-   "titulo": "El riesgo país volvió a superar los 1.000 puntos y llegó a 1.016",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0xJSUgtUnJYNkkzQ0tWa2hlTlh4N1ZtZDlKcjFISjVUbFpqS0pzeXZlQkk3bktiaEpWOGo3TDg4enY5eTZhTmRBUXBHT2FWT25oaFRqWVR1c1pRdi1mWGR0R3RTS0VMckNCc1dTTzE2X183Z21xNlJsbWdtYm1EOTRST3oxczZKS1BqU0hnM0RzcWNvaVAyYzJINnZfSmY5dUFVc21NMUprVGNXSHc?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T17:29:13+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "Diario Nuevo Día",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "riesgo-pais",
-     "subseccion": "diferenciales",
-     "puntos": 6
-    }
-   ],
-   "radar": [],
-   "tambien_en": [
-    {
-     "fuente": "Infocielo",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFRNallLWVptMGUzeHF3VlhDUDltakJyTzBaVDJWMUxpU3BfWVlTcDd4QWVnTzBkb2M2X0VJN211UHNIM2twVURucjZ3cmtxdFcwa3BFT05HUXpKdWJ5Y0d5UjFqRGh3ZGdvMEtqYWozdHN6VENOdzU5aldNOTMzSkU5R0x3QXlPbXRCOHd5NGp2NHZnX0Vncm1iOE5VR1NUcmM4dWNHa2Exd28?oc=5"
-    },
-    {
-     "fuente": "El Litoral",
-     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT25HOGJ5MmRsVnRwaUg4S1Q2ajhoV2xITndmQ3RhUko5dFZ5SEtORElDcFNjUVNvWXBWMlhONllrbzdTVmZ2RE9uSllEdXFCZEhKQ21iYjZDVnRuNlJEZHB2cXBzNGxsb1RTSDBJdHg0Z3ltTFJJRUNDNzdaVFprRWtySEc2REVfR01RcGpVMlY2NFdESEpJLWFGR045RmJpMVJjQ1Y0YzRIOU1LY2s3d1IwOWJNWHdMTWs1Yl9BMXFDSEtuaW1xVTNEU3VXZ2tVSGV0bVl0M3UzenNuZVhadWJ2RGpJY05fNzFMczZJMEp6Y1V5b0htYWxCVQ?oc=5"
-    },
-    {
-     "fuente": "Infobae",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNjVSRVhBMHZQeFZOVzBJdDZkUmVqeE54aDFOaGxEY2hvZVE0ZHhHZ21sZFprQS10bFRLUmd6dGpYUU9VMm01VURBTzBLYlFKOXByRlJBeTRYVWZFYTVDWWJVWUVnZWxTUGduLTNJWlVYYXJwTGJPTXlkSnNNV2VPZk1vUGhLNHowXzVvb3VLWEUydzlycFFTY0NDNXNQRno2THkzeG5qZWduWVRRYUVPRWVSdDdYc3gzaEhzeUhjdDduU3Q3T0xXYmtJcEpwZENT0gHrAUFVX3lxTE54bnNYOXp5aWNwcjNYTnQzNnNhTFlZR19NNUxTb1dVTXFBanNuM3BrcjBpcWM0aHRtUGlvTW13c0xmRkN2VTZ0eU9NOFJGcm15UHRvb01YT0V0Vkk5ZXUxOEI2SF9YX3ZRYXFOWFNPTGdneWRNbExXRnB4bm41bXpUUTRnUjUxUC1jTFlZZWZTeFdxLVduYnBCUUdwUXl1eWlnSUlQNEI1a1BhWEZVSVFMblNsMmxKOXg5UmdaWElXMjlGV3dUeVpzbWhFeFpzYzBxUkdwbXZhLUdwcXB0QmZvSWFyYVpiZTBLekk?oc=5"
-    }
-   ],
-   "relevancia": 13.21,
-   "id": "1b1b57549556"
   },
   "b003d391311c": {
    "titulo": "El exministro de Economía de Bolsonaro es investigado por un presunto fraude millonario con criptomonedas",
@@ -18528,7 +18529,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 7.49,
+   "relevancia": 7.48,
    "id": "565137441dc5"
   },
   "60f9d49ee485": {
@@ -18556,7 +18557,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.69,
+   "relevancia": 5.68,
    "id": "60f9d49ee485"
   },
   "605cc59985e8": {
@@ -18694,39 +18695,6 @@
    "relevancia": 4.77,
    "id": "da1fdb6aab86"
   },
-  "4975cc21a2bc": {
-   "titulo": "Analistas elevan a 1.9% el pronóstico de crecimiento de México para 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzhaSkZlRGlVMXZUaXkzcW4zQkN1NDBNbERVVXRJZUx1NTVJX2lpS3ExbHU4bTU0M1ZOMm5XNzR5c1hDNFNaLWI1VG9OeWJuRGQ3UEo2MnBzaGhIeHNjOEN5VC1mSGZYazNCZGxPSlZFRHRoN3QzMkVmWFh6R0RPQTFVbk94WUttOXlxZ2x0enJrMk9zdVMzSlppU1VOaGRnWlJv?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T16:52:48+00:00",
-   "fuente_id": "latam-economia",
-   "fuente_nombre": "Alto Nivel",
-   "idioma": "es",
-   "pais": "LATAM",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "mexico",
-     "puntos": 5
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [
-    {
-     "fuente": "Investing.com España",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQVFiRWNTWHZwQzNyS2d3cHVWMEVfdnYwaC1ZTGlHcmlvRjE3ZWhzMEZ2UHlMSlhsdktmSDk4VjNqM3duZ01icm15cDJza3JXUEhCSHF6ZTE1VElLeG1OQlVUY2I0c1NsQ0Y4Nl9CdWpSdEo0MHl2QmF0b0JXSkZhYnAyMzR4V0pTWURZUkZpLXJwNjVpejF2VHZSV2lFQXJXVEpkdWJFay0xN1ZpYjFTU242VjB1T2V5ZWgwRmxmSkZsYkU0Q0ZNQVQtdFJhdw?oc=5"
-    }
-   ],
-   "relevancia": 7.87,
-   "id": "4975cc21a2bc"
-  },
   "a880f89efa30": {
    "titulo": "Xi Calls for Closer Ties With North Korea in Talks With Kim",
    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWZFSUNpSFZnNzFlc01mUWY4VUxlTDBNa2lIeDdIRm42LXh6OXk5cFhGTjcwdGhOSGYtRk5Dam1SbjZhY2t1UnR1Q2ttNE5waTh4bFFDcnFQOGJyRjNCSU5mQi1jTVIxcWZRNm9vZzJyLWljSmRxRXo0WUkyZDNLeWd0M2JTcmNWSC13Q3JNM1VkYTRIM19uWXdLa0ZrdlZwd1FOWHo3U2N6YjlUOS1XdklLVUE?oc=5",
@@ -18747,7 +18715,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.37,
+   "relevancia": 5.36,
    "id": "a880f89efa30"
   },
   "cb45e37a9acf": {
@@ -18795,7 +18763,7 @@
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUxOcld3SVg0UzZvVnNHYjhLeHAyaERMNnpFMmpoZ2c4Mkt2LW1DQjFRbVNRd1owamVYbHlpdW5GUjFpTUpGVFBoT21pQjR5QVBQLVdaRFpyWGRXMWcxQ1VtYTBGQk9MNWpSUVlIbXdJRFVCSEgtZUt3NWQwWVp4WklIa2hQZURuQm9NMnN5U0lrdUFI?oc=5"
     }
    ],
-   "relevancia": 20.67,
+   "relevancia": 20.66,
    "id": "cb45e37a9acf"
   },
   "6ff96aaa922e": {
@@ -18821,6 +18789,29 @@
    "relevancia": 5.66,
    "id": "6ff96aaa922e"
   },
+  "750bfb7d4a8b": {
+   "titulo": "El riesgo país supera los 1000 puntos y los títulos argentinos en dólares muestran anotan caídas",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2lfa2ZnUXc5cW5yYWI1ZTFJamFtUVNMcWo1RlFMaXgycmMwM09Wb1RhWDdHSEZmekEzdU52bkQ3aEdPWVF5QUxteVpLQ2tvNXo0YzZnQTFza3pPLVBBbFBJM3B3Q1p4dE1WUklJWlZER1FlOGNMYnYxWjdtc084MHc2bnJSLV95YmNFWEE3X0MwRFYtSE5WdGJpMmhOcGdZdjJKNnFRYVRXVTItdmhZLTBxd2d1Y1Y2WXVzZVFwZEx6aloySVQ2OdIBzgFBVV95cUxQOVRJN1dtZVhyZWZINEFGVlJOd3pmNmRjcHVDSnBvVU5FSUN1bFVLNTFCbzFOcU9vcjVMZTV5UlotOVdUMU94UzNaaUxsUk9sd2NSTUFZVXlrUTVyUXRidF8yWFFsOG9FXzJFOTliT0w5Q1NWOUFnTFVQdTZ5N2JobVFuekNhcjlHamIySWljUmpjVmlPR0RCTmJ1R0x4bkhDVTVFUnVVLU1ZTTBRM3NaMHJsOGpKZVhLUGc4WF9pZzhPSHUwVlc4UGRkVnptQQ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T16:41:53+00:00",
+   "fuente_id": "riesgo-pais-es",
+   "fuente_nombre": "El Submarino Jujuy",
+   "idioma": "es",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "diferenciales",
+     "puntos": 6
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.66,
+   "id": "750bfb7d4a8b"
+  },
   "c1f4caf1bdff": {
    "titulo": "Cattle ‌dealers blame bandits, multiple taxation for rising prices of livestock",
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFNreVRVTWVDeERYMW1QWDFlal9lcmhCWEFkVkJKYVhsVkdtRkZJdnpoZkdwamt2U3hPd09zNHBWWWg5SG05TGxQSlIyWkJIRVl5ODJ0MHRTaVlXRk1vOXh2SEFoY19NbHhXb2JkUnBIX0doMFVRYWpDZTVhRGM2a0dqMGhRa3pLTjV2QjRZQWUtTHdXQ05ES0d1RUcxUW5XUXRZ?oc=5",
@@ -18841,7 +18832,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.56,
+   "relevancia": 6.55,
    "id": "c1f4caf1bdff"
   },
   "807d90407cce": {
@@ -18864,36 +18855,8 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.46,
+   "relevancia": 4.45,
    "id": "807d90407cce"
-  },
-  "469626a846c2": {
-   "titulo": "Rising coffee bean prices pushes Insomnia's profits down",
-   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGVEZUo1SmVDWVNSRlEydTlzaFdxLXlVVjhYTHJneDJSTkk2RC1EZFBRUUxHMDdQd3hjdjFfQmhUMUkxWVJ6aXZDdFVZMFpENExGcTd3M3pKRDVIdzduQk1iellWcl83dTEwNkJwRzdfTFhRUEF4X3NTeXI2YVhBaw?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T16:36:32+00:00",
-   "fuente_id": "agro-mundial",
-   "fuente_nombre": "RTE.ie",
-   "idioma": "en",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "agroalimentarias",
-     "subseccion": "softs",
-     "puntos": 6
-    },
-    {
-     "seccion": "bolsas",
-     "subseccion": "resultados",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.65,
-   "id": "469626a846c2"
   },
   "a90d88cebcbb": {
    "titulo": "El riesgo país superó los 1.000 puntos y complica los planes financieros de Caputo",
@@ -19004,7 +18967,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.75,
+   "relevancia": 4.74,
    "id": "fe814bc31938"
   },
   "0982df3d9a21": {
@@ -19027,7 +18990,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.45,
+   "relevancia": 4.44,
    "id": "0982df3d9a21"
   },
   "7a4d6f75a413": {
@@ -19065,7 +19028,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.55,
+   "relevancia": 6.54,
    "id": "7a4d6f75a413"
   },
   "3e836e427411": {
@@ -19100,51 +19063,6 @@
    "tambien_en": [],
    "relevancia": 6.54,
    "id": "3e836e427411"
-  },
-  "feb62dbf99df": {
-   "titulo": "El riesgo país vuelve a superar los 1.000 puntos y caen los bonos - Mi 8",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHJ1RFFsWEZCWThlNVVmaUhPeEd1RVo2S1BjNDVfcEEyZ1FlNTIxMjg2WEVBNHB5U1JhcHQwYnVJUkhQMVI2RWFYc2FjR3JTbDlyR1JlYXZrUTY4N2VjYVdwUUQxYWVfN1l5eWZfeXZqQzluclN5YVdMczg4bmswcWY0MVIwb21XZlc2eG13?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T16:27:01+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "Mi 8 - Mar del Plata",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "riesgo-pais",
-     "subseccion": "diferenciales",
-     "puntos": 6
-    },
-    {
-     "seccion": "mercados-financieros",
-     "subseccion": "renta-fija",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [
-    {
-     "fuente": "Perfil",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYVpkYlZSemdpLU1aQlZ0UVdGSzFRLVlSTVZhbVNPdGRqbndoM0RUOVpmX3FIRXZfZnQ2Mkp0LWY0dWRDRnpka0VXOG4zOW9yaG91UlpxSm9IbUREa0wxQmNhbHlqbjJpSHFxb3JnWjc2RzNMVHV2UzRnSm00clQzUmpDZGt5MzZJMHhJSGVPTnZDeE5HQUR0dkxBcXF0TklvMGp3VExoR0ZFMlBzSzlYOEd4aFVIT3gzeDNQTU1pLXE1Z3pMU1FUYw?oc=5"
-    },
-    {
-     "fuente": "El Diario de Madryn",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODh0eTFOQWJJdzQxOW5Fb3RtS0JBWE0zVkdBcXQ2UkdISjByY0Jscms3bkk5ZzhZdk9YX0F1NFR0VkVMTkVRUGR1RzdnR1FYejRoWk5CNmNxWUVleDNsSEsyM3VJQWVtWUtVR1NCVmg5cmRMZWZLRnNrWHItUGZFZmdfT0hFbFFzR0xTblBR?oc=5"
-    },
-    {
-     "fuente": "https://www.noticiero9.com.ar/",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlFzZXJqdm1SUVZJeWlGZlRPSkgxNHl6dGxmTFI1TG9lR3d3aEFXN0R5am00UU83a0ZKSFRhS2pjY3gxcXVETUFCVXVsRUR5Uk1uNlQ4WXFVZVk3cFR6Rm9yVTlNbjd2bEZxTG5BY1UzbVdUV2hsRnkzaUlGMG5KU05OQ3hVSThKMzdwbGdkcV9hcGJ5emN4Ul9ONXdseWlOMHMwLUl1RXNNbXRONlJlOTAtSThVQVk?oc=5"
-    },
-    {
-     "fuente": "La Nueva Provincia",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNekxKZTlpQzFMam91WU5aeHdVZlJvajYxVy1KWTFVRHZJVXFDT01fbXdZbVJKR19wUnZJeGpCcXlIZlcyWlExcUc5ekd6NVdhVkx5NWhNUXNYbTIzcDlhaW9VTDZQR1RPSzl6YlpJckJKYXVoUWVvMXJUSTBmSDJnS2J2cnNLc1ZoNG82UERTaGN6WDN4UDF4Ri1HTQ?oc=5"
-    }
-   ],
-   "relevancia": 15.64,
-   "id": "feb62dbf99df"
   },
   "dad96d60905e": {
    "titulo": "Riesgo país de Argentina retoma complejo nivel superior a los 1.000 puntos básicos",
@@ -19260,7 +19178,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.43,
+   "relevancia": 4.42,
    "id": "b8fa4e9212d7"
   },
   "6928436e1881": {
@@ -19339,7 +19257,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.32,
+   "relevancia": 5.31,
    "id": "12e3646bee35"
   },
   "ff047ba20120": {
@@ -19371,7 +19289,7 @@
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkxRUkVvSWNmYXoxd2o1R3lwS0xpNS1Nd2tJbGpPTnZRT0VVVW9jNk1YOWZFRlBwazBleE5JbEgwbXcwSE9UM0hJcHdObEp0WXdyNjRQQk4zWDBpdm90aEpRbE04MVB6b1JZTWVNRjNwSG56RFpXSzdYZ0gwVHBscHVOek9sTDV2Qlo3NTZVVFk0VUZzWFRLeUZJQi02RlZzcEhYOFNZZUJ1SzVtOUZkWlI5OGJQdDBjTi1rdDlnbFFZci1jcFE?oc=5"
     }
    ],
-   "relevancia": 10.62,
+   "relevancia": 10.61,
    "id": "ff047ba20120"
   },
   "11245d88771e": {
@@ -19394,8 +19312,64 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.42,
+   "relevancia": 4.41,
    "id": "11245d88771e"
+  },
+  "4791e9b872ac": {
+   "titulo": "El IPC de Perú aumenta un 0,99% en noviembre",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3lXRGxvZGVmRHNOVnRvbVhZUWcyaDg0ZjVhWXgwWWRYRzRBbEV4RVpKbVpCS2psY3BWWFBOUWQ5STVEcnByWjFyQnhRRWxRc29ONHVRd0hIclNUMDJ0d0xkakJfbnZNTFpySnlSYlBqMDM0dDI3STB6SXVqcEpLQ0c1ejZqSFc1YTlCMHhoNGhmTDJBNkY1dEJkbDZuZ9IBngFBVV95cUxNb3lXRGxvZGVmRHNOVnRvbVhZUWcyaDg0ZjVhWXgwWWRYRzRBbEV4RVpKbVpCS2psY3BWWFBOUWQ5STVEcnByWjFyQnhRRWxRc29ONHVRd0hIclNUMDJ0d0xkakJfbnZNTFpySnlSYlBqMDM0dDI3STB6SXVqcEpLQ0c1ejZqSFc1YTlCMHhoNGhmTDJBNkY1dEJkbDZuZw?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T15:55:37+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "América Económica",
+   "idioma": "es",
+   "pais": "LATAM",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "america",
+     "subseccion": "andinos",
+     "puntos": 5
+    },
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "inflacion",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.3,
+   "id": "4791e9b872ac"
+  },
+  "9f86f41dae23": {
+   "titulo": "Ford to end car production in Germany after nearly a century",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUdvWmlFdmJIYVN6YThpRUVaWFZlUnRBLUZQYVZQTVlGM3pIU3ROREEyM0duT21Kaks0WVBKTEZyR1Ywb0dkeTBmTngtTzVFaU94dk1KSXlOWXR2aWUyWS04TDRTbWM2N2E0YzdpSEZGNXU2bWFGbXRIc3Z5RWV0aTFsNG9vTDU4cmhfQTBBN25mVTBOSGtlZDlabHQ2UlE?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T15:54:00+00:00",
+   "fuente_id": "guardian-business",
+   "fuente_nombre": "The Guardian — Business",
+   "idioma": "en",
+   "pais": "GB",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "industrias-tradicionales",
+     "subseccion": "automocion",
+     "puntos": 6
+    },
+    {
+     "seccion": "europa",
+     "subseccion": "alemania",
+     "puntos": 5
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.6,
+   "id": "9f86f41dae23"
   },
   "b5107cf704fe": {
    "titulo": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
@@ -19417,8 +19391,45 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.71,
+   "relevancia": 4.7,
    "id": "b5107cf704fe"
+  },
+  "425679749047": {
+   "titulo": "El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNjVSRVhBMHZQeFZOVzBJdDZkUmVqeE54aDFOaGxEY2hvZVE0ZHhHZ21sZFprQS10bFRLUmd6dGpYUU9VMm01VURBTzBLYlFKOXByRlJBeTRYVWZFYTVDWWJVWUVnZWxTUGduLTNJWlVYYXJwTGJPTXlkSnNNV2VPZk1vUGhLNHowXzVvb3VLWEUydzlycFFTY0NDNXNQRno2THkzeG5qZWduWVRRYUVPRWVSdDdYc3gzaEhzeUhjdDduU3Q3T0xXYmtJcEpwZENT0gHrAUFVX3lxTE54bnNYOXp5aWNwcjNYTnQzNnNhTFlZR19NNUxTb1dVTXFBanNuM3BrcjBpcWM0aHRtUGlvTW13c0xmRkN2VTZ0eU9NOFJGcm15UHRvb01YT0V0Vkk5ZXUxOEI2SF9YX3ZRYXFOWFNPTGdneWRNbExXRnB4bm41bXpUUTRnUjUxUC1jTFlZZWZTeFdxLVduYnBCUUdwUXl1eWlnSUlQNEI1a1BhWEZVSVFMblNsMmxKOXg5UmdaWElXMjlGV3dUeVpzbWhFeFpzYzBxUkdwbXZhLUdwcXB0QmZvSWFyYVpiZTBLekk?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T15:52:50+00:00",
+   "fuente_id": "riesgo-pais-es",
+   "fuente_nombre": "Infobae",
+   "idioma": "es",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "diferenciales",
+     "puntos": 6
+    },
+    {
+     "seccion": "mercados-financieros",
+     "subseccion": "renta-fija",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [
+    {
+     "fuente": "QZ | Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlpBS3otbzNRT0NWTnBCSE1SQWIxR3NaZ0szVGk5anlJYVVtQXlETXBVLVoyZGQwVzNhS0VKVUdESkVzNlBscENydnJPa0dBQ01DbV92U2x4SWgxU0FrMDF0RHowT3pSSllYaHg3aU11Y1YwRm84RC1nSG1NUFhjUHlCQW9aUDFLN0ZoM1F2aTBqc2kyWkZ0QkdES2VEZGV3eHdRbzRIdl9RMVZvRWxwUGRqOHRrWXgxLVJWWjhad3p2UkdK?oc=5"
+    },
+    {
+     "fuente": "Rosario Finanzas",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlRXc1VxSU5JVzBoSWNnbTlwUzhER3NfN2ZSSUIzSjZ2V05qdUw2clRjN2VDMktNSE5qWUNEQWRhQlA0S3h4TjZpeE5NdGp3c1VsX0xTLXRDUzVsd3pwRXA1RUtIa3BjbHFzMHEyWno3MVhwbGJ6Z3FITndQeDQyTW1jZ01YSlVqMExBRGgwMFNSVm5MQ24wLWZEc0tXSW5SeFBVMGNtNnU?oc=5"
+    }
+   ],
+   "relevancia": 10.6,
+   "id": "425679749047"
   },
   "e6da852904f0": {
    "titulo": "Riesgo país, dólar y acciones: así opera el mercado HOY, 1 de diciembre",
@@ -19524,6 +19535,39 @@
    "relevancia": 4.7,
    "id": "2f01ca5331de"
   },
+  "ae96005d89c6": {
+   "titulo": "Analistas de México elevan previsiones de inflación y crecimiento para 2026-27",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQVFiRWNTWHZwQzNyS2d3cHVWMEVfdnYwaC1ZTGlHcmlvRjE3ZWhzMEZ2UHlMSlhsdktmSDk4VjNqM3duZ01icm15cDJza3JXUEhCSHF6ZTE1VElLeG1OQlVUY2I0c1NsQ0Y4Nl9CdWpSdEo0MHl2QmF0b0JXSkZhYnAyMzR4V0pTWURZUkZpLXJwNjVpejF2VHZSV2lFQXJXVEpkdWJFay0xN1ZpYjFTU242VjB1T2V5ZWgwRmxmSkZsYkU0Q0ZNQVQtdFJhdw?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T15:50:00+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "Investing.com España",
+   "idioma": "es",
+   "pais": "LATAM",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "inflacion",
+     "puntos": 6
+    },
+    {
+     "seccion": "america",
+     "subseccion": "mexico",
+     "puntos": 5
+    },
+    {
+     "seccion": "internacional",
+     "subseccion": "perspectivas",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.6,
+   "id": "ae96005d89c6"
+  },
   "f3c0190348d1": {
    "titulo": "El riesgo país supera los 1.000 puntos y enciende las alarmas financieras",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYkNPRE82c2ZoVkVCWXpkcW1USXQwQl96cDRjMzFEMmFJT0lmbzhLa29yemNyRXFwcU12SlFQYWdtU2pWTURmQlVkeW90ZHBhTFVtZUVad0YzU2NDaHM1V05BM0VXVDY0eFo3ejRSajNubXN5eVhTcDdqMlMyeHhXVFdzc0dTZGxrVVU3ZXk0TmFuMWFmUm9iWTdZX0NoRjBDMVNmbWh3UndVNGdxWUF1NGw2bHdpN1p3NTI5bVNn0gG2AUFVX3lxTE1jTVVhRFlXcXJzWm5MOFFmc1VLLVRSSDczMFltb1FSUGMyU1d6QVpYSlhZdjBPVGl2RGZzWWtGTkhIcmU2OG5qSnVaWFhDX1laWFBIYVg0TGtRSE96YTNiNlQ5YkMyOWZTS08zU1R2UU95bUxXTFc2R1NneHgybEZnczN2OUpsSGc3NDJfRXhhTjk5MnM2MEU0M0xGd2VsVGJJVkVpUlZDODlnd1NnR0hmUTlIRy1B?oc=5",
@@ -19544,7 +19588,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.6,
+   "relevancia": 5.59,
    "id": "f3c0190348d1"
   },
   "34b754a743ea": {
@@ -19635,41 +19679,8 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.29,
+   "relevancia": 5.28,
    "id": "23122b29ee48"
-  },
-  "9650cd53846d": {
-   "titulo": "Debilidad del peso y empleo en Estados Unidos impulsan remesas récord a México para un octubre",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEIwM1JEM3UtOFBHOTI2dEpINDNpci1HcloybFVCMnRBZ1VYc2Z4QXV4OXp4c3dlb0VyWGROZUh5dTlQYVpPV0Z3V3VrRDlrT0tOTjlzWEFOWFZWdVFNMXhDVkxUQ1pJd0hENV9DMGpPSVBUZnZIUVd3alF4TjVuTGhxcEFiUm5TaTlNWnpiSEpSVXNxVzdTaXRnUVVWSVZRZmNZX09vREVGRXVCUEpycnJjcmw5enJYUGJaQ3Vra2dlQQ?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T15:35:57+00:00",
-   "fuente_id": "latam-economia",
-   "fuente_nombre": "Alto Nivel",
-   "idioma": "es",
-   "pais": "LATAM",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "mexico",
-     "puntos": 8
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "empleo",
-     "puntos": 6
-    },
-    {
-     "seccion": "mercados-monetarios",
-     "subseccion": "divisas",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 6.19,
-   "id": "9650cd53846d"
   },
   "970796643f34": {
    "titulo": "Wheat Prices Black Sea, 1 Dec 2026: Risk Premiums Return",
@@ -19693,7 +19704,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.59,
+   "relevancia": 5.58,
    "id": "970796643f34"
   },
   "698f9ef22e83": {
@@ -19779,7 +19790,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.58,
+   "relevancia": 5.57,
    "id": "a2ed35252175"
   },
   "fc9cc53228a9": {
@@ -19819,34 +19830,6 @@
    ],
    "relevancia": 8.07,
    "id": "fc9cc53228a9"
-  },
-  "6f62dc2df41a": {
-   "titulo": "El riesgo país volvió a superar los 1000 puntos tras una nueva caída de los bonos soberanos",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlpBS3otbzNRT0NWTnBCSE1SQWIxR3NaZ0szVGk5anlJYVVtQXlETXBVLVoyZGQwVzNhS0VKVUdESkVzNlBscENydnJPa0dBQ01DbV92U2x4SWgxU0FrMDF0RHowT3pSSllYaHg3aU11Y1YwRm84RC1nSG1NUFhjUHlCQW9aUDFLN0ZoM1F2aTBqc2kyWkZ0QkdES2VEZGV3eHdRbzRIdl9RMVZvRWxwUGRqOHRrWXgxLVJWWjhad3p2UkdK?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T15:22:11+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "QZ | Noticias",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "riesgo-pais",
-     "subseccion": "diferenciales",
-     "puntos": 6
-    },
-    {
-     "seccion": "mercados-financieros",
-     "subseccion": "renta-fija",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.57,
-   "id": "6f62dc2df41a"
   },
   "0dd250acc1e8": {
    "titulo": "Previsión de la cosecha de invierno de Australia 2026-27 elevada a 68,9 Mt | ABARES - Noticias y Estadísticas",
@@ -19937,6 +19920,46 @@
    "relevancia": 4.66,
    "id": "7969cf09502a"
   },
+  "0b4b3558b1b8": {
+   "titulo": "Warning for Nvidia Investors: S&P Puts Its AA Credit Rating on Watch as Default Swaps Hit a Record",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFRvMTFUX1FLRl9WcDVRQ3d2RW5iQnN6STV6bmxqZlJSWGpET3pvX2ZLYkNfRzJQXzZuN2FhNnoyVkFheHRqdG83T3AxS1NaRDloUkVaX2JHdkhyQlNDNG1tY3gyNUJIRjZZVEY5M1JLeWlkYVZnREZ3VHdXZF9Pdy1WblAzTGtRaE1lbmM1Yw?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T15:11:15+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "TIKR.com",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 9
+    },
+    {
+     "seccion": "mercados-financieros",
+     "subseccion": "derivados-volatilidad",
+     "puntos": 6
+    },
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "semiconductores",
+     "puntos": 3
+    },
+    {
+     "seccion": "bolsas",
+     "subseccion": "wall-street",
+     "puntos": 3
+    }
+   ],
+   "radar": [
+    "ia-chips"
+   ],
+   "tambien_en": [],
+   "relevancia": 6.46,
+   "id": "0b4b3558b1b8"
+  },
   "1e54d08919b5": {
    "titulo": "Marca histórica: el agro liquidaría US$39.298 millones en 2027",
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkRlZW04bGM1aXR5dlQ5RHJGbHQzZlEzTGRhOTYwbWRralAtNU5qbVlLRTdnekt0Zk5CUmdoeENweW54N0pJZFRVUmRwaWxzTDRGU1VONjUwbUxrVl95YjVZei12YTJNc01YSzhIdTFRZ2R1Z0Z4dTBZb29XLTgwR1cydG14cUFIU0pmbU15U3BjTk9qYkM3M1l5eDhlRGNNNlNVX3p2cWZNLVll?oc=5",
@@ -19959,6 +19982,39 @@
    "tambien_en": [],
    "relevancia": 5.55,
    "id": "1e54d08919b5"
+  },
+  "ddd0cd921274": {
+   "titulo": "Morocco: OCP retains Baa3 investment-grade rating from Moody’s - APAnews",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1XLVYwaldxVmF5RFFmdFJ1WjJ3TU9iMWRUQ1JNdjBfQUpwRHlWMHE4VlFkNC1Ec18wSWE5MGNBdkRtbUoyOXB3NGJsLUpnN0I4UmpfUmQ4SkRZWUhQQmdGTGhITmpGTS1kZ0VKVnY4T0lQVE1VQ0VBWEoyUnBpdVlUOUtodWRa?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T15:02:24+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "APAnews - Agence de Presse Africaine",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 9
+    },
+    {
+     "seccion": "medio-oriente",
+     "subseccion": "egipto-levante",
+     "puntos": 3
+    },
+    {
+     "seccion": "mercados-financieros",
+     "subseccion": "credito-corporativo",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 6.45,
+   "id": "ddd0cd921274"
   },
   "7fb45819971b": {
    "titulo": "Are Corn and Soybean Futures Finding a Floor After 12 Weeks of ‘Relentless’ Selling?",
@@ -19987,7 +20043,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 6.45,
+   "relevancia": 6.44,
    "id": "7fb45819971b"
   },
   "4cad345b7d1e": {
@@ -20080,7 +20136,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 6.43,
+   "relevancia": 6.42,
    "id": "cbe36dfe31cf"
   },
   "bad4918fdcd8": {
@@ -20174,7 +20230,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.52,
+   "relevancia": 5.51,
    "id": "da6c6502e83c"
   },
   "3aa97cfebece": {
@@ -20236,49 +20292,9 @@
     }
    ],
    "radar": [],
-   "tambien_en": [
-    {
-     "fuente": "LA17",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmVJd2tWaWhSWDJycEFjbkVQaFhHdFREcXRSNkVkWXB2THBqWlRLR1prcG9YWHp5U1BQb1BTNkJmVEdFVkdGUnAwMFNpM0pXazAzN1I0S0pEcXV3UXY0WGU4NHkySTRyWU1ObF9QZTNRRUdGS2xxTzNGUjVHamFwQmV6TkJJZk52dG9Mb2M4V3AtdTljRk8xWXZKTVNWTVpRZUo1Q005Q2tnOEpxWU9aVGU4cWpZZk1KQ3pB?oc=5"
-    }
-   ],
-   "relevancia": 8.01,
-   "id": "807eba04daef"
-  },
-  "5812babb7497": {
-   "titulo": "Wheat Price Ukraine CPT, 1 Dec 2026: EUR 0.152/kg Softens",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVhvQnVNSmFMOHByazBLYTBtV1paX3pDVnFHY092QU9Ick1Vb2t4VkozODlQVVEtVVhHRWR5S0lDZGRIcUJYNkJHY2FnWUhxbGd0LXFvTG5uWGFHZmNJS3VmMFV0VlA1Mk1zX1F1RXU5emRSdkpWNUdUWS1ILUhRa0pjajVyb1o2dFhLSlJiUjcxNDY5Q25z?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T14:23:33+00:00",
-   "fuente_id": "agro-mundial",
-   "fuente_nombre": "CMB News",
-   "idioma": "en",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "agroalimentarias",
-     "subseccion": "granos",
-     "puntos": 6
-    },
-    {
-     "seccion": "internacional",
-     "subseccion": "geopolitica",
-     "puntos": 3
-    },
-    {
-     "seccion": "europa",
-     "subseccion": "europa-este",
-     "puntos": 3
-    }
-   ],
-   "radar": [
-    "soja-trigo"
-   ],
    "tambien_en": [],
-   "relevancia": 5.51,
-   "id": "5812babb7497"
+   "relevancia": 5.5,
+   "id": "807eba04daef"
   },
   "2c008fd27ec8": {
    "titulo": "Precio del trigo Ucrania CPT, 1 dic 2026: EUR 0.152/kg se debilita",
@@ -20312,36 +20328,43 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.51,
+   "relevancia": 5.5,
    "id": "2c008fd27ec8"
   },
-  "0e1f1c147031": {
-   "titulo": "El riesgo país acelera: Superó los 1.000 puntos y el dólar empuja",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3dHLW9tWnY0bmh5LW5uVndGYU82bkppRlVQeGtXeE94MDBzWEJ0QkNrR3ktZmY5amluQTduWjJ5dUdPbEFzSTFXbFREN1JiVDYzb1VXMWp2Sk5fblRubEI0b2RGX3pPOXpLZ3N6QjdjdGxYOXFCTTBKUWlheVZZb0NFNDFRZWJDa0VJMlhTUzRDam1WcWFIN2lMeUM0azE1bFHSAacBQVVfeXFMTTFGSkZHNE93aGF2OEcxZ1BaVElBbU9pM0xac2g5YlpuSENjVjZkeUFvU1RGYWY2cmNZY0xNQ0lhUnlUVUozMG9abURZM2Q5YW1IM3A3bTZyUnl3dmdmRW1hUVNyb2x0YW9IOUR0eng4NEtHeWRyWWFteXhVVUJzN0JfSjdnSnkyQVlSbGpEaTFYV3F0YXgzX0dEUU03LUh4QTV1Q3YxOUE?oc=5",
+  "5812babb7497": {
+   "titulo": "Wheat Price Ukraine CPT, 1 Dec 2026: EUR 0.152/kg Softens",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVhvQnVNSmFMOHByazBLYTBtV1paX3pDVnFHY092QU9Ick1Vb2t4VkozODlQVVEtVVhHRWR5S0lDZGRIcUJYNkJHY2FnWUhxbGd0LXFvTG5uWGFHZmNJS3VmMFV0VlA1Mk1zX1F1RXU5emRSdkpWNUdUWS1ILUhRa0pjajVyb1o2dFhLSlJiUjcxNDY5Q25z?oc=5",
    "resumen": "",
-   "publicado": "2026-12-01T14:23:00+00:00",
-   "fuente_id": "riesgo-pais-es",
-   "fuente_nombre": "Urgente24",
-   "idioma": "es",
+   "publicado": "2026-12-01T14:23:33+00:00",
+   "fuente_id": "agro-mundial",
+   "fuente_nombre": "CMB News",
+   "idioma": "en",
    "pais": "INT",
    "prioridad": 2,
    "oficial": false,
    "asignaciones": [
     {
-     "seccion": "riesgo-pais",
-     "subseccion": "diferenciales",
+     "seccion": "agroalimentarias",
+     "subseccion": "granos",
      "puntos": 6
     },
     {
-     "seccion": "mercados-monetarios",
-     "subseccion": "divisas",
+     "seccion": "internacional",
+     "subseccion": "geopolitica",
+     "puntos": 3
+    },
+    {
+     "seccion": "europa",
+     "subseccion": "europa-este",
      "puntos": 3
     }
    ],
-   "radar": [],
+   "radar": [
+    "soja-trigo"
+   ],
    "tambien_en": [],
    "relevancia": 5.5,
-   "id": "0e1f1c147031"
+   "id": "5812babb7497"
   },
   "9647130ab4f5": {
    "titulo": "La economía de Brasil se encamina a su primera contracción trimestral desde 2021",
@@ -20416,7 +20439,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.49,
+   "relevancia": 5.48,
    "id": "2c3c9536189a"
   },
   "2ed7b94c4ff5": {
@@ -20464,6 +20487,29 @@
    "tambien_en": [],
    "relevancia": 5.48,
    "id": "c2a15a5b821f"
+  },
+  "6658b7384848": {
+   "titulo": "Apply Fertilizer This Fall. Be Ready for Spring.",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NUTdCOHZsOUtUeGd5RHFLUWM4YjQyNzdfOGEzek1PRi01NmZQcktEcVcxS1FtVUVGZm9WRXU0VVZ3VWVjbUtMaUVZc2RFbjRvTUZFVWdKYy15dHJrNVRfc3hWbWZ6bUdwM3V3QXIySDQyMHJzXzJCdTVB?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T14:00:00+00:00",
+   "fuente_id": "agro-mundial",
+   "fuente_nombre": "AgWeb",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "agroalimentarias",
+     "subseccion": "insumos",
+     "puntos": 6
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.48,
+   "id": "6658b7384848"
   },
   "d3fb7fe2c0ac": {
    "titulo": "Basel Framework",
@@ -20521,39 +20567,6 @@
    "relevancia": 6.37,
    "id": "73347cecf2e5"
   },
-  "a0b80bc42b4c": {
-   "titulo": "La inflación en Perú trepa al 6,3% y el precio de los alimentos agrava la crisis",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcUlHSHY2aWgwaHpERG9pcTdKQ2hMM1FkNXl0VlQ3QkR6c05ybG95OEgybEtZcXFxVHpPX0dWQmlPY3duWjBMY001YkVLc28xbUZOOF92eFFtd2szU0RUMU12My1hWHdXb3UtZmdxZ2pYa0FkeUloOUFOajdtT1BEY01BbVBZX0hTOGFZWkZMTUUzYV9xSHpjN1Q0MmVxRjFnMzZlSHVOR2swVkYwdHRScjBzeVV3NlM0cEZiMEh4aUJ1VmRmcHc?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T13:54:31+00:00",
-   "fuente_id": "latam-economia",
-   "fuente_nombre": "AgroLatam",
-   "idioma": "es",
-   "pais": "LATAM",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "andinos",
-     "puntos": 5
-    },
-    {
-     "seccion": "agroalimentarias",
-     "subseccion": "general",
-     "puntos": 3
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "inflacion",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.17,
-   "id": "a0b80bc42b4c"
-  },
   "9dfb950446eb": {
    "titulo": "Economía de Chile registró fuerte retroceso, cae 1,7 puntos",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2lTTGs4QWVMdHBYMFVqa21mYnNNOWNOZEVLYl9BSUFIMDJIUUNjcWNWcHlERFdqeExhMkVtZ0NNZWZtYjJnV1U4bXgtMExiZlVHNXNlSUhXbDBFV1RheVNYazRIRUVCMlFBYjh0V251eVg2MWNIaG9wejlxOWF2RzN0R3BRMkEwU3poam5pS2ZoZTh2TkRLcXFzWEIzRnc?oc=5",
@@ -20581,6 +20594,46 @@
    "tambien_en": [],
    "relevancia": 5.16,
    "id": "9dfb950446eb"
+  },
+  "e0f95253ac8e": {
+   "titulo": "Brazil reduces corn exports amid rapid bioethanol industry expansion",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVjdDSXdsRi1TdmxvdTlIcUZhdVBoaEQ1akxaZ191ei0wNjBLcERJSWlkSUo2YTdvaU5tUTNWempqN2Z4c0gyQmxwMHQydE1lSzhpN09BdVNnRDlFN0xDY2VIc045Z1JLQldQR3RkN2xweWptZmFkaEJwZ3pmZFNnMEJGT3NKVU90VmtpUE0wZEEwd0hKcHVhNEYwTmxCTFBBOG1iVVVhMA?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T13:44:00+00:00",
+   "fuente_id": "agro-mundial",
+   "fuente_nombre": "УкрАгроКонсалт",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "agroalimentarias",
+     "subseccion": "granos",
+     "puntos": 6
+    },
+    {
+     "seccion": "internacional",
+     "subseccion": "comercio",
+     "puntos": 3
+    },
+    {
+     "seccion": "america",
+     "subseccion": "brasil",
+     "puntos": 3
+    },
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "pib",
+     "puntos": 3
+    }
+   ],
+   "radar": [
+    "soja-trigo"
+   ],
+   "tambien_en": [],
+   "relevancia": 5.46,
+   "id": "e0f95253ac8e"
   },
   "8457242c499c": {
    "titulo": "Free Beef Cattle Dashboards Put Real-Time Market, Drought and Trade Data at Producers’ Fingertips",
@@ -20663,7 +20716,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.45,
+   "relevancia": 5.44,
    "id": "38c74ae6d54a"
   },
   "b0c0a49127f1": {
@@ -20696,7 +20749,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.34,
+   "relevancia": 6.33,
    "id": "b0c0a49127f1"
   },
   "1d5fe313d2a6": {
@@ -20719,48 +20772,38 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.22,
+   "relevancia": 4.21,
    "id": "1d5fe313d2a6"
   },
-  "3ee8e4a99054": {
-   "titulo": "Warning for Nvidia Investors: S&P Puts Its AA Credit Rating on Watch as Default Swaps Hit a Record",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVduXzVTU0Z5ZDl4UzJYN2haV25mNGVRLUhPZS1UNU95clJUUjVKVEV5MUwxTmtQYzY5dkZTSkhyWFVWVnMxaHVDNEZ5Qzk1TU5RNVdSWEhMWnRHV2ZvRWxJcWVUUjJOUVg2d2Z5Z0p5SkE5Z2d5VDRDdk5KSTMwQkNubHR6Zl9MMG05NFNFWFhhX3IzLVJfTmt0VVFHakZTdDNycUNFRWVBVjlfM2R1dTd5V1g?oc=5",
+  "c92c83b338f8": {
+   "titulo": "Sugar, wheat lead declines in agricultural commodities in November",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU3WnV3b01iOUJCRXE4dUZ1WnZwSlp0ZGI1WXRtMkdteUQ2SEtVaTI0Nlp4V01ITFFlV1doMHlLZFlEbkQtUFNSalpQWUFIMjBQR1EzZGh6djFnNzdGSWpBbGE1VnZyb2FKM19FdkROT1BybmRScG4wMzFsQUUteHk5akdrQU5SRk0yOU1pX0hpOUhQeUN3d1F1QVNDUGRDbDJFNV8wODNXR3VUR29BS3hwbmhkVF9HLTlDb1lpSlBmbzlUMzlHSTlWX0wtNUFKckpr0gHiAUFVX3lxTFBXZGZRaXhPZldBYmhrOGZFa2k1OHh6SU9tVHZ1VUUxOGVmMGlKWmdZSkgtcUFxMWNobzVhcXRBTFpOQldnT1k2dEw5Z2VjQk1kcTNhUTRzNC03R1A4M1NsTmRCYlFkb2NDcFVWcnB4UnRoRllLdU5vYTI4WjRtbUhOVjg5M0NGZU03aTN3TllYR2ljbXJSSnp0dHdiUEtaa2lqZDZFNzNzZVJna1k1U1pYQ2lYZ2V5VE1BYXI3TWN5UWdnbHlvNk9kUEFWamNBQmlkclM4N2pLREJCd3pzQW50cVE?oc=5",
    "resumen": "",
-   "publicado": "2026-12-01T12:54:32+00:00",
-   "fuente_id": "riesgo-soberano",
-   "fuente_nombre": "TIKR.com",
+   "publicado": "2026-12-01T13:03:11+00:00",
+   "fuente_id": "agro-mundial",
+   "fuente_nombre": "Valor International",
    "idioma": "en",
    "pais": "INT",
    "prioridad": 2,
    "oficial": false,
    "asignaciones": [
     {
-     "seccion": "riesgo-pais",
-     "subseccion": "calificaciones",
-     "puntos": 9
+     "seccion": "agroalimentarias",
+     "subseccion": "granos",
+     "puntos": 12
     },
     {
-     "seccion": "mercados-financieros",
-     "subseccion": "derivados-volatilidad",
+     "seccion": "energia",
+     "subseccion": "general",
      "puntos": 6
-    },
-    {
-     "seccion": "tecnologicas",
-     "subseccion": "semiconductores",
-     "puntos": 3
-    },
-    {
-     "seccion": "bolsas",
-     "subseccion": "wall-street",
-     "puntos": 3
     }
    ],
    "radar": [
-    "ia-chips"
+    "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 6.31,
-   "id": "3ee8e4a99054"
+   "relevancia": 7.21,
+   "id": "c92c83b338f8"
   },
   "5887c59fc375": {
    "titulo": "Former Sichuan Police Chief Gets Suspended Death Sentence for Bribery",
@@ -20818,39 +20861,6 @@
    "relevancia": 5.4,
    "id": "1330ac88b272"
   },
-  "9c3f0cc6509e": {
-   "titulo": "Lebanon and UAE sign agreements to deepen economic and tourism ties",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmhwc0s1Q3BTdGk2UVMxTEJLek5VYTlueE5MTTg1T2hQWkVHdHNPdk9fZ05EcDNYN0ZEQUp3Y24yUXJsSkJDQTIwa2tucWFCNm5icXRHUGlvazdpTkRiTTYwNnhWU1BMTXhiTUNHYjEwdE10ZmhFUXpHTFJELUhBNjEtcE5GRF8tSjVYSkxRQkYzakxtajRURHRxOUdiNHZhQUNYTk1zTkhEXzNwSjdJbElBb25Yak1GUmJGbDV3?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T12:48:06+00:00",
-   "fuente_id": "golfo-economia",
-   "fuente_nombre": "The National",
-   "idioma": "en",
-   "pais": "AE",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "medio-oriente",
-     "subseccion": "golfo",
-     "puntos": 8
-    },
-    {
-     "seccion": "consumo-turismo",
-     "subseccion": "turismo",
-     "puntos": 3
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 6.0,
-   "id": "9c3f0cc6509e"
-  },
   "c1d86298c701": {
    "titulo": "Blanca Romero pasa la página de Quique Sánchez Flores: \"Hasta pronto España, te llevo siempre en el corazón\"",
    "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUEhoWnVwNFRuWEFuY2IxeF9meTlZZXRiQnJjbzA1SV9qRngxbUpPZjVxaEtyNkpiTjZ1OUlvVjZSQU1OaUhJb2tFeXNlOWZnQTlGTjNUajV6LXBtTUNmNjVFX3VuQ011VldTWGZqQmtidU5SVDA0WFh4SmtxLUVvaEU2QW0wbGlXM1lsZHYzY1pLYjFrZ181bXkzejE1TUFqWjF2RHpUaEpmZzFtNUZRaXdTaVZiNzhIVVN2LTJrdndHMXhVRkRTWnRWbmVvX1Q1akl5M0VmRGFFNjhfNV9XSERUZzlNOFlZalJGYTJmQVRoU19yNUduMkx6dXZUQ0RvaWx6RmFza19CZlNf0gH3AUFVX3lxTFBjN3B4Um8xa29uQzN3YUxuNGEwNHdTN0x3bHZoZmFabk5EbWRkMU1BVGpJNHJGbTRNTGVjdktxUXdHZVh3UUpZT1VPTFhvV05Bd0h4N0hRRnNYd3J3NzFZN0hXS3JPTFdqQ0lEZjl1MzFaN19PLVVJUlZpUmhLRGJVV0JJVGplZ2Y4d0hYdlg0ejdPaXJLVHlCdlhwdDJUVmkwR3lmNngzVkdoNVU1Tmw5eUVoeHBGWHBKN0xEdkJPbDhmdGJFU0Y3QTJLRHB2cjhRcTVkRi1nc1VXc3lXV0tEMTdjbm9iS2xRczhlWEsyLWFIRHJyZmM?oc=5",
@@ -20873,6 +20883,34 @@
    "tambien_en": [],
    "relevancia": 6.0,
    "id": "c1d86298c701"
+  },
+  "d08e787cceec": {
+   "titulo": "Economía chilena cae en octubre y el banco central advierte que la recuperación tardará más",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQb3k0ZHBMTFkwSEt1WFZ1d0dNLWE2V3ZvdFdFbnU2RVFEekRobkw4SFJXRkxLTENyVko1M2Fta2lJSzRtaWQyT1EtaEpySWt2Y2hCN2Y5UEltd2JNYVppdzJiVGVSRllndThMdzVCWWpNOGZPZHFJTlVvZGlmN2hSLTQzVGRDckJ5cjNXRTlTcVE5d0EtNWVWX1hTZk1naDFHRGdjQmppRjZ5aFZXWkRCTGx2bGoxckdxTGp5TnAxa1BnVktQdGJCdmRmVlFJMnRsMmVwNlMwZ0RlSDZ4elFPS0hsLTJCdFVOd0Uwb2RZQdIB7wFBVV95cUxQb3k0ZHBMTFkwSEt1WFZ1d0dNLWE2V3ZvdFdFbnU2RVFEekRobkw4SFJXRkxLTENyVko1M2Fta2lJSzRtaWQyT1EtaEpySWt2Y2hCN2Y5UEltd2JNYVppdzJiVGVSRllndThMdzVCWWpNOGZPZHFJTlVvZGlmN2hSLTQzVGRDckJ5cjNXRTlTcVE5d0EtNWVWX1hTZk1naDFHRGdjQmppRjZ5aFZXWkRCTGx2bGoxckdxTGp5TnAxa1BnVktQdGJCdmRmVlFJMnRsMmVwNlMwZ0RlSDZ4elFPS0hsLTJCdFVOd0Uwb2RZQQ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T12:47:15+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "Bloomberg Línea",
+   "idioma": "es",
+   "pais": "LATAM",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "banca-seguros",
+     "subseccion": "general",
+     "puntos": 3
+    },
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "general",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.5,
+   "id": "d08e787cceec"
   },
   "357be675c2ac": {
    "titulo": "Check Your Balance",
@@ -21001,8 +21039,36 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.37,
+   "relevancia": 5.36,
    "id": "e3514f0a4c95"
+  },
+  "079767971901": {
+   "titulo": "México y la economía del panda, escribe Julio Alejandro Millán",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmZyZ2FZX01NYkpMVHJmSEh3alNmQ0k0S0F4Z3NGdDljZmFOZlZUc2hDSWpMUGJKMkV5dzd6YlJIbXl0ajB6MDhtUEZfdzlieWF1T3k3U05mTHlXMHozTEloaVB6dHNEUThBUlNYa3Y4NENUN1h3bi1CNnlmTmZOTlRSeHhHLXJiT2tPejBJTTNuaVVDLUU1LQ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T12:19:14+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "El Universal",
+   "idioma": "es",
+   "pais": "LATAM",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "america",
+     "subseccion": "mexico",
+     "puntos": 5
+    },
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "general",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.06,
+   "id": "079767971901"
   },
   "9c91e756ea54": {
    "titulo": "Costa Rica, México y Colombia: energía 0,9% vs OCDE 17,4%",
@@ -21034,7 +21100,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.86,
+   "relevancia": 6.85,
    "id": "9c91e756ea54"
   },
   "9894f9ddd393": {
@@ -21064,7 +21130,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 7.15,
+   "relevancia": 7.14,
    "id": "9894f9ddd393"
   },
   "423402d3364f": {
@@ -21097,7 +21163,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.35,
+   "relevancia": 6.34,
    "id": "423402d3364f"
   },
   "a03aa4d0d3fb": {
@@ -21204,7 +21270,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.13,
+   "relevancia": 4.12,
    "id": "4289d51ec4f4"
   },
   "29e2440d6062": {
@@ -21227,7 +21293,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.02,
+   "relevancia": 5.01,
    "id": "29e2440d6062"
   },
   "fb01d3e803f6": {
@@ -21291,39 +21357,6 @@
    "relevancia": 5.01,
    "id": "0f88a2f1c084"
   },
-  "f499e0ef2022": {
-   "titulo": "Mientras Chile enfrenta la recesión, Perú identifica oportunidades para fortalecer su economía",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDJNYmFSZUUyMzdLOU93NkN1Qk5kQmNqM25ENi01cVF5b0lhcUIyd2pNRExQOExUcTNqLXBSaThLWTZLSFVDSHg4OUhjRjRkb0tDbkstdW9fazItUUs0Q1NZNzBqLXlTUThLSzMxdkEtWTlOYlZOdV9fNUNTYWFfemxhejdibnZxTXBr?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T11:16:34+00:00",
-   "fuente_id": "latam-economia",
-   "fuente_nombre": "MasContainer",
-   "idioma": "es",
-   "pais": "LATAM",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "andinos",
-     "puntos": 8
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "pib",
-     "puntos": 6
-    },
-    {
-     "seccion": "internacional",
-     "subseccion": "perspectivas",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.9,
-   "id": "f499e0ef2022"
-  },
   "89ec2fd43979": {
    "titulo": "Hotpack looks back on three decades of growing alongside the UAE",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3haR09wWFhlcV9yNDQtaWZQZnJEY1owMGZwQ0drRXJvNEZOMGJienJjUXdMa0ZILUhZU3ZUV09qQ3ZhY3BCeS1iN2ZhcV9pTVZWWDFKeS1kR042MHpVUUVvWXhtYUdBYmU2MllVQnlwMERfQlBXX2xIM1BtUUF6QVhFSHhiSExaYlFnMlV2Mm9oTFVqdXhWYkRkVGlVODJzZERCS1NJd2ZER0ZHZ3ZEWmlfZExqZVZobHZV0gHOAUFVX3lxTE9Xa0E2X191Y1ViLUQ5Z0RJOTlHSF90QXBkQUFVVjVDT0x1OTFHRDUwX09CRWNFaVZ6c1FJcDhQbnR0Z0xROC1hRHdIcnkxZHJqUTlhUWFwa3hJUlltOGRUcHFFY3pLdXNKY0tBckpGX1lKdDlkQjViRU84emhnOWs3b28yZ3YyM0VvU0wwN2ZYYmdQZUJpOEdYT0UwNW5sSXJ6Z1BQOWpoVW8zTkdZY2ZGSWRsdUhkOUpwNGlTSTRZWU91Y2QtcVp5Rk9ic1RR?oc=5",
@@ -21344,7 +21377,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.0,
+   "relevancia": 4.99,
    "id": "89ec2fd43979"
   },
   "4c0ae2635632": {
@@ -21461,7 +21494,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.17,
+   "relevancia": 6.16,
    "id": "a21f626ee1d8"
   },
   "a9cabcb022a5": {
@@ -21489,7 +21522,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.97,
+   "relevancia": 4.96,
    "id": "a9cabcb022a5"
   },
   "abf386f91d4f": {
@@ -21594,6 +21627,29 @@
    "relevancia": 6.13,
    "id": "6171abd0fc1c"
   },
+  "2692e92849f0": {
+   "titulo": "EGAT rating affirmed at BBB+ as Fitch cites stable cash flow and state support",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGhjM3BvNU5rNy1LVlQ0YWhrVmxqdFhwZndPbWQ4TlFuSEdFdGRqNHBvd3RZUW1hcXg2WHRqTTNNQWVTLWRwX0ZyMkVEQXJZNTB1ZFB4STNmeU9sRndFOFBHQ2pSZ2VIamhlV1hWTmdEUWd5T0I0aVFNQXgwT2NmTFNPUTNPT2M?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T10:18:38+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "Traders Union",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 9
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 6.13,
+   "id": "2692e92849f0"
+  },
   "d909693bafaf": {
    "titulo": "Farm Groups Urge Federal Probe Into Fertilizer Prices As Diesel Costs Climb",
    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmRnZU1paFM3dUU1LXRwdUxENmZjdmlSTkNrYW93aHU2Rmh5R2JEenpwZFZORlIxdDhvd2NLS3ktSXYzX19BSlJjOVFjT0hsRjdPb0dua3FucUJkQUozdm0zTTBfU0ZuWXZXOXppWnNQTk0yNW5ERDBmc1BDNzBfbElaOERZQVBtMXN1XzZ3eGthcUxoYlYyN1NOb3RISzljVGc4Rw?oc=5",
@@ -21621,6 +21677,39 @@
    "tambien_en": [],
    "relevancia": 6.12,
    "id": "d909693bafaf"
+  },
+  "2c17a5631c9e": {
+   "titulo": "First Citizens chair pleased as S&P reaffirms bank's rating",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEpWYkJfNDVVOXhmYk5JSW0yeEtvV2RjTWJZdzU5cnNDNl8yNG1zV3JHdXdta1k3X0NWUmxacXJLeDVMQmp4aTVwbHE1TDlQTHBrZl81RHVwWHFneDNwYmdKQmdwNEFGUmhQWWRzLXpDVkNJa3NqQWZ6b0RUWS1jSC1zRkYyNkQ3X2FaQ2lwZkRnNGhjLWE3V0JrYlFTNGVIM21zLUpNVmNIWUpOSWFUOGljU3Y1QQ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T10:03:37+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "Trinidad Guardian",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 6
+    },
+    {
+     "seccion": "banca-seguros",
+     "subseccion": "general",
+     "puntos": 3
+    },
+    {
+     "seccion": "bolsas",
+     "subseccion": "wall-street",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.21,
+   "id": "2c17a5631c9e"
   },
   "573e893cdae7": {
    "titulo": "México es de los países del orbe con menos alza en combustibles: Sheinbaum",
@@ -21830,7 +21919,7 @@
     "petroleo"
    ],
    "tambien_en": [],
-   "relevancia": 4.89,
+   "relevancia": 4.88,
    "id": "0d7939ab7d2b"
   },
   "a5750a3e18fa": {
@@ -21888,7 +21977,7 @@
     "petroleo"
    ],
    "tambien_en": [],
-   "relevancia": 6.67,
+   "relevancia": 6.66,
    "id": "ce67e2897e6f"
   },
   "9d918be82bfe": {
@@ -21913,6 +22002,44 @@
    "tambien_en": [],
    "relevancia": 5.76,
    "id": "9d918be82bfe"
+  },
+  "ed4e24e42120": {
+   "titulo": "Moody’s sharply raises India’s FY27 GDP forecast to 7 per cent",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeU5ZMllNQjl1RHVSSDFraXRfQkNqS0VHc080Y0VZQWxOekRHQkNnaHJoeGVHc3J1R25SZ0ZZbmRBZWxWaUZHdWhCSzZVVzlpTkNTT055SlhLckhqQ2c4Q2VKRUNPTXZjNWVsZzRON25wOVpUUmhOdUFXTHpzZV9JMFF6YkJ4TmdQYTZUbnRIMA?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T09:06:52+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "DD News",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 6
+    },
+    {
+     "seccion": "internacional",
+     "subseccion": "perspectivas",
+     "puntos": 3
+    },
+    {
+     "seccion": "asia-pacifico",
+     "subseccion": "india",
+     "puntos": 3
+    },
+    {
+     "seccion": "macroeconomia",
+     "subseccion": "pib",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.15,
+   "id": "ed4e24e42120"
   },
   "5729b8c1d27d": {
    "titulo": "La reaparición de Blanca Cuesta tras medio año de la desaparición de la vida pública de la baronesa Thyssen y la preocupación por ella",
@@ -22003,7 +22130,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.93,
+   "relevancia": 3.92,
    "id": "f9d290710a6c"
   },
   "ba8a83efc7ef": {
@@ -22049,7 +22176,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.91,
+   "relevancia": 6.9,
    "id": "d4e1b65688e5"
   },
   "979fe9bbbf0b": {
@@ -22072,7 +22199,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.01,
+   "relevancia": 6.0,
    "id": "979fe9bbbf0b"
   },
   "d81be83fa4a1": {
@@ -22263,7 +22390,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.79,
+   "relevancia": 4.78,
    "id": "f0aaf1395e3c"
   },
   "7473160fd44d": {
@@ -22293,7 +22420,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.09,
+   "relevancia": 5.08,
    "id": "7473160fd44d"
   },
   "df3953d5b7d3": {
@@ -22328,7 +22455,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.09,
+   "relevancia": 5.08,
    "id": "df3953d5b7d3"
   },
   "9caa7ce29460": {
@@ -22472,8 +22599,38 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.87,
+   "relevancia": 3.86,
    "id": "3d0622342033"
+  },
+  "5e1dc9c7302c": {
+   "titulo": "Precios del trigo en Rusia, 1 dic 2026: el FOB del Báltico cede",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2Y4SUUtdWZTWkthNjNSc2FiMGdZU0dwRGhqOWVPelhkYTZONHFMWWFMUmZHM1Z0azdMcWp0SXBoT1BFU0RaZ1FIY1k3UE5ScEFnLWRvUmJlVFRILTZXZWNTRnFBa3BMSXJUYTJURGVIY2JxdDUwR09BQXlzTE9Fby1kUWxTaEVUVVNabW03SWdrdHNUUEhwZS1TajV4SXhWSGk3UmxRbm1Mc29uQkE?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T07:47:18+00:00",
+   "fuente_id": "agro-hispano",
+   "fuente_nombre": "CMB News",
+   "idioma": "es",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "agroalimentarias",
+     "subseccion": "granos",
+     "puntos": 6
+    },
+    {
+     "seccion": "internacional",
+     "subseccion": "geopolitica",
+     "puntos": 3
+    }
+   ],
+   "radar": [
+    "soja-trigo"
+   ],
+   "tambien_en": [],
+   "relevancia": 5.06,
+   "id": "5e1dc9c7302c"
   },
   "7e2d9d143cf1": {
    "titulo": "Wheat Prices Russia, 1 Dec 2026: Baltic FOB Eases",
@@ -22507,38 +22664,8 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.07,
+   "relevancia": 5.06,
    "id": "7e2d9d143cf1"
-  },
-  "5e1dc9c7302c": {
-   "titulo": "Precios del trigo en Rusia, 1 dic 2026: el FOB del Báltico cede",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2Y4SUUtdWZTWkthNjNSc2FiMGdZU0dwRGhqOWVPelhkYTZONHFMWWFMUmZHM1Z0azdMcWp0SXBoT1BFU0RaZ1FIY1k3UE5ScEFnLWRvUmJlVFRILTZXZWNTRnFBa3BMSXJUYTJURGVIY2JxdDUwR09BQXlzTE9Fby1kUWxTaEVUVVNabW03SWdrdHNUUEhwZS1TajV4SXhWSGk3UmxRbm1Mc29uQkE?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T07:47:18+00:00",
-   "fuente_id": "agro-hispano",
-   "fuente_nombre": "CMB News",
-   "idioma": "es",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "agroalimentarias",
-     "subseccion": "granos",
-     "puntos": 6
-    },
-    {
-     "seccion": "internacional",
-     "subseccion": "geopolitica",
-     "puntos": 3
-    }
-   ],
-   "radar": [
-    "soja-trigo"
-   ],
-   "tambien_en": [],
-   "relevancia": 5.07,
-   "id": "5e1dc9c7302c"
   },
   "1c463126932d": {
    "titulo": "Futuros globales del precio del maíz, 1 Dec 2026: la demanda cae",
@@ -22567,7 +22694,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 5.06,
+   "relevancia": 5.05,
    "id": "1c463126932d"
   },
   "e6c59c5b878f": {
@@ -22595,7 +22722,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.06,
+   "relevancia": 5.05,
    "id": "e6c59c5b878f"
   },
   "1ed8bb5b165e": {
@@ -22743,7 +22870,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.04,
+   "relevancia": 5.03,
    "id": "94d3e6b52aa3"
   },
   "aaba04019036": {
@@ -22766,7 +22893,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.14,
+   "relevancia": 4.13,
    "id": "aaba04019036"
   },
   "bd40d2adc42e": {
@@ -22789,7 +22916,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.14,
+   "relevancia": 4.13,
    "id": "bd40d2adc42e"
   },
   "bc28c5319e60": {
@@ -22835,7 +22962,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.73,
+   "relevancia": 4.72,
    "id": "31810abb1b47"
   },
   "592fc5ab5983": {
@@ -22868,7 +22995,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.63,
+   "relevancia": 5.62,
    "id": "592fc5ab5983"
   },
   "ca66a6ab96fb": {
@@ -22894,43 +23021,12 @@
      "puntos": 3
     }
    ],
-   "radar": [],
+   "radar": [
+    "soja-trigo"
+   ],
    "tambien_en": [],
    "relevancia": 5.02,
    "id": "ca66a6ab96fb"
-  },
-  "cecb5dbb9692": {
-   "titulo": "Economía.- Brasil y Venezuela valorarán la deuda pendiente con miras a acuerdos en energía e hidrocarburos",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPczVIZzZ2RWhEeTZhOElLVXpHTGk0c0tXd2Y3bXFRczJRZHhZSG1DRFN3M2xNby1vLWNVVjV0UzVXODFReFk5VGdPNVFycmRYdEhMSzdDaFNNRURCTzhBOUlJRmJlcW5vcndKTU9NV1ZPZ2xxRnFzZTlFRGs1MmI5LWVUdlZSMnAtVlFXN3FQTm5zdVRRRWRSRVkwY05ubEk1UGxFZUw0d3ZuU1l3UDdDZ1hvMmk2amUxSy1iVHpQd0V0cEtUQkpGaTA2SUs5SWxuTE5pMnZIZzFmbTVzLTlyUHNZWVpuenIzU2RV?oc=5",
-   "resumen": "",
-   "publicado": "2026-12-01T06:59:42+00:00",
-   "fuente_id": "latam-economia",
-   "fuente_nombre": "notiecuador",
-   "idioma": "es",
-   "pais": "LATAM",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "america",
-     "subseccion": "brasil",
-     "puntos": 8
-    },
-    {
-     "seccion": "energia",
-     "subseccion": "general",
-     "puntos": 3
-    },
-    {
-     "seccion": "macroeconomia",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 5.61,
-   "id": "cecb5dbb9692"
   },
   "935a95da02c1": {
    "titulo": "China’s PE, VC Funds Face $1.8 Trillion in Exit Pressure",
@@ -22975,7 +23071,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.01,
+   "relevancia": 5.0,
    "id": "97ac452986a2"
   },
   "67af7b831dff": {
@@ -23077,8 +23173,36 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.77,
+   "relevancia": 6.76,
    "id": "4a30e053ac18"
+  },
+  "4e02c8772e8f": {
+   "titulo": "One in 10 Fitch-rated companies face potential rating pressure from AI risks: Fitch Ratings",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYl9TWHl6TnpVaGF6LVdWUU90SDhGVnVyaU9JT29OdWZCSjBkd0ZTLVQ3VWRCd0NFd2E3OWpobnljM1pJS3JxUnk5QlFBUE55SmtNZjdsd0FYcGpvNHFxaUxSdS1FdGtVNjhMSXBIRVhHUXI5ZWxxUHZMaDVMelc0Rng3LXdDQUUwSWEya0RQTmJUUkt1elZLN1RfcTFjd2FnSFdtZy1KRXg5b3dEZjdiM3RjUkxkOS0yMVg3ZHVpVmVsSTE0N1BrUFBKZEdJdkhpR0ZZSnpHVTB3MTItY0pVT1F6c1huZ9IB6wFBVV95cUxOa1BlejM5Sy1VYVN2eEtROXVGME1KQm0tT1dnd2JZNEJIYlFCQ1A4a0p6YUhDSUU4TlVOc0MyZjNFdFlQdWZsa2lHSTVDVWk4RWw5SG1Mb0lwaEgyZDZoV3I1NE8xc1prb3V3YnJJU2IzcXhwWVdNYzFTZnlxc3BSTWZxbXpQTDl4NWk1LVJ1cVNNMUg3blpJcUJxTWFZcGRQQVRGcDc0YXBNX1M4eEZfellObzh4djFXOTR0dzZSME1yOUtDbE1lczMwald6QUp4b2UwQWJQRWc3d1Q2RFR3emlxcEpUSjQwczFZ?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T06:14:18+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "bfsi.economictimes.indiatimes.com",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 9
+    },
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "ia",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.86,
+   "id": "4e02c8772e8f"
   },
   "694fd840283e": {
    "titulo": "UAE's Nusseibeh makes gains in race to become next UN leader",
@@ -23100,7 +23224,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.66,
+   "relevancia": 4.65,
    "id": "694fd840283e"
   },
   "4a5acd8c3380": {
@@ -23153,7 +23277,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.05,
+   "relevancia": 4.04,
    "id": "5f29da0c928f"
   },
   "078685636173": {
@@ -23181,7 +23305,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.75,
+   "relevancia": 6.74,
    "id": "078685636173"
   },
   "8aadca7d1c2b": {
@@ -23242,7 +23366,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.6,
+   "relevancia": 4.59,
    "id": "2a590082216f"
   },
   "33b98eff21d5": {
@@ -23275,7 +23399,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.99,
+   "relevancia": 3.98,
    "id": "33b98eff21d5"
   },
   "4adc4c66a4be": {
@@ -23303,7 +23427,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.39,
+   "relevancia": 6.38,
    "id": "4adc4c66a4be"
   },
   "5196cd2a364f": {
@@ -23395,8 +23519,31 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.98,
+   "relevancia": 3.97,
    "id": "a2bd955d24b3"
+  },
+  "cb130c398b51": {
+   "titulo": "La inversión más grande de la historia de Argentina",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2l6Q1dUcHZMNHA3bzI5TmFQNW9XM1ptS1F3MFJrQldKTjRYcEoxR3l1T3NyR2JyX0lpbzEyejkyaFh3UGpHVWhNLVdERTRVc0xwbEt5ZnROWDZ1akpWWHRBTDlyektDWjRpSDZTYzNoUEhyX0l0eWR4Yk1NZm9vdXdyZkZTdlF4OU1GRC1tQnk2THlxRTFsNEg4R0dhcUE?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T04:49:04+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "DW.com",
+   "idioma": "es",
+   "pais": "LATAM",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "america",
+     "subseccion": "argentina",
+     "puntos": 5
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.56,
+   "id": "cb130c398b51"
   },
   "ab7fbca0d630": {
    "titulo": "Cattle prices to average higher in 2026–27: ABARES",
@@ -23418,7 +23565,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.85,
+   "relevancia": 4.84,
    "id": "ab7fbca0d630"
   },
   "f2f015bec567": {
@@ -23537,7 +23684,7 @@
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEN4Rnc2dDVQWVEyQ3BiUjFvcjFLSDRPbDFiUHlvOG1FVm9PTGVFazB2TlBuUGlsUDJ2cDBFYmFXckw5VUYwZEEzZThiSGpodV9GN2p6cjdxS2RUUW5FYWxDbUM1M0hZcWhZMkp1cjIzZWJ4NnpMQU03bnVRVVJnSkpxUHdJc2NoTkh6Tk1uTngwZTdz?oc=5"
     }
    ],
-   "relevancia": 7.3,
+   "relevancia": 7.29,
    "id": "8218ef247e89"
   },
   "e8143167bd50": {
@@ -23868,6 +24015,29 @@
    "relevancia": 5.51,
    "id": "94d5e800e97b"
   },
+  "28b650c1db36": {
+   "titulo": "Mercados se preparan para las tradicionales posadas",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVhCSU9CYzBoSmIyLVU1azlCOU1PTUJmWDNQbjlTZFJTNTZ0N0VCVkU3eE1NNVZMOG82d2ZSdXdtODNNRXhHRmRKbjF3NzRHX1NzY0NuSFJzM1l1clRUZkZBdkVLMzNZWGVMWWFqYldoc3Nyc1hpRWVYR2ZFdnRFWlE5TXloWDZQZVln?oc=5",
+   "resumen": "",
+   "publicado": "2026-12-01T00:32:15+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "Periódico Síntesis",
+   "idioma": "es",
+   "pais": "LATAM",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "mercados-financieros",
+     "subseccion": "general",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 3.68,
+   "id": "28b650c1db36"
+  },
   "02d2339508e3": {
    "titulo": "Banco de la República pide tener en cuenta la meta de inflación de 2027 para el aumento del salario mínimo: alertó por los precios",
    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRDVONFBlQ0FKYmoxcWNibkZOWVFVQld5YmZxUzhpRlhaQWVlQmlhbWJBdm5jZVNWS0o1WVZKaWt6TVVKcjd2TGZHZHZZLWp1QXk2MzVTa1dIcTA1OHNEd1JTeGRZUEVkRVJ1a19ZX1pOUkhpN0VvNHowWFpXLWVRdjRBQkV6bk04aGYyZ1BpajdFdy1KU3FKX3Q3Zl8zamZ2X0tRU3k3YTNJMlRCZ0NCZy0xSHJMRU1QX2tuOEY5SEpmOFR6Nkt6QldRa0tzaHE5bkM1OTVHU2lBS3d2LXhFcU9walhoVzUtMDBCR2FXaWVKY2x2dFhYeWZud2NrX3J3NXk5UtIBnwJBVV95cUxNSUdsRmFJM3lmemNScWJjN0VkWWFTZ3FkZGFRdWdHZWEzRUFEdTNPZjhkSjEyNkhLcG4xdEZxSUNyMUkxZEoxMnZlRW1ZU3ROc2RaSVEtZ0FwaHl6U1liS1liaW52SUhESmJjaGlvLWFBTldrNTJCUUpZaXdxZGhEbWJfN2hIVFRPNXJ2UnNxREZncENIeWtOdEN0NDdubU9YRUhIbDRCeEJyOS1kd0tyenNQTEVtNGFxTFhKN2s2cm0tVXRKQy1OYmxGbXRzUVVJT2pHNHVoUmMzNUYtNElfNmVEVzVOOFdMTHI1WjRubFlxZE84M2hNY3hUekdiR1VNZG1QTnpmUHNLZDFZeGJXU0d1MVI4bXJycTk1Y3FrUQ?oc=5",
@@ -24091,7 +24261,7 @@
     "soja-trigo"
    ],
    "tambien_en": [],
-   "relevancia": 4.46,
+   "relevancia": 4.45,
    "id": "f15f7f793ac8"
   },
   "cf20a442afdb": {
@@ -24180,29 +24350,6 @@
    "relevancia": 4.15,
    "id": "e260207026e9"
   },
-  "92e38e70b935": {
-   "titulo": "Global Price Watch October 2026 Prices (November 30, 2026)",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNME11TGVxY3ZySEdXSXFvWTBzdlFleGtJQmozb3MtTVNsREhkR2MzeGtMWlF6Y1Z1UkdEVmpIaS0xU0NyVGtJQ3VzbDI4bW43TWNiSzl0SU50LW1PbFJXaG0tTW9NSVBJYzUzRFI1N1MtSDdIbmNCdEJob0xhbERIZWtwdTFrcmV1cWh5UThWLWt1U1FD?oc=5",
-   "resumen": "",
-   "publicado": "2026-11-30T22:33:10+00:00",
-   "fuente_id": "agro-mundial",
-   "fuente_nombre": "ReliefWeb",
-   "idioma": "en",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "agroalimentarias",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 3.55,
-   "id": "92e38e70b935"
-  },
   "c6737bf24f86": {
    "titulo": "In the Cattle Markets: Regional Feeder Cattle Prices Vary but Mostly Higher Year-Over-Year",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFI0Y1VIRXVWNXRfX000QUU1ZkFfMS1iYmdXTVJMYlpQVEx1UkJsOVNhWEdMMC1YZ01ONU5ta1JsaldvNkFrQVZTd0tUOFhTUjdMZVRpNTB5Y2J3aFlZWWIzb0tQd1ZQVWktVGRHd09hZVBlRktEd3l6Z0xCZHZzalZuOGVNUWpERFA2VWtnSTZ4THVKTEhteGpNSzd1S1I3REtEMHVuMllCbGVQTDFKeURmeS1jUkdfNmk1UjZn?oc=5",
@@ -24228,7 +24375,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.45,
+   "relevancia": 4.44,
    "id": "c6737bf24f86"
   },
   "83e714b8fb25": {
@@ -24302,7 +24449,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.43,
+   "relevancia": 4.42,
    "id": "275b951ee65f"
   },
   "a98ae15b8f31": {
@@ -24325,7 +24472,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.52,
+   "relevancia": 3.51,
    "id": "a98ae15b8f31"
   },
   "5c70fc9b9e9f": {
@@ -24352,66 +24499,6 @@
    "tambien_en": [],
    "relevancia": 6.21,
    "id": "5c70fc9b9e9f"
-  },
-  "4e6de96bd779": {
-   "titulo": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNXM5NGNtUHNvQWp5blREVmxBOFJwTGhjNGYzRkp2bVp4N1d4YkJOdHJCSWhmRmthNG5QMU1CX0RuaV9IZWZBbTVWSWpxWFFpOFoxSmFuQ2I5Vnh6NTBDdTBBYS1QZmJiMkNJNzgtUFlNS1lFYjhueElrMlJ2SWNPUlNRYkxYQnJUX3hLTVpkV0kxYnJMMi1wWHVENVFWMG1OVUFrNmR2TzNNdlpuRG9RbXlYeW8wckVzWXFaazVMekk2WWpy0gHKAUFVX3lxTE5nRGlxOGRkWWpjbTlsVTRFbTRSZ2JwNGV5Q3J2NHI1cVRMdXJFR3Q3UnhkVk83R0FiRUJEaWI4VFNONmhGbEtGcWlTRjViMDVoSU9sM1FfS0JBVnNTOGswV3hRbjl3elpkcENaLWRLQjdjbm5Wd1lWMWZOOURIOFloSHFNQW9TQUpOVHMycThHR3hKZDhQWVhNbEcxakRrZ0ZNaThGZW1jSlluaUhFNmJkTDQ3Q2ZNemRQVzRlcm5xTS1nRGRxNmxDUFE?oc=5",
-   "resumen": "",
-   "publicado": "2026-11-30T22:00:00+00:00",
-   "fuente_id": "agro-mundial",
-   "fuente_nombre": "Crude Oil Prices Today | OilPrice.com",
-   "idioma": "en",
-   "pais": "INT",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "agroalimentarias",
-     "subseccion": "granos",
-     "puntos": 9
-    },
-    {
-     "seccion": "energia",
-     "subseccion": "petroleo",
-     "puntos": 3
-    }
-   ],
-   "radar": [
-    "soja-trigo"
-   ],
-   "tambien_en": [],
-   "relevancia": 5.31,
-   "id": "4e6de96bd779"
-  },
-  "43f0ee5f1583": {
-   "titulo": "Crudo Brent cae en noviembre más de 13% • Mercados",
-   "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53anA3R0xGT281UkpKRzRrcTBOMTAzNkJPczVRa09IcTZxSmlKM2ZiNTczbnIwdTc3NjhoVDJMZllMXzJ2RHZwSFJFQ054YWJBZ0htOVRrYWpmQzNIMnVwMjZJQmREcy1vTURmM3pB?oc=5",
-   "resumen": "",
-   "publicado": "2026-11-30T21:56:00+00:00",
-   "fuente_id": "latam-economia",
-   "fuente_nombre": "Forbes México",
-   "idioma": "es",
-   "pais": "LATAM",
-   "prioridad": 2,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "energia",
-     "subseccion": "petroleo",
-     "puntos": 6
-    },
-    {
-     "seccion": "mercados-financieros",
-     "subseccion": "general",
-     "puntos": 3
-    }
-   ],
-   "radar": [
-    "petroleo"
-   ],
-   "tambien_en": [],
-   "relevancia": 4.41,
-   "id": "43f0ee5f1583"
   },
   "a3f9fec3b115": {
    "titulo": "Israel parliament passes key step to overturn Netanyahu’s judicial reform",
@@ -24456,7 +24543,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.5,
+   "relevancia": 3.49,
    "id": "f7c03c1d1239"
   },
   "2bb4bbf4ced5": {
@@ -24768,33 +24855,33 @@
    "relevancia": 5.19,
    "id": "ec2f3fc9845e"
   },
-  "ba4af9fc4ed7": {
-   "titulo": "Live Cattle Edges Lower as Tight Herds Keep Tyson Foods (NYSE:TSN) and JBS (NYSE:JBS) Squeezed",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWGwtSEdIemczQmJ2NlAxNGF4aXJDOHFXQ2pfQmVlOGQyM0dLTTNBNzFsR3dIUzgxdzRNSHRxNktHcmg3bk93N082ZjlXY054VWlKMDZGX2xkVUlIeWVfSXpxcF9QLUFCNnBxTldfX0lUVzZsSHFNOFBSTHVnZ3dPOHJqUGg3YXNxOUN6OUZ0R3phcHZHV1pHNnhURHNZamNaMzN0dmgxMmQ3RFFLdFFrUmRFbExJLUdlQjQwVzlqRQ?oc=5",
+  "0bfb34497fd1": {
+   "titulo": "¿Subirá el salario mínimo en México 2027? Esto sabemos de la propuesta y estima del ingreso mensual https://mile.io/4zN9YZp",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2ZkbXItUWxiX1JTWGRXdE9QVV94RmdvRURmbXdaYkhBODdXVHlockxSbWxUUWRHNUt3clFTZ1U3U0xzWm5lUmo2VlZ1RHhrVktPQkY5bVJmdkRzckc1elMwaE5jZ0w1d2t2WWlCS3AzNGg2YkxPQ2ZKN3VYVEYtN05aYW5Zc3FmdUhtaERQUS0ycEtVSDFmbWFtbDQxR3gtVHFvMWQxZ04zQlZyVjVUb3VCTmpWYTR4OFpiR1UxZVk5S3BlYkx5V0pPbDdabWpPTUxFVWRHbFhBZlJmc0g2Qmx6VnNPbHFiamJ4c3ExMDY?oc=5",
    "resumen": "",
-   "publicado": "2026-11-30T20:09:00+00:00",
-   "fuente_id": "agro-mundial",
-   "fuente_nombre": "kalkine.com",
-   "idioma": "en",
-   "pais": "INT",
+   "publicado": "2026-11-30T20:06:42+00:00",
+   "fuente_id": "latam-economia",
+   "fuente_nombre": "Facebook",
+   "idioma": "es",
+   "pais": "LATAM",
    "prioridad": 2,
    "oficial": false,
    "asignaciones": [
     {
-     "seccion": "agroalimentarias",
-     "subseccion": "ganaderia",
-     "puntos": 12
+     "seccion": "america",
+     "subseccion": "mexico",
+     "puntos": 5
     },
     {
-     "seccion": "bolsas",
-     "subseccion": "wall-street",
+     "seccion": "macroeconomia",
+     "subseccion": "empleo",
      "puntos": 3
     }
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.09,
-   "id": "ba4af9fc4ed7"
+   "relevancia": 3.98,
+   "id": "0bfb34497fd1"
   },
   "3fa03b670779": {
    "titulo": "Better Credit Rating, Despite Tough Road Ahead",
@@ -24816,7 +24903,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.19,
+   "relevancia": 5.18,
    "id": "3fa03b670779"
   },
   "580b8520fd49": {
@@ -24983,8 +25070,41 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.96,
+   "relevancia": 3.95,
    "id": "01ac5ffa9926"
+  },
+  "f514b00adb49": {
+   "titulo": "UAE uses AI to cut industrial transactions from five days to five minutes",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFVzWjVURDhjWnVSQ3hpLUNZX052UHlxYVNwbm9EUVFQR2YwWjZfeTU5emMzWExVcGJJUWZXRFVJVUh3WVhySV9odnBFcFFJdHBQNVMwVjE1RVYxV0g0U0d6NFpOMUhhYXlYYUNqVHdtSmd5MXJVVEtNcURHcGFFSFlFNk9FWlE3elBQN244LW9fd21wT0V6NVBxTjlSclNtNWcwV0lVeEFjSjF2NDVBeVFOXy1iQdIBxgFBVV95cUxPTmFCSFNfM1RDS09paDB4bDJpSmx6WkZDakthbm1uNDdxek9kaldyWHV5R0NYSjF0cHJBaDBIamtlbGlOaUZ0WXpaWUVLMnpfZFQzZ1ZZQmFFYUJYQ01aOFFTM191TWR0elZFSHRkbGx6SHoyQ2QtTlJLNWZlWW9pTHFaT0VYS1dPM2d3UzBDcGo5UTlMQk53MjA1N0QtNlFQM3M1bUpnMG1SaWVPUXBtRktDSHprdlNiQ3FHOWlpOFBFYWxCcEE?oc=5",
+   "resumen": "",
+   "publicado": "2026-11-30T19:30:11+00:00",
+   "fuente_id": "golfo-economia",
+   "fuente_nombre": "Gulf News",
+   "idioma": "en",
+   "pais": "AE",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "industrias-tradicionales",
+     "subseccion": "general",
+     "puntos": 6
+    },
+    {
+     "seccion": "medio-oriente",
+     "subseccion": "golfo",
+     "puntos": 5
+    },
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "ia",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 4.24,
+   "id": "f514b00adb49"
   },
   "cbd9b7b81e07": {
    "titulo": "Las expectativas de subidas de tipos aceleran en EEUU por el regreso de la inversión a la bolsa y un buen dato de actividad empresarial",
@@ -25248,6 +25368,39 @@
    "relevancia": 3.95,
    "id": "fa2c39e4c549"
   },
+  "f22aed07e3be": {
+   "titulo": "Fitch maintains Zambia’s ‘B-’ credit rating, projects decline in public debt",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGp3M0l6NC1CLTIwLTdYTU9NbGE0VzZsUHJNNm9NMi1rM3cxSjQtMXE5VUNEUDg5S3plbGdqTE1xdUFsUXFQZngxR1E2X0ZadnNZTDQxT1o1M3BpdTZod2xOa0JveXhVeWNWV2EwbjBudjNuS21uT09LRTVZeloxQXByd09pem41Nm5BaFJOcW96TS1ueURKRUVfV3JyWFAwbHlhTA?oc=5",
+   "resumen": "",
+   "publicado": "2026-11-30T15:04:14+00:00",
+   "fuente_id": "riesgo-soberano",
+   "fuente_nombre": "Zambia Monitor",
+   "idioma": "en",
+   "pais": "INT",
+   "prioridad": 2,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "riesgo-pais",
+     "subseccion": "calificaciones",
+     "puntos": 12
+    },
+    {
+     "seccion": "africa",
+     "subseccion": "africa-recursos",
+     "puntos": 3
+    },
+    {
+     "seccion": "politica-fiscal",
+     "subseccion": "deuda-publica",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 5.75,
+   "id": "f22aed07e3be"
+  },
   "b0ef790262c9": {
    "titulo": "S&P expects more stable outlook for council ratings, but mergers could impact some",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXotNkhDYjJMSHVodkJNTjduY1VUT21CRVFtZU8tbkhXUnNlZmVjN3RHMHVXUk9CREtnem9lYmpXUElyMWpSWGRNM0ttcVEtT0lBVk44aGJMZ2NmOHF6VlRsLUxpdndlU0lsT2tYNTU5cFJ4QkZmWUdaLWRpZFdlUER5M2hWNUpGX0tCR3BWY3czSDdQWkhXdEVZVVI0R3UyMmxJMUwwX195UTVTSTRHcUtqLXgzQk9N?oc=5",
@@ -25278,7 +25431,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.95,
+   "relevancia": 3.94,
    "id": "b0ef790262c9"
   },
   "4589e814a877": {
@@ -25539,7 +25692,7 @@
     "dolar-fed"
    ],
    "tambien_en": [],
-   "relevancia": 5.25,
+   "relevancia": 5.24,
    "id": "44e3a2430a19"
   },
   "8a8274b0b66a": {
@@ -25635,7 +25788,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.15,
+   "relevancia": 5.14,
    "id": "5fa23f61d10d"
   },
   "66c3d086df3b": {
@@ -25738,7 +25891,7 @@
     "petroleo"
    ],
    "tambien_en": [],
-   "relevancia": 5.35,
+   "relevancia": 5.34,
    "id": "b0022e9e4fbb"
   },
   "8b0968845c03": {
@@ -25893,7 +26046,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 6.15,
+   "relevancia": 6.14,
    "id": "913e6d3e24f4"
   },
   "26e7f6b466ca": {
@@ -25966,7 +26119,7 @@
     "petroleo"
    ],
    "tambien_en": [],
-   "relevancia": 6.0,
+   "relevancia": 5.99,
    "id": "aba71fe5c2f3"
   },
   "c85743e71594": {
@@ -25994,7 +26147,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.79,
+   "relevancia": 4.78,
    "id": "c85743e71594"
   },
   "04a4f57c4bbf": {
@@ -26160,7 +26313,7 @@
     "petroleo"
    ],
    "tambien_en": [],
-   "relevancia": 5.45,
+   "relevancia": 5.44,
    "id": "70b253ca6890"
   },
   "4ca6d9407944": {
@@ -26198,7 +26351,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.97,
+   "relevancia": 4.96,
    "id": "4ca6d9407944"
   },
   "29317950f7c8": {
@@ -26271,7 +26424,7 @@
     "litio"
    ],
    "tambien_en": [],
-   "relevancia": 3.41,
+   "relevancia": 3.4,
    "id": "37c23d303415"
   },
   "cbe7731528fb": {
@@ -26294,7 +26447,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.55,
+   "relevancia": 2.54,
    "id": "cbe7731528fb"
   },
   "409f505ceb59": {
@@ -26322,7 +26475,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.15,
+   "relevancia": 3.14,
    "id": "409f505ceb59"
   },
   "be24d6e7bb64": {
@@ -26385,39 +26538,6 @@
    "tambien_en": [],
    "relevancia": 3.08,
    "id": "ac28da71ec43"
-  },
-  "75c5e756b102": {
-   "titulo": "Anglo American completes $3.9 billion deal for steelmaking coal business in Australia",
-   "enlace": "https://www.mining.com/anglo-american-completes-3-9-billion-deal-for-steelmaking-coal-business-in-australia/",
-   "resumen": "The divestment comes as Anglo American reshapes its portfolio ahead of its merger with Teck Resources.",
-   "publicado": "2026-11-30T12:49:04+00:00",
-   "fuente_id": "mining-com",
-   "fuente_nombre": "MINING.COM",
-   "idioma": "en",
-   "pais": "CA",
-   "prioridad": 3,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "industrias-tradicionales",
-     "subseccion": "mineria",
-     "puntos": 6
-    },
-    {
-     "seccion": "energia",
-     "subseccion": "carbon",
-     "puntos": 5
-    },
-    {
-     "seccion": "asia-pacifico",
-     "subseccion": "oceania",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
-   "relevancia": 3.3,
-   "id": "75c5e756b102"
   },
   "048bee184f55": {
    "titulo": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
@@ -26720,7 +26840,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.29,
+   "relevancia": 4.28,
    "id": "590cb19c50dc"
   },
   "7c83d1c71fa5": {
@@ -26895,7 +27015,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.31,
+   "relevancia": 3.3,
    "id": "19cffb427cf7"
   },
   "d4e9ad5862d1": {
@@ -26956,7 +27076,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.49,
+   "relevancia": 4.48,
    "id": "c46d7a54a351"
   },
   "3f68454c0dde": {
@@ -27022,7 +27142,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.16,
+   "relevancia": 4.15,
    "id": "7abaefa4cfac"
   },
   "e0735282852d": {
@@ -27075,7 +27195,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 3.53,
+   "relevancia": 3.52,
    "id": "0b4e9a998082"
   },
   "bc6b6da0d814": {
@@ -27156,7 +27276,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 5.31,
+   "relevancia": 5.3,
    "id": "6b8002d2021b"
   },
   "c632050a3287": {
@@ -27389,7 +27509,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.44,
+   "relevancia": 3.43,
    "id": "127895a4d231"
   },
   "86eed29fa557": {
@@ -27445,7 +27565,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.33,
+   "relevancia": 4.32,
    "id": "347942ad9354"
   },
   "462ee451c3c6": {
@@ -27503,7 +27623,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 3.99,
+   "relevancia": 3.98,
    "id": "7f8496f8f35c"
   },
   "6b0e801fe313": {
@@ -27564,7 +27684,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 4.87,
+   "relevancia": 4.86,
    "id": "0eb981281c7b"
   },
   "08a384c8dc41": {
@@ -27627,7 +27747,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 4.84,
+   "relevancia": 4.83,
    "id": "64f30c8e233b"
   },
   "9372165543e3": {
@@ -27688,7 +27808,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.31,
+   "relevancia": 3.3,
    "id": "5805756d824a"
   },
   "a6706519d692": {
@@ -27868,7 +27988,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.8,
+   "relevancia": 3.79,
    "id": "639ea0c6ab34"
   },
   "397537230e48": {
@@ -27916,7 +28036,7 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 3.09,
+   "relevancia": 3.08,
    "id": "7cf26302d093"
   },
   "cf0badc5c1f7": {
@@ -27944,7 +28064,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.99,
+   "relevancia": 3.98,
    "id": "cf0badc5c1f7"
   },
   "c35b56845b6a": {
@@ -28000,7 +28120,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.03,
+   "relevancia": 3.02,
    "id": "0bb01f95a88b"
   },
   "d35995663c3e": {
@@ -28152,7 +28272,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.45,
+   "relevancia": 3.44,
    "id": "a8a57b9614d8"
   },
   "590de8010248": {
@@ -28190,7 +28310,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.73,
+   "relevancia": 3.72,
    "id": "590de8010248"
   },
   "52ad9dd8950d": {
@@ -28292,7 +28412,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.43,
+   "relevancia": 2.42,
    "id": "feaf5ba5e588"
   },
   "881b13601f57": {
@@ -28505,7 +28625,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.6,
+   "relevancia": 2.59,
    "id": "4f8eabd04c2e"
   },
   "f0f02670b959": {
@@ -28545,31 +28665,8 @@
     "ia-chips"
    ],
    "tambien_en": [],
-   "relevancia": 2.56,
-   "id": "f0f02670b959"
-  },
-  "9012d2b80eec": {
-   "titulo": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
-   "enlace": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4?oc=5",
-   "resumen": "",
-   "publicado": "2026-11-30T22:34:59+00:00",
-   "fuente_id": "yahoo-finance",
-   "fuente_nombre": "Yahoo Finance",
-   "idioma": "en",
-   "pais": "US",
-   "prioridad": 3,
-   "oficial": false,
-   "asignaciones": [
-    {
-     "seccion": "tecnologicas",
-     "subseccion": "ia",
-     "puntos": 3
-    }
-   ],
-   "radar": [],
-   "tambien_en": [],
    "relevancia": 2.55,
-   "id": "9012d2b80eec"
+   "id": "f0f02670b959"
   },
   "cd453207c437": {
    "titulo": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
@@ -28618,6 +28715,29 @@
    "tambien_en": [],
    "relevancia": 2.54,
    "id": "f75e94cb349b"
+  },
+  "9012d2b80eec": {
+   "titulo": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+   "enlace": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4?oc=5",
+   "resumen": "",
+   "publicado": "2026-11-30T22:21:32+00:00",
+   "fuente_id": "yahoo-finance",
+   "fuente_nombre": "Yahoo Finance",
+   "idioma": "en",
+   "pais": "US",
+   "prioridad": 3,
+   "oficial": false,
+   "asignaciones": [
+    {
+     "seccion": "tecnologicas",
+     "subseccion": "ia",
+     "puntos": 3
+    }
+   ],
+   "radar": [],
+   "tambien_en": [],
+   "relevancia": 2.53,
+   "id": "9012d2b80eec"
   },
   "9a3260470a7a": {
    "titulo": "Anthropic and OpenAI both want limits on AI — here's what that means for investors",
@@ -28720,7 +28840,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.16,
+   "relevancia": 2.15,
    "id": "f0c4b8f3abe2"
   },
   "90c2b1fbbbc7": {
@@ -28748,7 +28868,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.36,
+   "relevancia": 3.35,
    "id": "90c2b1fbbbc7"
   },
   "7e6ea614c954": {
@@ -28855,7 +28975,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.43,
+   "relevancia": 2.42,
    "id": "c0d9a2a6f88c"
   },
   "539f08d68fd9": {
@@ -28939,7 +29059,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 3.85,
+   "relevancia": 3.84,
    "id": "6fdd2286ef6e"
   },
   "29e970d9392c": {
@@ -29139,7 +29259,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.17,
+   "relevancia": 2.16,
    "id": "c72acac659c4"
   },
   "cf3d72bdc476": {
@@ -29167,7 +29287,7 @@
    ],
    "radar": [],
    "tambien_en": [],
-   "relevancia": 2.11,
+   "relevancia": 2.1,
    "id": "cf3d72bdc476"
   },
   "ceb8b99212c1": {
