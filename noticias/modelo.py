@@ -19,6 +19,9 @@ class Fuente:
     secciones: list[str] = field(default_factory=list)   # afinidad fuerte
     afinidad: list[str] = field(default_factory=list)    # afinidad débil
     oficial: bool = False
+    agregador: bool = False          # Google News multi-medio: mostrar el medio real
+    horas_ventana: int | None = None  # ventana propia (p. ej. comunicados oficiales)
+    url_respaldo: str | None = None   # Google News si el feed principal falla o llega vacío
 
 
 @dataclass

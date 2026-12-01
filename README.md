@@ -20,7 +20,7 @@ Agregador automático que **todas las mañanas** recoge los titulares económico
     ventana de 30 h)          multilingües,        varios medios →        prioridad del medio,
                               multi-etiqueta)      «También en…»)         frescura)
                                                                               │
-             Stooq + BCE ─► PANEL DE MERCADOS ───────────────────────────────┤
+     Yahoo + Stooq + BCE ─► PANEL DE MERCADOS ───────────────────────────────┤
                                                                               ▼
                                                                          PUBLICADOR
                                          docs/index.html · ediciones/AAAA-MM-DD/ · datos/*.json
@@ -31,7 +31,7 @@ Agregador automático que **todas las mañanas** recoge los titulares económico
 | `noticias/recolector.py` | Descarga concurrente de feeds, normaliza fechas, limpia HTML y recorta extractos |
 | `noticias/clasificador.py` | Puntúa cada noticia contra la taxonomía: titular 3 pts, resumen 1 pt, afinidad de la fuente 2 o 3 pts. Umbral de entrada: 3 |
 | `noticias/deduplicador.py` | Agrupa titulares casi idénticos (Jaccard ≥ 0,5), conserva la versión del medio más prioritario y calcula la relevancia |
-| `noticias/mercados.py` | Panel con índices, divisas, materias primas, bonos y cripto (Stooq) y cambios oficiales del BCE |
+| `noticias/mercados.py` | Panel con índices, divisas, materias primas, bonos y cripto (Yahoo Finance, con Stooq de respaldo) y cambios oficiales del BCE |
 | `noticias/publicador.py` | Construye la edición y escribe HTML, Markdown, JSON e índice de hemeroteca |
 | `plantillas/` | Plantillas Jinja2 (edición HTML responsive con modo oscuro, Markdown y hemeroteca) |
 
@@ -86,7 +86,7 @@ Cada noticia puede aparecer en **varias secciones** a la vez. Ejemplo: *«El BCE
 
 | Bloque | Qué aporta |
 |---|---|
-| **Panel de mercados** | 32 instrumentos: 11 índices bursátiles, 6 pares de divisas, 9 materias primas, 5 bonos soberanos a 10 años y bitcoin. Más 16 cambios de referencia oficiales del BCE |
+| **Panel de mercados** | 41 instrumentos: 14 índices bursátiles, 7 divisas (incluido el índice dólar), 11 materias primas, 6 bonos soberanos, VIX, bitcoin y ether, con variación frente al cierre anterior. Más 16 cambios de referencia oficiales del BCE |
 | **Lo más destacado** | Las 12 noticias con mayor **cobertura cruzada** (cuántos medios las publican), peso editorial y actualidad |
 | **Mi radar** | Seguimiento personalizado de temas, países o empresas (`config/radar.yaml`) |
 | **Comunicados oficiales** | Fed, BCE, Bank of England, FMI y BPI, separados de la prensa |
@@ -109,7 +109,7 @@ Cada noticia puede aparecer en **varias secciones** a la vez. Ejemplo: *«El BCE
 | Temáticas | TechCrunch · OilPrice · MINING.COM · CoinDesk · agregados agroalimentarios (EN/ES) · agregados de riesgo soberano (EN/ES) |
 | Oficiales | Reserva Federal · BCE · Bank of England · FMI · BPI |
 
-Para los medios sin RSS abierto (Reuters, Nikkei, Caixin…) se usan consultas a **Google News RSS** (`tipo: google_news`), definidas en `config/fuentes.yaml`.
+Para los medios sin RSS abierto (Reuters, Nikkei, Caixin…) se usan consultas a **Google News RSS** (`tipo: google_news`). Además, 36 fuentes RSS tienen un **respaldo automático** (`respaldo_google_news`): si su feed falla, está bloqueado o llega vacío, se recurre a Google News y la tabla de estado lo indica. Los comunicados oficiales usan una ventana de 96 horas porque no se publican a diario.
 
 **Política de contenidos:** solo se guardan el titular, el enlace, la fecha y un extracto de ≤ 300 caracteres que el propio medio publica en su feed. Siempre se enlaza al original y no se reproduce el texto completo de ningún artículo.
 

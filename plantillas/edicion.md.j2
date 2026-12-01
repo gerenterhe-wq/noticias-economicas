@@ -5,10 +5,10 @@
 {% if ed.panel.cotizaciones %}
 ## Panel de mercados
 
-| Instrumento | Cierre | Var. sesión |
+| Instrumento | Último | Variación |
 |---|---:|---:|
 {% for c in ed.panel.cotizaciones %}
-| {{ c.nombre }} | {{ c.cierre|num(2 if c.cierre > 20 else 4) }}{% if c.grupo == "Bonos" %} %{% endif %} | {{ "%+.2f"|format(c.variacion_sesion) }} % |
+| {{ c.nombre }} | {{ c.cierre|num(2 if c.cierre > 20 else 4) }}{% if c.grupo == "Bonos" %} %{% endif %} | {{ "%+.2f"|format(c.variacion) }} % |
 {% endfor %}
 
 {% endif %}

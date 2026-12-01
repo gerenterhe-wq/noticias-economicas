@@ -143,7 +143,7 @@ footer{max-width:1280px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
 
     <section class="tarjeta" id="mercados">
       <h2>Panel de mercados</h2>
-      <p class="desc">Último cierre disponible. Variación respecto a la apertura de la sesión.</p>
+      <p class="desc">Último precio disponible y variación frente al cierre anterior.</p>
       {% if ed.panel.cotizaciones %}
         {% for grupo in ed.panel.cotizaciones|groupby("grupo") %}
         <p class="grupo-t">{{ grupo.grouper }}</p>
@@ -151,7 +151,7 @@ footer{max-width:1280px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
           {% for c in grupo.list %}
           <div class="cot"><div class="nom">{{ c.nombre }}</div>
             <div class="val">{{ c.cierre|num(2 if c.cierre > 20 else 4) }}{% if c.grupo == "Bonos" %} %{% endif %}
-              <span class="{{ 'up' if c.variacion_sesion >= 0 else 'down' }}">{{ '▲' if c.variacion_sesion >= 0 else '▼' }} {{ c.variacion_sesion|abs|num(2) }} %</span></div></div>
+              <span class="{{ 'up' if c.variacion >= 0 else 'down' }}">{{ '▲' if c.variacion >= 0 else '▼' }} {{ c.variacion|abs|num(2) }} %</span></div></div>
           {% endfor %}
         </div>
         {% endfor %}
@@ -212,7 +212,7 @@ footer{max-width:1280px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
       <summary><h2>Estado de las fuentes</h2><span class="cnt">{{ ed.totales.fuentes_ok }}/{{ ed.totales.fuentes_total }} activas</span></summary>
       <div class="seccion-cuerpo">
         <table class="fuentes"><thead><tr><th>Fuente</th><th>País</th><th>Idioma</th><th>Noticias</th><th>Estado</th></tr></thead><tbody>
-        {% for f in ed.fuentes %}<tr><td>{{ f.nombre }}</td><td>{{ f.pais }}</td><td>{{ f.idioma|idioma }}</td><td>{{ f.articulos }}</td><td>{% if f.ok %}<span class="up">●</span> OK{% else %}<span class="down">●</span> {{ f.error }}{% endif %}</td></tr>{% endfor %}
+        {% for f in ed.fuentes %}<tr><td>{{ f.nombre }}</td><td>{{ f.pais }}</td><td>{{ f.idioma|idioma }}</td><td>{{ f.articulos }}</td><td>{% if f.ok %}<span class="up">●</span> OK{% if f.error %} · <span class="aviso">{{ f.error }}</span>{% endif %}{% else %}<span class="down">●</span> {{ f.error }}{% endif %}</td></tr>{% endfor %}
         </tbody></table>
       </div>
     </details>

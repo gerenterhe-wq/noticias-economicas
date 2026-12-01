@@ -60,11 +60,22 @@ def cargar_fuentes(directorio: Path | None = None, secciones_validas: set[str] |
             )
         else:
             url = f["url"]
+        respaldo = None
+        if f.get("respaldo_google_news"):
+            respaldo = url_google_news(
+                f["respaldo_google_news"],
+                f.get("hl", gn.get("idioma_hl", "en-US")),
+                f.get("gl", gn.get("pais_gl", "US")),
+                f.get("ceid", gn.get("ceid", "US:en")),
+            )
         fuente = Fuente(
             id=f["id"], nombre=f["nombre"], pais=f.get("pais", ""), idioma=f.get("idioma", "en"),
             prioridad=int(f.get("prioridad", 2)), tipo=f["tipo"], url=url,
             secciones=f.get("secciones", []), afinidad=f.get("afinidad", []),
             oficial=bool(f.get("oficial", False)),
+            agregador=bool(f.get("agregador", False)),
+            horas_ventana=f.get("horas_ventana"),
+            url_respaldo=respaldo,
         )
         if secciones_validas:
             for s in fuente.secciones + fuente.afinidad:

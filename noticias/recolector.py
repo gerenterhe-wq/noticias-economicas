@@ -5,6 +5,7 @@ from __future__ import annotations
 import calendar
 import logging
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -46,8 +47,11 @@ def _medio_original(entrada) -> str | None:
     return None
 
 
-def parsear(fuente: Fuente, contenido: bytes, ahora: datetime, horas: int, maximo: int) -> list[Articulo]:
+def parsear(fuente: Fuente, contenido: bytes, ahora: datetime, horas: int, maximo: int,
+            es_google_news: bool | None = None) -> list[Articulo]:
     feed = feedparser.parse(contenido)
+    if es_google_news is None:
+        es_google_news = fuente.tipo == "google_news"
     limite = ahora - timedelta(hours=horas)
     articulos: list[Articulo] = []
     for entrada in feed.entries[: maximo * 2]:
@@ -60,10 +64,10 @@ def parsear(fuente: Fuente, contenido: bytes, ahora: datetime, horas: int, maxim
             continue
         resumen = limpiar_html(entrada.get("summary") or entrada.get("description"))
         nombre = fuente.nombre
-        if fuente.tipo == "google_news":
+        if es_google_news:
             medio = _medio_original(entrada)
             titulo = _SUFIJO_GN.sub("", titulo) if medio else titulo
-            if medio and fuente.id not in {"reuters", "nikkei-asia", "caixin"}:
+            if medio and fuente.agregador:
                 nombre = medio
             # El resumen de Google News repite el titular y el medio: no aporta.
             resumen = ""
@@ -79,11 +83,26 @@ def parsear(fuente: Fuente, contenido: bytes, ahora: datetime, horas: int, maxim
     return articulos
 
 
-def _descargar(fuente: Fuente, timeout: int) -> bytes:
-    r = requests.get(fuente.url, timeout=timeout, headers={"User-Agent": USER_AGENT,
-                     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
-    r.raise_for_status()
-    return r.content
+CABECERAS = {"User-Agent": USER_AGENT,
+             "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}
+REINTENTABLES = {429, 500, 502, 503, 504}
+
+
+def _descargar(url: str, timeout: int, intentos: int = 2) -> bytes:
+    """GET con un reintento ante errores transitorios (5xx, 429, timeouts)."""
+    for intento in range(intentos):
+        try:
+            r = requests.get(url, timeout=timeout, headers=CABECERAS)
+            if r.status_code in REINTENTABLES and intento + 1 < intentos:
+                time.sleep(3)
+                continue
+            r.raise_for_status()
+            return r.content
+        except (requests.ConnectionError, requests.Timeout):
+            if intento + 1 >= intentos:
+                raise
+            time.sleep(3)
+    raise RuntimeError("inalcanzable")
 
 
 def recolectar(fuentes: list[Fuente], parametros: dict, ahora: datetime,
@@ -96,14 +115,27 @@ def recolectar(fuentes: list[Fuente], parametros: dict, ahora: datetime,
     hilos = int(parametros.get("hilos", 16))
 
     def tarea(fuente: Fuente):
+        h = int(fuente.horas_ventana or horas)
         if dir_offline:
             ruta = dir_offline / f"{fuente.id}.xml"
             if not ruta.exists():
                 return fuente, None, "sin fichero offline"
-            contenido = ruta.read_bytes()
-        else:
-            contenido = _descargar(fuente, timeout)
-        return fuente, parsear(fuente, contenido, ahora, horas, maximo), ""
+            return fuente, parsear(fuente, ruta.read_bytes(), ahora, h, maximo), ""
+        error_principal = None
+        try:
+            lista = parsear(fuente, _descargar(fuente.url, timeout), ahora, h, maximo)
+            if lista or not fuente.url_respaldo:
+                return fuente, lista, ""
+        except Exception as exc:
+            if not fuente.url_respaldo:
+                raise
+            error_principal = exc
+        # Feed caído, bloqueado o vacío: se recurre a Google News.
+        lista = parsear(fuente, _descargar(fuente.url_respaldo, timeout), ahora, h, maximo,
+                        es_google_news=True)
+        motivo = f"feed principal {'falló' if error_principal else 'vacío'}; vía Google News"
+        log.info("Fuente %s: %s", fuente.id, motivo)
+        return fuente, lista, motivo
 
     articulos: list[Articulo] = []
     estados: list[EstadoFuente] = []
@@ -121,7 +153,7 @@ def recolectar(fuentes: list[Fuente], parametros: dict, ahora: datetime,
                 estados.append(EstadoFuente(fuente, False, error=aviso))
                 continue
             articulos.extend(lista)
-            estados.append(EstadoFuente(fuente, True, articulos=len(lista)))
+            estados.append(EstadoFuente(fuente, True, articulos=len(lista), error=aviso))
             log.info("Fuente %-22s %3d noticias", fuente.id, len(lista))
     estados.sort(key=lambda e: (not e.ok, e.fuente.prioridad, e.fuente.nombre))
     return articulos, estados

@@ -104,3 +104,83 @@ def test_edicion_offline_completa(tmp_path):
     assert (tmp_path / "ediciones/2026-12-01/edicion.md").exists()
     assert (tmp_path / "datos/2026/12/2026-12-01.json").exists()
     assert (tmp_path / "archivo.html").exists()
+
+
+# ───────────── Respaldo de fuentes y panel de mercados (red simulada) ─────────────
+
+RSS_VACIO = b'<?xml version="1.0"?><rss version="2.0"><channel><title>x</title></channel></rss>'
+RSS_GN = ('<?xml version="1.0"?><rss version="2.0"><channel><item><title>ECB holds rates steady - Les Echos</title>'
+          '<link>https://news.google.com/x</link><pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>'
+          '<source url="https://lesechos.fr">Les Echos</source></item></channel></rss>').encode()
+
+
+def _fuente(**kw):
+    from noticias.modelo import Fuente
+    base = dict(id="lesechos", nombre="Les Echos", pais="FR", idioma="fr", prioridad=1, tipo="rss",
+                url="https://principal", url_respaldo="https://respaldo")
+    base.update(kw)
+    return Fuente(**base)
+
+
+@pytest.mark.parametrize("principal", ["error", "vacio"])
+def test_respaldo_google_news(monkeypatch, principal):
+    from noticias import recolector
+
+    def falso(url, timeout, intentos=2):
+        if url == "https://principal":
+            if principal == "error":
+                raise RuntimeError("403 Forbidden")
+            return RSS_VACIO
+        return RSS_GN
+
+    monkeypatch.setattr(recolector, "_descargar", falso)
+    arts, estados = recolector.recolectar([_fuente()], {}, AHORA)
+    assert estados[0].ok and "Google News" in estados[0].error
+    assert arts[0].titulo == "ECB holds rates steady"      # sin el sufijo " - Medio"
+    assert arts[0].fuente_nombre == "Les Echos"
+
+
+def test_sin_respaldo_el_error_se_reporta(monkeypatch):
+    from noticias import recolector
+    monkeypatch.setattr(recolector, "_descargar", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("503")))
+    _, estados = recolector.recolectar([_fuente(url_respaldo=None)], {}, AHORA)
+    assert not estados[0].ok and "503" in estados[0].error
+
+
+def test_ventana_propia_de_fuentes_oficiales():
+    from noticias.recolector import parsear
+    viejo = b'<rss version="2.0"><channel><item><title>FOMC statement</title><link>https://fed/x</link>' \
+            b'<pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate></item></channel></rss>'
+    assert parsear(_fuente(), viejo, AHORA, 30, 10) == []
+    assert len(parsear(_fuente(), viejo, AHORA, 96, 10)) == 1
+
+
+class _Resp:
+    def __init__(self, json_=None, text="", status=200):
+        self._j, self.text, self.status_code = json_, text, status
+
+    def json(self):
+        return self._j
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise RuntimeError(self.status_code)
+
+
+def test_panel_yahoo_con_respaldo_stooq(monkeypatch):
+    from noticias import mercados
+
+    def get(url, timeout=None, headers=None):
+        if "yahoo" in url:
+            if "GSPC" in url:
+                return _Resp({"chart": {"result": [{"meta": {"regularMarketPrice": 110.0},
+                              "timestamp": [1, 2, 1764572400],
+                              "indicators": {"quote": [{"close": [90.0, 100.0, 110.0]}]}}]}})
+            return _Resp(status=429)
+        csv = "Symbol,Date,Time,Open,High,Low,Close\n10DEY.B,2026-11-30,17:00:00,2.50,2.6,2.4,2.55\n"
+        return _Resp(text=csv)
+
+    monkeypatch.setattr(mercados.requests, "get", get)
+    filas = {f["nombre"]: f for f in mercados.cotizaciones()}
+    assert filas["S&P 500"]["variacion"] == 10.0 and filas["S&P 500"]["proveedor"] == "Yahoo Finance"
+    assert filas["Bund 10a"]["cierre"] == 2.55 and filas["Bund 10a"]["proveedor"] == "Stooq"
