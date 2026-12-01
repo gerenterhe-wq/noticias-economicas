@@ -1,0 +1,51 @@
+# Economía Global — {{ ed.fecha_larga }}
+
+> {{ ed.totales.noticias }} noticias · {{ ed.totales.medios_distintos }} medios · {{ ed.totales.fuentes_ok }}/{{ ed.totales.fuentes_total }} feeds activos · generada {{ ed.generado }} UTC
+
+{% if ed.panel.cotizaciones %}
+## Panel de mercados
+
+| Instrumento | Cierre | Var. sesión |
+|---|---:|---:|
+{% for c in ed.panel.cotizaciones %}
+| {{ c.nombre }} | {{ c.cierre|num(2 if c.cierre > 20 else 4) }}{% if c.grupo == "Bonos" %} %{% endif %} | {{ "%+.2f"|format(c.variacion_sesion) }} % |
+{% endfor %}
+
+{% endif %}
+## Lo más destacado
+
+{% for aid in ed.destacados %}{% set a = ed.articulos[aid] %}
+- **[{{ a.titulo }}]({{ a.enlace }})** — {{ a.fuente_nombre }}{% if a.tambien_en %} (+{{ a.tambien_en|length }} medios){% endif %}
+
+{% endfor %}
+{% if ed.radar %}
+## Mi radar
+
+{% for t in ed.radar %}
+### {{ t.nombre }} ({{ t.total }})
+{% for aid in t.articulos[:5] %}{% set a = ed.articulos[aid] %}
+- [{{ a.titulo }}]({{ a.enlace }}) — {{ a.fuente_nombre }}
+{% endfor %}
+
+{% endfor %}
+{% endif %}
+{% for b in ed.bloques %}
+---
+
+# {{ b.nombre }}
+
+{% for s in b.secciones %}
+## {{ s.icono }} {{ s.nombre }} ({{ s.total }})
+
+{% for sub in s.subsecciones %}
+### {{ sub.nombre }}
+{% for aid in sub.articulos[:8] %}{% set a = ed.articulos[aid] %}
+- [{{ a.titulo }}]({{ a.enlace }}) — *{{ a.fuente_nombre }}*
+{% endfor %}
+
+{% else %}
+_Sin noticias hoy._
+
+{% endfor %}
+{% endfor %}
+{% endfor %}

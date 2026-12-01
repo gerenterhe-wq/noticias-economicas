@@ -1,0 +1,586 @@
+# =============================================================================
+#  TAXONOMÍA EDITORIAL — Repositorio Diario de Noticias Económicas
+# =============================================================================
+#  Cada noticia se clasifica en VARIAS secciones a la vez (multi-etiqueta):
+#  una noticia sobre "el BCE sube tipos y el euro se dispara" aparecerá en
+#  Europa > Zona euro  y en  Mercados monetarios > Bancos centrales / Divisas.
+#
+#  Reglas de las palabras clave:
+#    - Se comparan sin mayúsculas ni tildes ("inflación" == "inflacion").
+#    - Coincidencia por palabra completa.  "oro" no casa con "tesoro".
+#    - Un asterisco final indica prefijo:  "arancel*" -> arancel, aranceles.
+#    - Multilingüe: ES / EN / PT / FR / DE (las fuentes son globales).
+#
+#  Puntuación (ver noticias/clasificador.py):
+#    titular = 3 pts por término · resumen = 1 pt · afinidad de la fuente = 2-3
+#    Umbral para entrar en una sección: 3 pts.
+# =============================================================================
+
+bloques:
+  - id: geografico
+    nombre: "Panorama geográfico"
+  - id: sectorial
+    nombre: "Sectores e industrias"
+  - id: mercados
+    nombre: "Mercados y riesgo"
+  - id: macro
+    nombre: "Macroeconomía y políticas públicas"
+
+secciones:
+
+  # ───────────────────────────── BLOQUE GEOGRÁFICO ─────────────────────────────
+
+  - id: internacional
+    nombre: "Internacional"
+    bloque: geografico
+    icono: "🌐"
+    descripcion: "Economía global, organismos multilaterales, comercio y geopolítica."
+    palabras_clave: [global economy, world economy, economia mundial, economia global, globalizacion, globalization, g7, g20, brics, multilateral*, davos, world economic forum]
+    subsecciones:
+      - id: organismos
+        nombre: "Organismos multilaterales (FMI, Banco Mundial, OCDE, OMC, BPI)"
+        palabras_clave: [imf, fmi, international monetary fund, fondo monetario, world bank, banco mundial, oecd, ocde, wto, omc, organizacion mundial del comercio, bank for international settlements, bpi, georgieva, unctad, cepal, eclac, banco interamericano, idb, aiib, new development bank]
+      - id: comercio
+        nombre: "Comercio internacional y aranceles"
+        palabras_clave: [tariff*, arancel*, trade war, guerra comercial, trade deal, acuerdo comercial, free trade, libre comercio, exports, exported, exporter*, imports, imported, importer*, exportacion*, importacion*, trade deficit, deficit comercial, trade surplus, superavit comercial, dumping, antidumping, mercosur, usmca, t-mec, rcep, cptpp]
+      - id: suministro
+        nombre: "Cadenas de suministro y logística global"
+        palabras_clave: [supply chain*, cadena* de suministro, cadena de valor, nearshoring, friendshoring, reshoring, deslocalizacion, relocalizacion, shipping rates, fletes, freight, container rates, contenedores, suez, panama canal, canal de panama, red sea, mar rojo, bottleneck*, cuello* de botella]
+      - id: geopolitica
+        nombre: "Geopolítica, sanciones y conflictos"
+        palabras_clave: [sanction*, sancion*, embargo*, geopolitic*, war, guerra, conflict*, ukraine, ucrania, russia, rusia, nato, otan, taiwan strait, estrecho de taiwan, ceasefire, alto el fuego, export controls, controles a la exportacion]
+      - id: perspectivas
+        nombre: "Perspectivas y previsiones globales"
+        palabras_clave: [outlook, perspectivas, forecast*, prevision*, global growth, crecimiento mundial, recession, recesion, soft landing, aterrizaje suave, stagflation, estanflacion, world economic outlook]
+
+  - id: europa
+    nombre: "Europa"
+    bloque: geografico
+    icono: "🇪🇺"
+    descripcion: "Unión Europea, zona euro, Reino Unido y economías europeas."
+    palabras_clave: [europe, europa, european, europeo, europea, eurozone, euro zone, zona euro, eurozona, ue, union europea, european union, brussels, bruselas, eurostat]
+    subsecciones:
+      - id: zona-euro
+        nombre: "Zona euro y BCE"
+        palabras_clave: [eurozone, euro zone, zona euro, eurozona, ecb, bce, lagarde, banco central europeo, european central bank, eurogroup, eurogrupo, mede, esm]
+      - id: ue-instituciones
+        nombre: "Instituciones y regulación UE"
+        palabras_clave: [european commission, comision europea, von der leyen, european parliament, parlamento europeo, brussels, bruselas, eu regulation, reglamento europeo, next generation eu, fondos europeos, mfa, dma, dsa, mica]
+      - id: reino-unido
+        nombre: "Reino Unido"
+        palabras_clave: [uk, britain, british, reino unido, britanico, britanica, london, londres, bank of england, banco de inglaterra, boe, sterling, libra esterlina, ftse, reeves, starmer, gilts, gilt]
+      - id: alemania
+        nombre: "Alemania"
+        palabras_clave: [germany, german, alemania, aleman, alemana, deutschland, deutsch*, bundesbank, berlin, dax, merz, ifo, bund, bunds]
+      - id: francia
+        nombre: "Francia"
+        palabras_clave: [france, french, francia, frances, francesa, paris, banque de france, cac 40, macron, insee]
+      - id: espana
+        nombre: "España"
+        palabras_clave: [spain, spanish, espana, espanol, espanola, madrid, banco de espana, ibex, ibex 35, sanchez, cnmv, ine]
+      - id: italia
+        nombre: "Italia"
+        palabras_clave: [italy, italian, italia, italiano, italiana, rome, roma, milan, milano, banca d'italia, ftse mib, meloni, btp, btps, istat]
+      - id: portugal-benelux
+        nombre: "Portugal, Benelux e Irlanda"
+        palabras_clave: [portugal, lisbon, lisboa, netherlands, dutch, paises bajos, holanda, amsterdam, belgium, belgica, luxembourg, luxemburgo, ireland, irlanda, dublin]
+      - id: nordicos-suiza
+        nombre: "Nórdicos y Suiza"
+        palabras_clave: [sweden, suecia, riksbank, norway, noruega, norges bank, denmark, dinamarca, finland, finlandia, switzerland, suiza, swiss, suizo, snb, zurich, swiss franc, franco suizo]
+      - id: europa-este
+        nombre: "Europa Central y del Este"
+        palabras_clave: [poland, polonia, hungary, hungria, czech, chequia, romania, rumania, bulgaria, baltic, balticos, serbia, croatia, croacia, slovakia, eslovaquia, ukraine, ucrania]
+
+  - id: america
+    nombre: "América y Estados Unidos"
+    bloque: geografico
+    icono: "🌎"
+    descripcion: "Estados Unidos, Canadá y América Latina."
+    palabras_clave: [united states, estados unidos, us economy, economia estadounidense, america, latin america, latinoamerica, america latina, latam, americas]
+    subsecciones:
+      - id: eeuu-macro
+        nombre: "EE. UU. — Economía y Reserva Federal"
+        palabras_clave: [us economy, u.s. economy, economia de ee uu, economia estadounidense, federal reserve, reserva federal, fed, powell, fomc, nonfarm payrolls, nominas no agricolas, jobs report, cpi, pce, jolts, wall street]
+      - id: eeuu-politica
+        nombre: "EE. UU. — Casa Blanca, Congreso y Tesoro"
+        palabras_clave: [white house, casa blanca, trump, congress, congreso, senate, senado, treasury, tesoro, bessent, debt ceiling, techo de deuda, shutdown, cierre del gobierno, washington, administration, administracion]
+      - id: canada
+        nombre: "Canadá"
+        palabras_clave: [canada, canadian, canadiense, bank of canada, banco de canada, ottawa, toronto, tsx, loonie]
+      - id: mexico
+        nombre: "México"
+        palabras_clave: [mexico, mexican, mexicano, mexicana, banxico, sheinbaum, peso mexicano, bmv, pemex, t-mec, usmca]
+      - id: brasil
+        nombre: "Brasil"
+        palabras_clave: [brazil, brasil, brazilian, brasileno, brasileiro, lula, banco central do brasil, bcb, copom, selic, real brasileno, bovespa, ibovespa, haddad, petrobras, sao paulo]
+      - id: argentina
+        nombre: "Argentina"
+        palabras_clave: [argentina, argentine, argentino, milei, caputo, bcra, banco central de la republica argentina, peso argentino, merval, cepo, dolar blue, ypf, vaca muerta, indec]
+      - id: andinos
+        nombre: "Chile, Perú, Colombia y región andina"
+        palabras_clave: [chile, chilean, chileno, banco central de chile, ipsa, peru, peruvian, peruano, bcrp, colombia, colombian, colombiano, banco de la republica, ecuador, bolivia, venezuela, venezuelan, venezolano, pdvsa]
+      - id: centroamerica-caribe
+        nombre: "Centroamérica y Caribe"
+        palabras_clave: [central america, centroamerica, guatemala, honduras, el salvador, costa rica, panama, nicaragua, dominican republic, republica dominicana, cuba, puerto rico, caribbean, caribe, jamaica]
+      - id: uruguay-paraguay
+        nombre: "Uruguay y Paraguay"
+        palabras_clave: [uruguay, uruguayo, montevideo, paraguay, paraguayo, asuncion]
+
+  - id: asia-pacifico
+    nombre: "Asia-Pacífico"
+    bloque: geografico
+    icono: "🌏"
+    descripcion: "China, Japón, India, Corea, Sudeste Asiático y Oceanía."
+    palabras_clave: [asia, asian, asiatico, asiatica, asia-pacific, asia pacifico, indo-pacific, apec]
+    subsecciones:
+      - id: china
+        nombre: "China"
+        palabras_clave: [china, chinese, chino, china's, beijing, pekin, shanghai, shenzhen, pboc, people's bank of china, banco popular de china, yuan, renminbi, xi jinping, csi 300, evergrande, country garden]
+      - id: hong-kong-taiwan
+        nombre: "Hong Kong y Taiwán"
+        palabras_clave: [hong kong, hang seng, hkma, taiwan, taiwanese, taiwanes, taipei, tsmc, taiex]
+      - id: japon
+        nombre: "Japón"
+        palabras_clave: [japan, japanese, japon, japones, japonesa, tokyo, tokio, boj, bank of japan, banco de japon, ueda, yen, nikkei, topix, jgb, jgbs, takaichi]
+      - id: india
+        nombre: "India y Sur de Asia"
+        palabras_clave: [india, indian, indio, rbi, reserve bank of india, modi, rupee, rupia, sensex, nifty, mumbai, new delhi, pakistan, bangladesh, sri lanka]
+      - id: corea
+        nombre: "Corea del Sur"
+        palabras_clave: [south korea, korea, korean, corea, coreano, seoul, seul, bank of korea, kospi, korean won, samsung, hyundai, sk hynix]
+      - id: asean
+        nombre: "Sudeste Asiático (ASEAN)"
+        palabras_clave: [asean, southeast asia, sudeste asiatico, indonesia, indonesian, jakarta, vietnam, vietnamese, thailand, tailandia, malaysia, malasia, philippines, filipinas, singapore, singapur, monetary authority of singapore]
+      - id: oceania
+        nombre: "Australia y Nueva Zelanda"
+        palabras_clave: [australia, australian, australiano, rba, reserve bank of australia, asx, sydney, new zealand, nueva zelanda, rbnz, aussie dollar, dolar australiano]
+
+  - id: medio-oriente
+    nombre: "Medio Oriente"
+    bloque: geografico
+    icono: "🕌"
+    descripcion: "Países del Golfo, Israel, Irán, Turquía, Egipto y OPEP."
+    palabras_clave: [middle east, medio oriente, oriente medio, oriente proximo, mena, gulf, golfo persico, gcc, ccg]
+    subsecciones:
+      - id: golfo
+        nombre: "Países del Golfo (CCG)"
+        palabras_clave: [saudi, saudi arabia, arabia saudi, arabia saudita, riyadh, riad, aramco, pif, uae, emiratos, emirates, dubai, abu dhabi, qatar, catar, doha, kuwait, bahrain, barein, oman, mbs, vision 2030, tadawul, adnoc]
+      - id: israel
+        nombre: "Israel"
+        palabras_clave: [israel, israeli, israeli's, israeli, tel aviv, bank of israel, shekel, gaza, netanyahu]
+      - id: iran-irak
+        nombre: "Irán e Irak"
+        palabras_clave: [iran, iranian, irani, tehran, teheran, iraq, irak, iraqi, baghdad, bagdad, hormuz, ormuz]
+      - id: turquia
+        nombre: "Turquía"
+        palabras_clave: [turkey, turkiye, turquia, turkish, turco, lira, lira turca, erdogan, istanbul, estambul, cbrt]
+      - id: egipto-levante
+        nombre: "Egipto, Levante y Norte de África"
+        palabras_clave: [egypt, egipto, egyptian, egipcio, cairo, jordan, jordania, lebanon, libano, syria, siria, morocco, marruecos, algeria, argelia, tunisia, tunez, libya, libia]
+      - id: opep
+        nombre: "OPEP+ y geopolítica del crudo"
+        palabras_clave: [opec, opep, opec+, opep+, oil output, produccion de crudo, oil cut*, recorte* de produccion, oil supply, oferta de crudo]
+
+  - id: africa
+    nombre: "África"
+    bloque: geografico
+    icono: "🌍"
+    descripcion: "África subsahariana: economías emergentes, materias primas y deuda."
+    palabras_clave: [africa, african, africano, africana, sub-saharan, subsahariana, afreximbank, african development bank, afdb]
+    subsecciones:
+      - id: sudafrica
+        nombre: "Sudáfrica"
+        palabras_clave: [south africa, sudafrica, south african, sudafricano, rand, sarb, johannesburg, johannesburgo, ramaphosa, eskom, jse]
+      - id: nigeria-oeste
+        nombre: "Nigeria y África Occidental"
+        palabras_clave: [nigeria, nigerian, naira, lagos, ghana, cedi, ivory coast, costa de marfil, senegal, cfa]
+      - id: africa-oriental
+        nombre: "África Oriental"
+        palabras_clave: [kenya, kenia, ethiopia, etiopia, tanzania, uganda, rwanda, ruanda, nairobi, shilling]
+      - id: africa-recursos
+        nombre: "Recursos naturales africanos"
+        palabras_clave: [congo, drc, rdc, zambia, angola, mozambique, mozambique, cobalt, cobalto, sahel, mali, niger, botswana]
+
+  # ───────────────────────────── BLOQUE SECTORIAL ─────────────────────────────
+
+  - id: tecnologicas
+    nombre: "Tecnológicas"
+    bloque: sectorial
+    icono: "💻"
+    descripcion: "Big Tech, inteligencia artificial, semiconductores, telecomunicaciones, startups y fintech."
+    palabras_clave: [tech, technology, tecnologia, tecnologica*, tecnologico*, digital, software, silicon valley, big tech, magnificent seven, siete magnificas]
+    subsecciones:
+      - id: big-tech
+        nombre: "Big Tech"
+        palabras_clave: [apple, microsoft, alphabet, google, amazon, meta platforms, facebook, tesla, netflix, big tech, magnificent seven, siete magnificas]
+      - id: ia
+        nombre: "Inteligencia artificial"
+        palabras_clave: [ai, ia, artificial intelligence, inteligencia artificial, openai, anthropic, chatgpt, gemini, llm, generative ai, ia generativa, machine learning, data center*, centro* de datos, deepseek, xai, mistral]
+      - id: semiconductores
+        nombre: "Semiconductores"
+        palabras_clave: [chip, chips, chipmaker*, semiconductor*, nvidia, tsmc, intel, amd, asml, qualcomm, broadcom, arm holdings, micron, sk hynix, samsung electronics, hbm, foundry, wafer*]
+      - id: telecom
+        nombre: "Telecomunicaciones y medios"
+        palabras_clave: [telecom*, telecomunicacion*, 5g, 6g, fibre, fiber, fibra optica, spectrum, espectro, satellite, satelite, starlink, vodafone, telefonica, at&t, verizon, deutsche telekom, streaming]
+      - id: ciberseguridad
+        nombre: "Ciberseguridad y datos"
+        palabras_clave: [cyber*, ciber*, ransomware, hack, hacker*, hackeo, data breach, filtracion de datos, privacy, privacidad, gdpr, rgpd]
+      - id: startups-vc
+        nombre: "Startups y capital riesgo"
+        palabras_clave: [startup*, venture capital, capital riesgo, series a, series b, ronda de financiacion, funding round, unicorn*, unicornio*, seed round, y combinator, valuation, valoracion]
+      - id: fintech
+        nombre: "Fintech y pagos"
+        palabras_clave: [fintech*, payment*, pagos, digital payments, pagos digitales, neobank*, neobanco*, stripe, paypal, visa inc, mastercard, klarna, revolut, nubank, mercado pago, open banking, bizum, pix]
+      - id: regulacion-tech
+        nombre: "Regulación y antimonopolio tecnológico"
+        palabras_clave: [antitrust, antimonopolio, competition authority, autoridad de competencia, dma, digital markets act, ai act, ley de ia, digital tax, tasa digital, ftc, doj]
+
+  - id: agroalimentarias
+    nombre: "Agroalimentarias"
+    bloque: sectorial
+    icono: "🌾"
+    descripcion: "Granos, ganadería, insumos agrícolas, clima, seguridad alimentaria e industria de alimentos."
+    palabras_clave: [agri*, agro*, agricultur*, farm, farms, farmer*, farming, agricultor*, ganader*, food, alimento*, alimentari*, crop*, cosecha*, harvest*, fao, usda]
+    subsecciones:
+      - id: granos
+        nombre: "Granos y oleaginosas"
+        palabras_clave: [wheat, trigo, corn, maize, maiz, soybean*, soja, soya, grain*, grano*, cereal*, rice, arroz, barley, cebada, canola, colza, sunflower, girasol, palm oil, aceite de palma, cbot, chicago board of trade]
+      - id: softs
+        nombre: "Productos tropicales (café, cacao, azúcar, algodón)"
+        palabras_clave: [coffee, cafe, cocoa, cacao, sugar, azucar, cotton, algodon, orange juice, zumo de naranja, jugo de naranja, arabica, robusta]
+      - id: ganaderia
+        nombre: "Ganadería y cárnicos"
+        palabras_clave: [cattle, ganado, beef, carne de vacuno, carne bovina, pork, cerdo, porcino, poultry, pollo, avicola, bird flu, gripe aviar, livestock, meatpacker*, frigorifico*, jbs, tyson, marfrig, swine fever, peste porcina]
+      - id: lacteos-pesca
+        nombre: "Lácteos y pesca"
+        palabras_clave: [dairy, lacteo*, milk, leche, cheese, queso, fonterra, fish, fishing, pesca, pesquero, salmon, aquaculture, acuicultura]
+      - id: insumos
+        nombre: "Fertilizantes, semillas y maquinaria agrícola"
+        palabras_clave: [fertiliser*, fertilizer*, fertilizante*, potash, potasa, urea, nitrogen, nitrogeno, phosphate, fosfato, nutrien, yara, mosaic, seeds, semillas, bayer crop, corteva, syngenta, john deere, deere, pesticide*, plaguicida*, agrochemical*, agroquimico*]
+      - id: clima-cosechas
+        nombre: "Clima y cosechas"
+        palabras_clave: [drought, sequia, el nino, la nina, el nino, frost, helada*, flood*, inundacion*, heatwave, ola de calor, crop forecast, estimacion de cosecha, wasde, planting, siembra]
+      - id: seguridad-alimentaria
+        nombre: "Seguridad alimentaria y precios de alimentos"
+        palabras_clave: [food security, seguridad alimentaria, food prices, precios de los alimentos, food inflation, inflacion alimentaria, hunger, hambre, fao food price index, indice de precios de los alimentos, wfp, pma]
+      - id: industria-alimentos
+        nombre: "Industria de alimentos y bebidas"
+        palabras_clave: [nestle, unilever, danone, pepsico, coca-cola, kraft heinz, mondelez, ab inbev, heineken, diageo, food company, empresa alimentaria, beverage*, bebida*, brewer*, cervecera*, ultra-processed]
+
+  - id: industrias-tradicionales
+    nombre: "Industrias tradicionales"
+    bloque: sectorial
+    icono: "🏭"
+    descripcion: "Automoción, siderurgia, química, construcción, aeroespacial, transporte y minería."
+    palabras_clave: [industrial*, industria*, manufactur*, factory, factories, fabrica*, fabricante*, production, produccion industrial]
+    subsecciones:
+      - id: automocion
+        nombre: "Automoción y vehículo eléctrico"
+        palabras_clave: [automaker*, carmaker*, automotive, automocion, automotriz, car sales, venta de coches, venta de autos, electric vehicle*, vehiculo* electrico*, ev, evs, volkswagen, toyota, stellantis, gm, general motors, ford, bmw, mercedes-benz, renault, byd, hyundai, nissan, honda, autobauer, autoindustrie, elektroauto*]
+      - id: siderurgia
+        nombre: "Siderurgia y metalurgia"
+        palabras_clave: [steel, acero, steelmaker*, siderurg*, aluminium, aluminum, aluminio, arcelormittal, nippon steel, us steel, posco, thyssenkrupp, tata steel, alcoa]
+      - id: quimica
+        nombre: "Química y farmacéutica industrial"
+        palabras_clave: [chemical*, quimic*, basf, dow, bayer, petrochemical*, petroquimic*, plastics, plasticos, pharma, pharmaceutical*, farmaceutic*, pfizer, novo nordisk, eli lilly, roche, novartis, astrazeneca]
+      - id: construccion
+        nombre: "Construcción, cemento e infraestructuras"
+        palabras_clave: [construction, construccion, constructora*, cement, cemento, cemex, holcim, infrastructure, infraestructura*, ferrovial, acs, vinci, public works, obra publica]
+      - id: aeroespacial-defensa
+        nombre: "Aeroespacial y defensa"
+        palabras_clave: [aerospace, aeroespacial, airbus, boeing, embraer, defence, defense, defensa, military spending, gasto militar, gasto en defensa, rheinmetall, lockheed, bae systems, leonardo, thales, indra, rearme, rearmament]
+      - id: transporte
+        nombre: "Transporte, aerolíneas y naviero"
+        palabras_clave: [airline*, aerolinea*, aviation, aviacion, iag, lufthansa, ryanair, delta air lines, united airlines, latam airlines, shipping, naviera*, maersk, msc, hapag-lloyd, cosco, railway*, ferrocarril*, trucking, camiones, logistics, logistica, fedex, dhl]
+      - id: mineria
+        nombre: "Minería"
+        palabras_clave: [mining, mineria, minera*, miner*, bhp, rio tinto, glencore, vale sa, anglo american, freeport, codelco, antofagasta, newmont, barrick, iron ore, mineral de hierro]
+      - id: bienes-consumo
+        nombre: "Textil, lujo y bienes de consumo"
+        palabras_clave: [textile*, textil*, apparel, moda, fashion, luxury, lujo, lvmh, hermes, kering, richemont, inditex, zara, h&m, nike, adidas, procter & gamble, l'oreal]
+
+  - id: energia
+    nombre: "Energía y materias primas"
+    bloque: sectorial
+    icono: "🛢️"
+    descripcion: "Petróleo, gas, electricidad, renovables, metales preciosos e industriales, minerales críticos."
+    palabras_clave: [energy, energia, energetic*, commodit*, materias primas, commodities]
+    subsecciones:
+      - id: petroleo
+        nombre: "Petróleo"
+        palabras_clave: [oil, crude, petroleo, crudo, brent, wti, barrel*, barril*, opec, opep, refiner*, refineria*, gasoline, gasolina, diesel, exxon, chevron, shell, bp, totalenergies, repsol, eni, saudi aramco, shale, fracking, esquisto]
+      - id: gas
+        nombre: "Gas natural y GNL"
+        palabras_clave: [natural gas, gas natural, lng, gnl, gas licuado, ttf, henry hub, gazprom, pipeline*, gasoducto*, nord stream, qatarenergy]
+      - id: electricidad-renovables
+        nombre: "Electricidad y renovables"
+        palabras_clave: [electricity, electricidad, power prices, precio de la luz, power grid, red electrica, renewable*, renovable*, solar, wind power, eolica, eolico, hydrogen, hidrogeno, nuclear, uranium, uranio, iberdrola, enel, edf, orsted, nextera, battery storage, almacenamiento]
+      - id: metales-preciosos
+        nombre: "Metales preciosos"
+        palabras_clave: [gold, oro, silver, plata, platinum, platino, palladium, paladio, bullion, lingote*, precious metal*, metales preciosos]
+      - id: metales-industriales
+        nombre: "Metales industriales"
+        palabras_clave: [copper, cobre, aluminium, aluminum, aluminio, nickel, niquel, zinc, tin, estano, lme, london metal exchange, base metals, metales basicos, iron ore, mineral de hierro]
+      - id: minerales-criticos
+        nombre: "Minerales críticos y tierras raras"
+        palabras_clave: [lithium, litio, rare earth*, tierras raras, critical mineral*, minerales criticos, cobalt, cobalto, graphite, grafito, gallium, galio, germanium, germanio, antimony, antimonio, sqm, albemarle]
+      - id: carbon
+        nombre: "Carbón"
+        palabras_clave: [coal, carbon termico, thermal coal, coking coal, carbon metalurgico]
+
+  - id: banca-seguros
+    nombre: "Banca, seguros y gestión de activos"
+    bloque: sectorial
+    icono: "🏦"
+    descripcion: "Bancos, aseguradoras, gestoras, crédito privado y supervisión financiera."
+    palabras_clave: [bank, banks, banco, bancos, banking, banca, bancari*, lender*, entidad* financiera*, financial institution*]
+    subsecciones:
+      - id: banca
+        nombre: "Banca comercial y de inversión"
+        palabras_clave: [jpmorgan, jp morgan, goldman sachs, morgan stanley, citigroup, citi, bank of america, wells fargo, hsbc, barclays, ubs, deutsche bank, bnp paribas, santander, bbva, caixabank, unicredit, intesa, ing, societe generale, credit agricole, mitsubishi ufj, icbc, net interest, margen de intereses, morosidad, bad loans, nonperforming]
+      - id: seguros
+        nombre: "Seguros y reaseguros"
+        palabras_clave: [insurer*, insurance, seguro*, aseguradora*, reinsur*, reasegur*, allianz, axa, generali, zurich insurance, munich re, swiss re, mapfre, berkshire, lloyd's, catastrophe bond*, bono* catastrofico*]
+      - id: gestion-activos
+        nombre: "Gestión de activos y fondos"
+        palabras_clave: [asset manager*, gestora*, blackrock, vanguard, fidelity, state street, pimco, amundi, hedge fund*, fondo* de cobertura, pension fund*, fondo* de pensiones, sovereign wealth fund*, fondo* soberano*, family office*]
+      - id: credito-privado
+        nombre: "Capital privado y crédito privado"
+        palabras_clave: [private equity, capital privado, private credit, credito privado, blackstone, kkr, apollo, carlyle, ares, buyout*, leveraged buyout, shadow bank*, banca en la sombra]
+      - id: supervision
+        nombre: "Supervisión y regulación bancaria"
+        palabras_clave: [basel, basilea, stress test*, test* de estres, prueba* de resistencia, capital requirement*, requisitos de capital, bank regulator*, supervisor bancario, eba, ssm, mus, fdic, occ, bank failure, quiebra bancaria, bank run, rescate bancario, bailout]
+
+  - id: inmobiliario
+    nombre: "Inmobiliario"
+    bloque: sectorial
+    icono: "🏠"
+    descripcion: "Vivienda, hipotecas, inmobiliario comercial y promotoras."
+    palabras_clave: [real estate, inmobiliari*, property, properties, propiedad*, housing, vivienda*, home sales, venta de viviendas, mortgage*, hipoteca*, hipotecari*, house prices, precio de la vivienda, homebuilder*, promotora*, reit*, socimi*, commercial real estate, rent, rents, alquiler*, alquileres, evergrande, country garden, vanke]
+    subsecciones:
+      - id: vivienda
+        nombre: "Vivienda y precios residenciales"
+        palabras_clave: [housing, vivienda*, home sales, house prices, precio de la vivienda, home prices, housing starts, inicio de viviendas, rent, alquiler*]
+      - id: hipotecas
+        nombre: "Hipotecas y crédito hipotecario"
+        palabras_clave: [mortgage*, hipoteca*, hipotecari*, euribor, mortgage rates, tipos hipotecarios, fannie mae, freddie mac]
+      - id: comercial
+        nombre: "Inmobiliario comercial y oficinas"
+        palabras_clave: [commercial real estate, office market, office space, office tower*, mercado de oficinas, reit*, socimi*, logistics property, warehouses, naves logisticas, shopping mall*, centro* comercial*]
+      - id: promotoras-china
+        nombre: "Promotoras y crisis inmobiliaria china"
+        palabras_clave: [property developer*, promotora*, evergrande, country garden, vanke, property crisis, crisis inmobiliaria, homebuilder*]
+
+  - id: consumo-turismo
+    nombre: "Consumo, distribución y turismo"
+    bloque: sectorial
+    icono: "🛒"
+    descripcion: "Retail, comercio electrónico, gasto del consumidor, turismo y ocio."
+    palabras_clave: [retail*, retailer*, minorista*, consumer spending, gasto del consumidor, consumo privado, e-commerce, ecommerce, comercio electronico, tourism, turismo, turista*, tourist*, hotel*, travel, viajes]
+    subsecciones:
+      - id: retail
+        nombre: "Distribución y gran consumo"
+        palabras_clave: [walmart, costco, target corp, carrefour, tesco, aldi, lidl, mercadona, ahold, home depot, supermarket*, supermercado*, retail sales, ventas minoristas, black friday, cyber monday]
+      - id: ecommerce
+        nombre: "Comercio electrónico"
+        palabras_clave: [e-commerce, ecommerce, comercio electronico, amazon, alibaba, jd.com, pdd, temu, shein, mercadolibre, mercado libre, shopify, online sales, ventas online]
+      - id: turismo
+        nombre: "Turismo, hoteles y ocio"
+        palabras_clave: [tourism, turismo, tourist*, turista*, hotel*, hoteler*, marriott, hilton, melia, booking, airbnb, expedia, cruise*, crucero*, travel demand, demanda de viajes]
+
+  - id: sostenibilidad
+    nombre: "Sostenibilidad, clima y ESG"
+    bloque: sectorial
+    icono: "♻️"
+    descripcion: "Transición energética, finanzas verdes, carbono y criterios ESG."
+    palabras_clave: [esg, sustainab*, sostenib*, climate, clima, climatic*, climatic*, net zero, cero emisiones, carbon emissions, emisiones, decarboni*, descarboniz*, green transition, transicion verde, transicion energetica, energy transition, cop30, cop31, paris agreement, acuerdo de paris]
+    subsecciones:
+      - id: finanzas-verdes
+        nombre: "Finanzas verdes y bonos sostenibles"
+        palabras_clave: [green bond*, bono* verde*, sustainable finance, finanzas sostenibles, sustainability-linked, taxonomia verde, green taxonomy, greenwashing, impact investing, inversion de impacto]
+      - id: carbono
+        nombre: "Mercados de carbono y emisiones"
+        palabras_clave: [carbon price*, precio del co2, carbon market*, mercado* de carbono, emissions trading, ets, derechos de emision, carbon credit*, credito* de carbono, cbam, carbon border, ajuste en frontera]
+      - id: politica-climatica
+        nombre: "Política climática y riesgo físico"
+        palabras_clave: [cop30, cop31, climate policy, politica climatica, paris agreement, acuerdo de paris, climate risk, riesgo climatico, extreme weather, fenomenos extremos, hurricane*, huracan*, wildfire*, incendio*]
+
+  # ───────────────────────────── BLOQUE MERCADOS ─────────────────────────────
+
+  - id: riesgo-pais
+    nombre: "Riesgo país"
+    bloque: mercados
+    icono: "⚠️"
+    descripcion: "Calificaciones soberanas, diferenciales, deuda, impagos y riesgo político."
+    palabras_clave: [country risk, riesgo pais, sovereign risk, riesgo soberano, sovereign debt, deuda soberana, emerging market*, mercados emergentes, frontier market*, mercados frontera]
+    subsecciones:
+      - id: calificaciones
+        nombre: "Calificaciones crediticias soberanas"
+        palabras_clave: [moody's, moodys, s&p global ratings, standard & poor's, fitch, dbrs, scope ratings, rating*, calificacion*, calificadora*, downgrade*, rebaja de calificacion, upgrade*, mejora de calificacion, investment grade, grado de inversion, junk, bono basura, outlook negative, perspectiva negativa, credit rating]
+      - id: diferenciales
+        nombre: "Diferenciales, CDS y EMBI"
+        palabras_clave: [riesgo pais, spread*, diferencial*, prima de riesgo, risk premium, cds, credit default swap*, embi, jp morgan embi, bund spread, bono a 10 anos]
+      - id: deuda-impagos
+        nombre: "Deuda, impagos y reestructuraciones"
+        palabras_clave: [sovereign default, debt default, default soberano, impago*, cesacion de pagos, restructuring, reestructuracion*, debt relief, alivio de deuda, bondholder*, bonistas, acreedor*, creditors, paris club, club de paris, common framework, haircut, quita, sri lanka, zambia, ghana, ukraine bonds, eurobond*, eurobono*]
+      - id: rescates-fmi
+        nombre: "Programas y rescates del FMI"
+        palabras_clave: [imf program*, programa del fmi, imf loan, prestamo del fmi, bailout, rescate, staff-level agreement, acuerdo tecnico, extended fund facility, facilidades extendidas, stand-by]
+      - id: riesgo-politico
+        nombre: "Riesgo político e institucional"
+        palabras_clave: [political risk, riesgo politico, election*, eleccion*, elecciones, coup, golpe de estado, protest*, protesta*, instability, inestabilidad, nationaliz*, nacionaliz*, expropriat*, expropiac*, impeachment, juicio politico, institutional crisis]
+      - id: controles-capital
+        nombre: "Controles de capital y tipos de cambio múltiples"
+        palabras_clave: [capital controls, controles de capital, cepo, currency peg, paridad fija, devaluation, devaluacion, dollarization, dolarizacion, parallel exchange rate, tipo de cambio paralelo, dolar blue, currency crisis, crisis cambiaria]
+
+  - id: mercados-monetarios
+    nombre: "Mercados monetarios"
+    bloque: mercados
+    icono: "💱"
+    descripcion: "Bancos centrales, tipos de interés, divisas, liquidez e inflación esperada."
+    palabras_clave: [monetary policy, politica monetaria, central bank*, banco* central*, interest rate*, tipo* de interes, tasa* de interes, rate cut*, recorte* de tipos, rate hike*, subida* de tipos, money market*, mercado* monetario*]
+    subsecciones:
+      - id: bancos-centrales
+        nombre: "Bancos centrales y política monetaria"
+        palabras_clave: [fed, federal reserve, reserva federal, fomc, powell, ecb, bce, lagarde, boj, bank of japan, ueda, bank of england, boe, pboc, snb, rba, bank of canada, banxico, bcra, copom, selic, rbi, central bank*, banco* central*, dot plot, forward guidance, quantitative easing, qe, quantitative tightening, qt, balance sheet, balance del banco]
+      - id: tipos
+        nombre: "Tipos de interés y curva"
+        palabras_clave: [interest rate*, tipo* de interes, tasa* de interes, rate cut*, recorte* de tipos, rate hike*, subida* de tipos, basis points, puntos basicos, pb, yield curve, curva de tipos, curva de rendimientos, inversion de la curva, terminal rate, tipo terminal, neutral rate, tipo neutral, euribor, sofr, sonia, estr]
+      - id: divisas
+        nombre: "Divisas (Forex)"
+        palabras_clave: [dollar, dolar, euro, yen, yuan, sterling, libra, franco suizo, swiss franc, forex, fx, currency, currencies, divisa*, moneda*, exchange rate*, tipo* de cambio, eur/usd, usd/jpy, gbp/usd, dxy, dollar index, indice dolar, peso, real, rupee, rupia, lira, rand, carry trade]
+      - id: liquidez
+        nombre: "Liquidez, repo y financiación interbancaria"
+        palabras_clave: [liquidity, liquidez, repo, repos, reverse repo, interbank, interbancari*, funding market*, mercado* de financiacion, standing facility, facilidad permanente, t-bill*, letras del tesoro, commercial paper, papel comercial, reserves, reservas bancarias]
+      - id: inflacion-expectativas
+        nombre: "Inflación y expectativas"
+        palabras_clave: [inflation expectations, expectativas de inflacion, breakeven*, tips, inflation-linked, bonos ligados a la inflacion, core inflation, inflacion subyacente, disinflation, desinflacion, deflation, deflacion, price stability, estabilidad de precios]
+      - id: cbdc
+        nombre: "Monedas digitales de bancos centrales"
+        palabras_clave: [cbdc, digital euro, euro digital, e-cny, yuan digital, digital dollar, dolar digital, central bank digital currency]
+
+  - id: mercados-financieros
+    nombre: "Mercados financieros"
+    bloque: mercados
+    icono: "📈"
+    descripcion: "Renta fija, crédito, derivados, futuros de materias primas, fondos y flujos."
+    palabras_clave: [markets, mercados, financial markets, mercados financieros, investor*, inversor*, inversionista*, risk appetite, apetito por el riesgo, risk-off, risk-on, sell-off, selloff, rally, volatility, volatilidad, safe haven, refugio]
+    subsecciones:
+      - id: renta-fija
+        nombre: "Renta fija y bonos soberanos"
+        palabras_clave: [bond*, bono*, treasuries, treasury yields, rendimiento* de los bonos, yield*, gilt*, bund*, btp*, jgb*, government debt, deuda publica, bond market, mercado de bonos, bond vigilantes, auction*, subasta*, 10-year, a 10 anos, 2-year, a 2 anos, 30-year]
+      - id: credito-corporativo
+        nombre: "Crédito corporativo y high yield"
+        palabras_clave: [corporate bond*, bono* corporativo*, high yield, alto rendimiento, junk bond*, investment-grade, grado de inversion, credit spread*, diferenciales de credito, leveraged loan*, prestamos apalancados, clo, clos, bond issuance, emision de bonos, emisiones de deuda]
+      - id: derivados-volatilidad
+        nombre: "Derivados y volatilidad"
+        palabras_clave: [vix, volatility, volatilidad, options trading, opciones financieras, derivative*, derivado*, futures, futuros, swap*, hedging, cobertura, short seller*, bajistas, short squeeze, margin call*]
+      - id: futuros-materias-primas
+        nombre: "Futuros de materias primas"
+        palabras_clave: [commodity futures, futuros de materias primas, cme, ice futures, lme, commodities rally, superciclo, supercycle, bloomberg commodity index, goldman sachs commodity, contango, backwardation]
+      - id: fondos-etf
+        nombre: "Fondos, ETF y flujos de inversión"
+        palabras_clave: [etf*, exchange-traded fund*, fondo* cotizado*, fund flows, flujos de fondos, inflows, entradas de capital, outflows, salidas de capital, mutual fund*, fondo* de inversion, money market fund*, fondos monetarios, epfr]
+      - id: mercados-emergentes
+        nombre: "Mercados emergentes"
+        palabras_clave: [emerging market*, mercados emergentes, em assets, activos emergentes, em debt, deuda emergente, frontier market*, msci emerging]
+
+  - id: bolsas
+    nombre: "Bolsas"
+    bloque: mercados
+    icono: "📊"
+    descripcion: "Renta variable mundial: índices, resultados, salidas a bolsa y operaciones corporativas."
+    palabras_clave: [stocks, stock market, stock exchange, acciones, equities, renta variable, shares, bolsa*, bursatil*, s&p 500, nasdaq, dow jones, dow, nyse]
+    subsecciones:
+      - id: wall-street
+        nombre: "Wall Street"
+        palabras_clave: [wall street, s&p 500, s&p, nasdaq, dow jones, dow, nyse, russell 2000, us stocks, acciones estadounidenses, bolsa de nueva york]
+      - id: bolsas-europeas
+        nombre: "Bolsas europeas"
+        palabras_clave: [stoxx, stoxx 600, euro stoxx, euro stoxx 50, ftse 100, ftse, dax, cac 40, cac, ibex, ibex 35, ftse mib, aex, smi, european stocks, bolsas europeas, euronext]
+      - id: bolsas-asiaticas
+        nombre: "Bolsas asiáticas"
+        palabras_clave: [nikkei, topix, hang seng, shanghai composite, csi 300, shenzhen, kospi, sensex, nifty, asx 200, taiex, asian stocks, bolsas asiaticas, msci asia]
+      - id: bolsas-latam
+        nombre: "Bolsas latinoamericanas"
+        palabras_clave: [bovespa, ibovespa, b3, merval, ipc mexico, bmv, ipsa, colcap, bvl, latin american stocks, bolsas latinoamericanas, msci latam]
+      - id: resultados
+        nombre: "Resultados empresariales"
+        palabras_clave: [earnings, resultados, quarterly results, resultados trimestrales, profit*, beneficio*, ganancia*, revenue*, ingresos, guidance, eps, beat estimates, supera previsiones, miss estimates, profit warning, alerta de beneficios, quarterly earnings, quarterly profit, resultados del trimestre, cuentas trimestrales]
+      - id: ipos
+        nombre: "Salidas a bolsa (OPV/IPO)"
+        palabras_clave: [ipo, ipos, initial public offering, opv, oferta publica de venta, salida a bolsa, debut bursatil, listing, cotizacion, spac, spacs, direct listing]
+      - id: fusiones
+        nombre: "Fusiones y adquisiciones"
+        palabras_clave: [merger*, fusion*, acquisition*, adquisicion*, takeover*, opa, opas, buyout*, acquire*, adquiere, acuerdo de compra, takeover bid, oferta de compra, hostile, hostil, m&a, divestiture, desinversion]
+      - id: dividendos-recompras
+        nombre: "Dividendos y recompras"
+        palabras_clave: [dividend*, dividendo*, buyback*, share repurchase*, recompra* de acciones, payout, special dividend, dividendo extraordinario]
+
+  - id: criptoactivos
+    nombre: "Criptoactivos y finanzas digitales"
+    bloque: mercados
+    icono: "🪙"
+    descripcion: "Bitcoin, stablecoins, tokenización y regulación cripto."
+    palabras_clave: [crypto*, cripto*, bitcoin, btc, ether, ethereum, blockchain, cadena de bloques, token*, defi, web3]
+    subsecciones:
+      - id: bitcoin-ether
+        nombre: "Bitcoin, Ether y altcoins"
+        palabras_clave: [bitcoin, btc, ether, ethereum, solana, xrp, ripple, altcoin*, dogecoin, halving, spot bitcoin etf, etf de bitcoin]
+      - id: stablecoins
+        nombre: "Stablecoins y tokenización"
+        palabras_clave: [stablecoin*, tether, usdt, usdc, circle internet, tokeniz*, tokenizacion, real world assets, rwa, genius act]
+      - id: regulacion-cripto
+        nombre: "Regulación y exchanges"
+        palabras_clave: [sec, mica, crypto regulation, regulacion cripto, coinbase, binance, kraken, exchange hack, crypto exchange, exchange de criptomonedas, ftx]
+
+  # ───────────────────────────── BLOQUE MACRO ─────────────────────────────
+
+  - id: macroeconomia
+    nombre: "Macroeconomía e indicadores"
+    bloque: macro
+    icono: "📉"
+    descripcion: "PIB, inflación, empleo, actividad, confianza y sector exterior."
+    palabras_clave: [economy, economia, economic, economico, economica, macro, macroeconomic*, macroeconomic*, gdp, pib, growth, crecimiento, recession, recesion]
+    subsecciones:
+      - id: pib
+        nombre: "PIB y crecimiento"
+        palabras_clave: [gdp, pib, gross domestic product, producto interior bruto, producto interno bruto, economic growth, crecimiento economico, contraction, contraccion, expansion, recession, recesion, quarter-on-quarter, intertrimestral, interanual]
+      - id: inflacion
+        nombre: "Inflación y precios"
+        palabras_clave: [inflation, inflacion, cpi, ipc, consumer prices, precios al consumo, ppi, ipp, producer prices, precios de produccion, core prices, subyacente, hicp, ipca, pce, price index, indice de precios]
+      - id: empleo
+        nombre: "Empleo y mercado laboral"
+        palabras_clave: [jobs, employment, empleo, unemployment, desempleo, paro, jobless, payrolls, nominas, labour market, labor market, mercado laboral, wages, salarios, salario minimo, minimum wage, layoffs, despidos, labor strike, workers strike, huelga*, afiliacion]
+      - id: actividad
+        nombre: "PMI, producción y actividad"
+        palabras_clave: [pmi, purchasing managers, gerentes de compras, ism, industrial production, produccion industrial, factory output, manufacturing activity, actividad manufacturera, services activity, actividad del sector servicios, ifo, zew, tankan, durable goods, bienes duraderos, konjunktur, wirtschaft]
+      - id: consumo-confianza
+        nombre: "Consumo y confianza"
+        palabras_clave: [consumer confidence, confianza del consumidor, consumer sentiment, sentimiento del consumidor, retail sales, ventas minoristas, household spending, gasto de los hogares, savings rate, tasa de ahorro, university of michigan, conference board]
+      - id: sector-exterior
+        nombre: "Balanza de pagos y sector exterior"
+        palabras_clave: [current account, cuenta corriente, balance of payments, balanza de pagos, trade balance, balanza comercial, foreign reserves, reservas internacionales, fdi, ied, inversion extranjera directa, foreign direct investment, remittances, remesas]
+
+  - id: politica-fiscal
+    nombre: "Política fiscal y regulación"
+    bloque: macro
+    icono: "🏛️"
+    descripcion: "Presupuestos, impuestos, deuda pública, ayudas de Estado y regulación económica."
+    palabras_clave: [fiscal, budget*, presupuesto*, tax, taxes, impuesto*, tributari*, fiscalidad, public spending, gasto publico, public debt, deuda publica, deficit*]
+    subsecciones:
+      - id: presupuestos
+        nombre: "Presupuestos y déficit"
+        palabras_clave: [budget*, presupuesto*, deficit*, fiscal deficit, deficit fiscal, fiscal rule*, regla* fiscal*, austerity, austeridad, stimulus, estimulo*, spending bill, gasto publico, public spending, cbo]
+      - id: impuestos
+        nombre: "Impuestos y fiscalidad internacional"
+        palabras_clave: [tax, taxes, impuesto*, tax reform, reforma fiscal, reforma tributaria, corporate tax, impuesto de sociedades, global minimum tax, impuesto minimo global, pillar two, pilar dos, windfall tax, impuesto extraordinario, vat, iva, tax cut*, rebaja* fiscal*, tax haven*, paraiso* fiscal*]
+      - id: deuda-publica
+        nombre: "Deuda pública y gestión del Tesoro"
+        palabras_clave: [public debt, deuda publica, national debt, government borrowing, emisiones del tesoro, debt-to-gdp, deuda sobre el pib, debt sustainability, sostenibilidad de la deuda, debt ceiling, techo de deuda, refinancing, refinanciacion]
+      - id: regulacion-competencia
+        nombre: "Regulación económica y competencia"
+        palabras_clave: [antitrust, antimonopolio, competition authority, autoridad de competencia, regulator*, regulador*, regulation, regulacion, state aid, ayudas de estado, ayudas publicas, cnmc, ftc, cma, merger control, control de concentraciones, subsidies, subsidios, subvencion*, industrial policy, politica industrial, chips act, inflation reduction act]
+      - id: pensiones-social
+        nombre: "Pensiones y Estado del bienestar"
+        palabras_clave: [pension*, jubilacion*, retirement, social security, seguridad social, welfare, estado del bienestar, healthcare spending, gasto sanitario]

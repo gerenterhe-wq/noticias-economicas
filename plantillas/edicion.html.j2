@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economía Global — {{ ed.fecha }}</title>
+<meta name="description" content="Edición diaria de noticias económicas globales del {{ ed.fecha_larga }}: {{ ed.totales.noticias }} noticias de {{ ed.totales.medios_distintos }} medios.">
+<style>
+:root{
+  --bg:#f7f6f2; --panel:#ffffff; --ink:#1c1b19; --muted:#6b6862; --line:#e4e1d9;
+  --accent:#0f5c4d; --accent-soft:#e3f0ec; --up:#16794a; --down:#b42318; --chip:#efece5;
+  --mark:#fff3bf;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141413; --panel:#1d1d1b; --ink:#ecebe6; --muted:#a19e96; --line:#2f2e2b;
+  --accent:#5fc1a6; --accent-soft:#1f3530; --up:#4cc38a; --down:#f97066; --chip:#2a2926; --mark:#4a3f12;
+}}
+:root[data-theme="dark"]{
+  --bg:#141413; --panel:#1d1d1b; --ink:#ecebe6; --muted:#a19e96; --line:#2f2e2b;
+  --accent:#5fc1a6; --accent-soft:#1f3530; --up:#4cc38a; --down:#f97066; --chip:#2a2926; --mark:#4a3f12;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+header.cabecera{border-bottom:3px double var(--line);background:var(--panel)}
+.cab-in{max-width:1280px;margin:0 auto;padding:20px 16px 14px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.cab-in h1{font:700 clamp(26px,4vw,40px)/1.05 Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.01em}
+.cab-in .sub{color:var(--muted);font-size:14px;margin-top:4px}
+.stats{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.stats b{display:block;font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.layout{max-width:1280px;margin:0 auto;padding:16px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px}
+nav.indice{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;font-size:14px}
+nav.indice h4{margin:16px 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+nav.indice a{display:flex;justify-content:space-between;text-decoration:none;padding:3px 8px;border-radius:6px}
+nav.indice a:hover{background:var(--chip)}
+nav.indice .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.herramientas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.herramientas input[type=search]{flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="false"]{opacity:.45}
+.tarjeta{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.tarjeta>h2,.seccion>summary h2{font:700 21px/1.2 Georgia,serif;margin:0}
+.desc{color:var(--muted);font-size:13px;margin:2px 0 10px}
+.panel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}
+.cot{border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.cot .nom{font-size:12px;color:var(--muted)}
+.cot .val{font-weight:600;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)}
+.grupo-t{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 0}
+.bce{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-variant-numeric:tabular-nums;margin-top:6px}
+.aviso{font-size:13px;color:var(--muted)}
+.destacados{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:4px 20px}
+.bloque-t{font:600 12px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:30px 0 10px;border-top:1px solid var(--line);padding-top:14px}
+details.seccion{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+details.seccion>summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+details.seccion>summary::-webkit-details-marker{display:none}
+details.seccion>summary .cnt{color:var(--muted);font-size:13px;white-space:nowrap}
+.seccion-cuerpo{padding:0 18px 14px}
+h3.sub{font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);display:inline-block;padding:2px 10px;border-radius:6px;margin:14px 0 4px}
+ul.lista{list-style:none;margin:0;padding:0}
+li.noticia{padding:9px 0;border-bottom:1px solid var(--line)}
+li.noticia:last-child{border-bottom:0}
+li.noticia a.tit{font-weight:600;text-decoration:none}
+li.noticia a.tit:hover{text-decoration:underline}
+.meta{font-size:12px;color:var(--muted);margin-top:2px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.tag{background:var(--chip);border-radius:4px;padding:0 5px;font-size:11px;font-weight:600}
+.tag.of{background:var(--accent-soft);color:var(--accent)}
+.res{font-size:13.5px;color:var(--muted);margin:3px 0 0}
+.tambien{font-size:12px;color:var(--muted)}
+.tambien a{color:var(--muted)}
+.catalogo{font-size:12px;color:var(--muted);margin:10px 0 0}
+.radar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 22px}
+.radar-grid h3{font-size:14px;margin:10px 0 0}
+table.fuentes{width:100%;border-collapse:collapse;font-size:13px}
+table.fuentes td,table.fuentes th{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}
+.oculto{display:none!important}
+mark{background:var(--mark);color:inherit}
+footer{max-width:1280px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);font-size:12px}
+.tema-btn{margin-left:auto}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  nav.indice{position:static;max-height:none;display:none}
+  nav.indice.abierto{display:block}
+}
+@media (min-width:861px){ #btn-indice{display:none} }
+</style>
+</head>
+<body>
+{% macro noticia(aid) -%}
+{% set a = ed.articulos[aid] %}
+<li class="noticia" data-idioma="{{ a.idioma }}" data-texto="{{ (a.titulo ~ ' ' ~ a.resumen ~ ' ' ~ a.fuente_nombre)|lower }}">
+  <a class="tit" href="{{ a.enlace }}" target="_blank" rel="noopener">{{ a.titulo }}</a>
+  <div class="meta">
+    <span>{{ a.fuente_nombre }}</span>
+    <span>· {{ a.publicado|hora }} UTC</span>
+    <span class="tag">{{ a.idioma|idioma }}</span>
+    {% if a.oficial %}<span class="tag of">Oficial</span>{% endif %}
+    {% if a.tambien_en %}<span class="tag of">{{ a.tambien_en|length + 1 }} medios</span>{% endif %}
+  </div>
+  {% if a.resumen %}<p class="res">{{ a.resumen }}</p>{% endif %}
+  {% if a.tambien_en %}<div class="tambien">También en: {% for t in a.tambien_en[:5] %}<a href="{{ t.enlace }}" target="_blank" rel="noopener">{{ t.fuente }}</a>{{ ", " if not loop.last }}{% endfor %}</div>{% endif %}
+</li>
+{%- endmacro %}
+
+<header class="cabecera">
+  <div class="cab-in">
+    <div>
+      <h1>Economía Global · Edición diaria</h1>
+      <div class="sub">{{ ed.fecha_larga }} · generada {{ ed.generado|hora }} UTC · <a href="{{ raiz }}archivo.html">Hemeroteca</a> · <a href="{{ raiz }}datos/{{ ed.fecha[:4] }}/{{ ed.fecha[5:7] }}/{{ ed.fecha }}.json">Datos JSON</a></div>
+    </div>
+    <div class="stats">
+      <div><b>{{ ed.totales.noticias }}</b>noticias</div>
+      <div><b>{{ ed.totales.medios_distintos }}</b>medios</div>
+      <div><b>{{ ed.totales.fuentes_ok }}/{{ ed.totales.fuentes_total }}</b>feeds activos</div>
+      <div><b>{{ ed.totales.idiomas|length }}</b>idiomas</div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="indice" id="indice" aria-label="Secciones">
+    <h4>Portada</h4>
+    <a href="#mercados">Panel de mercados</a>
+    <a href="#destacados">Lo más destacado</a>
+    {% if ed.radar %}<a href="#radar">Mi radar</a>{% endif %}
+    {% if ed.oficiales %}<a href="#oficiales">Comunicados oficiales <span class="n">{{ ed.oficiales|length }}</span></a>{% endif %}
+    {% for b in ed.bloques %}
+    <h4>{{ b.nombre }}</h4>
+    {% for s in b.secciones %}<a href="#{{ s.id }}">{{ s.icono }} {{ s.nombre }} <span class="n">{{ s.total }}</span></a>{% endfor %}
+    {% endfor %}
+    <h4>Transparencia</h4>
+    <a href="#fuentes">Estado de las fuentes</a>
+  </nav>
+
+  <main>
+    <div class="herramientas">
+      <button class="chip" id="btn-indice" type="button">☰ Secciones</button>
+      <input type="search" id="buscar" placeholder="Buscar en la edición: «litio», «Fed», «Argentina»…" aria-label="Buscar noticias">
+      {% for cod, n in ed.totales.idiomas.items() %}<button class="chip filtro-idioma" type="button" data-idioma="{{ cod }}" aria-pressed="true">{{ cod|idioma }} {{ n }}</button>{% endfor %}
+      <button class="chip" id="expandir" type="button">Expandir todo</button>
+      <button class="chip tema-btn" id="tema" type="button" aria-label="Cambiar tema claro u oscuro">Tema</button>
+    </div>
+
+    <section class="tarjeta" id="mercados">
+      <h2>Panel de mercados</h2>
+      <p class="desc">Último cierre disponible. Variación respecto a la apertura de la sesión.</p>
+      {% if ed.panel.cotizaciones %}
+        {% for grupo in ed.panel.cotizaciones|groupby("grupo") %}
+        <p class="grupo-t">{{ grupo.grouper }}</p>
+        <div class="panel-grid">
+          {% for c in grupo.list %}
+          <div class="cot"><div class="nom">{{ c.nombre }}</div>
+            <div class="val">{{ c.cierre|num(2 if c.cierre > 20 else 4) }}{% if c.grupo == "Bonos" %} %{% endif %}
+              <span class="{{ 'up' if c.variacion_sesion >= 0 else 'down' }}">{{ '▲' if c.variacion_sesion >= 0 else '▼' }} {{ c.variacion_sesion|abs|num(2) }} %</span></div></div>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      {% endif %}
+      {% if ed.panel.bce and ed.panel.bce.tasas %}
+        <p class="grupo-t">Cambios de referencia del BCE · {{ ed.panel.bce.fecha }} · 1 EUR =</p>
+        <div class="bce">{% for t in ed.panel.bce.tasas %}<span><b>{{ t.divisa }}</b> {{ t.tasa|num(4 if t.tasa < 10 else 2) }}</span>{% endfor %}</div>
+      {% endif %}
+      {% for av in ed.panel.avisos %}<p class="aviso">{{ av }}</p>{% endfor %}
+    </section>
+
+    <section class="tarjeta" id="destacados">
+      <h2>Lo más destacado</h2>
+      <p class="desc">Noticias con mayor cobertura cruzada entre medios, peso editorial y actualidad.</p>
+      <ul class="lista destacados">{% for aid in ed.destacados %}{{ noticia(aid) }}{% endfor %}</ul>
+    </section>
+
+    {% if ed.radar %}
+    <section class="tarjeta" id="radar">
+      <h2>Mi radar</h2>
+      <p class="desc">Temas en seguimiento permanente (editables en <code>config/radar.yaml</code>).</p>
+      <div class="radar-grid">
+        {% for t in ed.radar %}
+        <div><h3>{{ t.nombre }} <span class="aviso">· {{ t.total }}</span></h3>
+          <ul class="lista">{% for aid in t.articulos[:5] %}{{ noticia(aid) }}{% endfor %}</ul></div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if ed.oficiales %}
+    <details class="seccion" id="oficiales">
+      <summary><h2>🏛 Comunicados oficiales</h2><span class="cnt">{{ ed.oficiales|length }} · bancos centrales y organismos</span></summary>
+      <div class="seccion-cuerpo"><ul class="lista">{% for aid in ed.oficiales[:25] %}{{ noticia(aid) }}{% endfor %}</ul></div>
+    </details>
+    {% endif %}
+
+    {% for b in ed.bloques %}
+    <div class="bloque-t">{{ b.nombre }}</div>
+    {% for s in b.secciones %}
+    <details class="seccion" id="{{ s.id }}" {% if loop.index <= 2 %}open{% endif %}>
+      <summary><h2>{{ s.icono }} {{ s.nombre }}</h2><span class="cnt">{{ s.total }} noticias{% if s.total > s.mostradas %} · top {{ s.mostradas }}{% endif %}</span></summary>
+      <div class="seccion-cuerpo">
+        <p class="desc">{{ s.descripcion }}</p>
+        {% for sub in s.subsecciones %}
+          <h3 class="sub">{{ sub.nombre }}</h3>
+          <ul class="lista">{% for aid in sub.articulos %}{{ noticia(aid) }}{% endfor %}</ul>
+        {% else %}
+          <p class="aviso">Sin noticias en esta sección hoy.</p>
+        {% endfor %}
+        <p class="catalogo">Subsecciones: {{ s.catalogo_subsecciones|join(" · ") }}</p>
+      </div>
+    </details>
+    {% endfor %}
+    {% endfor %}
+
+    <details class="seccion" id="fuentes">
+      <summary><h2>Estado de las fuentes</h2><span class="cnt">{{ ed.totales.fuentes_ok }}/{{ ed.totales.fuentes_total }} activas</span></summary>
+      <div class="seccion-cuerpo">
+        <table class="fuentes"><thead><tr><th>Fuente</th><th>País</th><th>Idioma</th><th>Noticias</th><th>Estado</th></tr></thead><tbody>
+        {% for f in ed.fuentes %}<tr><td>{{ f.nombre }}</td><td>{{ f.pais }}</td><td>{{ f.idioma|idioma }}</td><td>{{ f.articulos }}</td><td>{% if f.ok %}<span class="up">●</span> OK{% else %}<span class="down">●</span> {{ f.error }}{% endif %}</td></tr>{% endfor %}
+        </tbody></table>
+      </div>
+    </details>
+  </main>
+</div>
+
+<footer>
+  Repositorio automático de titulares económicos. Se muestran titulares, extractos breves y enlaces al medio original;
+  todos los derechos de los contenidos pertenecen a sus editores. Clasificación automática por palabras clave: puede contener errores.
+  {% if indice|length > 1 %}<br>Ediciones recientes: {% for e in indice[:7] %}<a href="{{ raiz }}ediciones/{{ e.fecha }}/">{{ e.fecha }}</a>{{ " · " if not loop.last }}{% endfor %}{% endif %}
+</footer>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const raiz = document.documentElement;
+  try { const t = localStorage.getItem("tema"); if (t) raiz.dataset.theme = t; } catch(e) {}
+  $("#tema").onclick = () => {
+    const oscuro = raiz.dataset.theme ? raiz.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    raiz.dataset.theme = oscuro ? "light" : "dark";
+    try { localStorage.setItem("tema", raiz.dataset.theme); } catch(e) {}
+  };
+  $("#btn-indice").onclick = () => $("#indice").classList.toggle("abierto");
+  const sinTildes = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const items = $$("li.noticia").map(li => ({li, t: sinTildes(li.dataset.texto), i: li.dataset.idioma}));
+  const activos = () => new Set($$(".filtro-idioma").filter(b => b.getAttribute("aria-pressed") === "true").map(b => b.dataset.idioma));
+  function filtrar(){
+    const q = sinTildes($("#buscar").value.trim()), idi = activos();
+    items.forEach(({li, t, i}) => li.classList.toggle("oculto", !idi.has(i) || (q && !t.includes(q))));
+    if (q) $$("details.seccion").forEach(d => d.open = true);
+    $$("ul.lista").forEach(ul => {
+      const h = ul.previousElementSibling;
+      if (h && h.classList.contains("sub")) h.classList.toggle("oculto", !ul.querySelector("li.noticia:not(.oculto)"));
+    });
+  }
+  let tmr; $("#buscar").addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(filtrar, 120); });
+  $$(".filtro-idioma").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true"); filtrar(); });
+  $("#expandir").onclick = e => { const abrir = e.target.textContent.startsWith("Expandir");
+    $$("details.seccion").forEach(d => d.open = abrir); e.target.textContent = abrir ? "Contraer todo" : "Expandir todo"; };
+  $$("nav.indice a").forEach(a => a.addEventListener("click", () => { const d = document.querySelector(a.getAttribute("href")); if (d && d.tagName === "DETAILS") d.open = true; }));
+})();
+</script>
+</body>
+</html>

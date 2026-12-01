@@ -1,0 +1,485 @@
+# =============================================================================
+#  CATÁLOGO DE FUENTES
+# =============================================================================
+#  tipo: rss          -> feed RSS/Atom publicado por el medio.
+#  tipo: google_news  -> consulta a Google News RSS. Se usa para medios que no
+#                        publican RSS abierto (Reuters, AP, Nikkei, etc.) o para
+#                        cubrir temas concretos.  `consulta` admite operadores
+#                        de Google News (site:, OR, comillas, when:1d).
+#
+#  prioridad: 1 (referencia mundial) · 2 (muy relevante) · 3 (complementaria)
+#             Afecta al orden de las noticias y a qué versión se conserva
+#             cuando la misma noticia aparece en varios medios.
+#
+#  secciones: afinidad fuerte (3 pts): la noticia entra aunque no haya
+#             coincidencias de palabras clave (p. ej. TechCrunch -> Tecnológicas).
+#  afinidad:  afinidad débil (2 pts): ayuda a desempatar (p. ej. Expansión ->
+#             Europa), pero necesita al menos una coincidencia adicional.
+#
+#  Política de contenidos: solo se guarda titular, enlace, fecha y un extracto
+#  corto (<= 300 caracteres) del resumen que el propio medio publica en su feed.
+#  Siempre se enlaza al original. No se reproduce el texto completo.
+# =============================================================================
+
+parametros:
+  horas_ventana: 30          # antigüedad máxima de una noticia para entrar en la edición
+  max_por_fuente: 40         # tope de noticias tomadas de cada feed
+  max_por_seccion: 30        # tope de noticias mostradas por sección
+  timeout_segundos: 20
+  hilos: 16
+  google_news:
+    idioma_hl: "en-US"
+    pais_gl: "US"
+    ceid: "US:en"
+
+fuentes:
+
+  # ─────────────── Referencia mundial (anglosajones) ───────────────
+  - id: ft
+    nombre: "Financial Times"
+    pais: GB
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.ft.com/rss/home/international"
+    afinidad: [internacional]
+
+  - id: ft-mercados
+    nombre: "Financial Times — Markets"
+    pais: GB
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.ft.com/markets?format=rss"
+    afinidad: [mercados-financieros, bolsas]
+
+  - id: wsj-mercados
+    nombre: "The Wall Street Journal — Markets"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    afinidad: [mercados-financieros, bolsas, america]
+
+  - id: wsj-mundo
+    nombre: "The Wall Street Journal — World"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    afinidad: [internacional]
+
+  - id: wsj-tech
+    nombre: "The Wall Street Journal — Tech"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    secciones: [tecnologicas]
+
+  - id: bloomberg-mercados
+    nombre: "Bloomberg — Markets"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.bloomberg.com/markets/news.rss"
+    afinidad: [mercados-financieros, bolsas]
+
+  - id: bloomberg-economia
+    nombre: "Bloomberg — Economics"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.bloomberg.com/economics/news.rss"
+    afinidad: [macroeconomia, internacional]
+
+  - id: bloomberg-tech
+    nombre: "Bloomberg — Technology"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.bloomberg.com/technology/news.rss"
+    secciones: [tecnologicas]
+
+  - id: reuters
+    nombre: "Reuters — Business & Markets"
+    pais: GB
+    idioma: en
+    prioridad: 1
+    tipo: google_news
+    consulta: "site:reuters.com (business OR markets OR economy) when:1d"
+    afinidad: [internacional]
+
+  - id: economist
+    nombre: "The Economist — Finance & Economics"
+    pais: GB
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.economist.com/finance-and-economics/rss.xml"
+    afinidad: [macroeconomia, internacional]
+
+  - id: economist-business
+    nombre: "The Economist — Business"
+    pais: GB
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.economist.com/business/rss.xml"
+    afinidad: [internacional]
+
+  - id: cnbc
+    nombre: "CNBC — Top News"
+    pais: US
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+    afinidad: [america, bolsas]
+
+  - id: cnbc-economia
+    nombre: "CNBC — Economy"
+    pais: US
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://www.cnbc.com/id/20910258/device/rss/rss.html"
+    afinidad: [macroeconomia, america]
+
+  - id: marketwatch
+    nombre: "MarketWatch"
+    pais: US
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+    afinidad: [bolsas, america]
+
+  - id: bbc-business
+    nombre: "BBC — Business"
+    pais: GB
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://feeds.bbci.co.uk/news/business/rss.xml"
+    afinidad: [europa, internacional]
+
+  - id: guardian-business
+    nombre: "The Guardian — Business"
+    pais: GB
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://www.theguardian.com/business/rss"
+    afinidad: [europa]
+
+  - id: yahoo-finance
+    nombre: "Yahoo Finance"
+    pais: US
+    idioma: en
+    prioridad: 3
+    tipo: rss
+    url: "https://finance.yahoo.com/news/rssindex"
+    afinidad: [bolsas, america]
+
+  # ─────────────── Europa ───────────────
+  - id: expansion
+    nombre: "Expansión"
+    pais: ES
+    idioma: es
+    prioridad: 1
+    tipo: rss
+    url: "https://e00-expansion.uecdn.es/rss/portada.xml"
+    afinidad: [europa]
+
+  - id: elpais-economia
+    nombre: "El País — Economía"
+    pais: ES
+    idioma: es
+    prioridad: 1
+    tipo: rss
+    url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"
+    afinidad: [europa]
+
+  - id: cincodias
+    nombre: "Cinco Días"
+    pais: ES
+    idioma: es
+    prioridad: 2
+    tipo: rss
+    url: "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada"
+    afinidad: [europa]
+
+  - id: eleconomista
+    nombre: "elEconomista.es"
+    pais: ES
+    idioma: es
+    prioridad: 2
+    tipo: rss
+    url: "https://www.eleconomista.es/rss/rss-economia.php"
+    afinidad: [europa]
+
+  - id: lesechos
+    nombre: "Les Echos"
+    pais: FR
+    idioma: fr
+    prioridad: 1
+    tipo: rss
+    url: "https://syndication.lesechos.fr/rss/rss_une.xml"
+    afinidad: [europa]
+
+  - id: handelsblatt
+    nombre: "Handelsblatt"
+    pais: DE
+    idioma: de
+    prioridad: 1
+    tipo: rss
+    url: "https://www.handelsblatt.com/contentexport/feed/schlagzeilen"
+    afinidad: [europa]
+
+  - id: sole24ore
+    nombre: "Il Sole 24 Ore"
+    pais: IT
+    idioma: it
+    prioridad: 1
+    tipo: rss
+    url: "https://www.ilsole24ore.com/rss/economia.xml"
+    afinidad: [europa]
+
+  # ─────────────── América ───────────────
+  - id: ambito
+    nombre: "Ámbito Financiero"
+    pais: AR
+    idioma: es
+    prioridad: 2
+    tipo: rss
+    url: "https://www.ambito.com/rss/pages/economia.xml"
+    afinidad: [america]
+
+  - id: folha-mercado
+    nombre: "Folha de S.Paulo — Mercado"
+    pais: BR
+    idioma: pt
+    prioridad: 2
+    tipo: rss
+    url: "https://feeds.folha.uol.com.br/mercado/rss091.xml"
+    afinidad: [america]
+
+  - id: latam-economia
+    nombre: "América Latina (agregado)"
+    pais: LATAM
+    idioma: es
+    prioridad: 2
+    tipo: google_news
+    consulta: "(economía OR mercados OR inflación) (México OR Brasil OR Argentina OR Chile OR Colombia OR Perú) when:1d"
+    hl: "es-419"
+    gl: "MX"
+    ceid: "MX:es-419"
+    afinidad: [america]
+
+  # ─────────────── Asia-Pacífico ───────────────
+  - id: nikkei-asia
+    nombre: "Nikkei Asia"
+    pais: JP
+    idioma: en
+    prioridad: 1
+    tipo: google_news
+    consulta: "site:asia.nikkei.com when:1d"
+    afinidad: [asia-pacifico]
+
+  - id: scmp-business
+    nombre: "South China Morning Post — Business"
+    pais: HK
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.scmp.com/rss/92/feed"
+    afinidad: [asia-pacifico]
+
+  - id: economic-times
+    nombre: "The Economic Times (India) — Markets"
+    pais: IN
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"
+    afinidad: [asia-pacifico]
+
+  - id: caixin
+    nombre: "Caixin Global"
+    pais: CN
+    idioma: en
+    prioridad: 2
+    tipo: google_news
+    consulta: "site:caixinglobal.com when:2d"
+    afinidad: [asia-pacifico]
+
+  # ─────────────── Medio Oriente y África ───────────────
+  - id: aljazeera-economia
+    nombre: "Al Jazeera — Economy"
+    pais: QA
+    idioma: en
+    prioridad: 2
+    tipo: google_news
+    consulta: "site:aljazeera.com/economy when:2d"
+    afinidad: [medio-oriente, internacional]
+
+  - id: golfo-economia
+    nombre: "Golfo — prensa económica (Arab News, The National, Gulf News)"
+    pais: AE
+    idioma: en
+    prioridad: 2
+    tipo: google_news
+    consulta: "(site:arabnews.com OR site:thenationalnews.com OR site:gulfnews.com) (economy OR business OR oil) when:1d"
+    afinidad: [medio-oriente]
+
+  - id: africa-economia
+    nombre: "África — prensa económica (agregado)"
+    pais: ZA
+    idioma: en
+    prioridad: 3
+    tipo: google_news
+    consulta: "(Africa OR Nigeria OR \"South Africa\" OR Kenya) (economy OR debt OR central bank) when:2d"
+    afinidad: [africa]
+
+  # ─────────────── Temáticas ───────────────
+  - id: techcrunch
+    nombre: "TechCrunch"
+    pais: US
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://techcrunch.com/feed/"
+    secciones: [tecnologicas]
+
+  - id: oilprice
+    nombre: "OilPrice.com"
+    pais: US
+    idioma: en
+    prioridad: 3
+    tipo: rss
+    url: "https://oilprice.com/rss/main"
+    secciones: [energia]
+
+  - id: mining-com
+    nombre: "MINING.COM"
+    pais: CA
+    idioma: en
+    prioridad: 3
+    tipo: rss
+    url: "https://www.mining.com/feed/"
+    secciones: [industrias-tradicionales]
+    afinidad: [energia]
+
+  - id: agro-mundial
+    nombre: "Agroalimentario (agregado)"
+    pais: INT
+    idioma: en
+    prioridad: 2
+    tipo: google_news
+    consulta: "(wheat OR soybeans OR corn OR cocoa OR coffee OR fertilizer OR cattle) prices when:1d"
+    secciones: [agroalimentarias]
+
+  - id: agro-hispano
+    nombre: "Agroalimentario en español (agregado)"
+    pais: INT
+    idioma: es
+    prioridad: 2
+    tipo: google_news
+    consulta: "(soja OR trigo OR maíz OR ganadería OR cosecha OR fertilizantes) precios when:1d"
+    hl: "es-419"
+    gl: "AR"
+    ceid: "AR:es-419"
+    secciones: [agroalimentarias]
+
+  - id: riesgo-soberano
+    nombre: "Riesgo soberano (agregado)"
+    pais: INT
+    idioma: en
+    prioridad: 2
+    tipo: google_news
+    consulta: "(sovereign rating OR \"country risk\" OR \"sovereign debt\" OR downgrade) (Moody's OR Fitch OR \"S&P\") when:2d"
+    secciones: [riesgo-pais]
+
+  - id: riesgo-pais-es
+    nombre: "Riesgo país en español (agregado)"
+    pais: INT
+    idioma: es
+    prioridad: 2
+    tipo: google_news
+    consulta: "\"riesgo país\" OR \"prima de riesgo\" OR \"calificación soberana\" when:2d"
+    hl: "es-419"
+    gl: "US"
+    ceid: "US:es-419"
+    secciones: [riesgo-pais]
+
+  - id: coindesk
+    nombre: "CoinDesk"
+    pais: US
+    idioma: en
+    prioridad: 3
+    tipo: rss
+    url: "https://www.coindesk.com/arc/outboundfeeds/rss/"
+    secciones: [criptoactivos]
+
+  # ─────────────── Fuentes oficiales (bancos centrales y organismos) ───────────────
+  - id: fed
+    nombre: "Reserva Federal — comunicados"
+    pais: US
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.federalreserve.gov/feeds/press_all.xml"
+    oficial: true
+    secciones: [mercados-monetarios]
+    afinidad: [america]
+
+  - id: bce
+    nombre: "Banco Central Europeo — comunicados"
+    pais: EU
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.ecb.europa.eu/rss/press.html"
+    oficial: true
+    secciones: [mercados-monetarios]
+    afinidad: [europa]
+
+  - id: boe
+    nombre: "Bank of England — noticias"
+    pais: GB
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.bankofengland.co.uk/rss/news"
+    oficial: true
+    secciones: [mercados-monetarios]
+    afinidad: [europa]
+
+  - id: fmi
+    nombre: "FMI — noticias"
+    pais: INT
+    idioma: en
+    prioridad: 1
+    tipo: rss
+    url: "https://www.imf.org/en/News/RSS?language=eng"
+    oficial: true
+    secciones: [internacional]
+    afinidad: [riesgo-pais, macroeconomia]
+
+  - id: bis
+    nombre: "BPI (BIS) — comunicados"
+    pais: INT
+    idioma: en
+    prioridad: 2
+    tipo: rss
+    url: "https://www.bis.org/doclist/all_pressrels.rss"
+    oficial: true
+    secciones: [mercados-monetarios]
+    afinidad: [internacional]

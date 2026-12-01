@@ -1,0 +1,28 @@
+# =============================================================================
+#  MI RADAR — seguimiento personalizado
+# =============================================================================
+#  Temas, países o empresas que quieres vigilar a diario, independientemente de
+#  la sección. Cada noticia que contenga alguno de estos términos aparecerá en
+#  el bloque "Mi radar" al principio de la edición, agrupada por tema.
+#  Edita libremente: mismas reglas de palabras clave que en secciones.yaml.
+# =============================================================================
+
+temas:
+  - id: dolar-fed
+    nombre: "Dólar y Reserva Federal"
+    palabras_clave: [fed, federal reserve, reserva federal, powell, dollar index, dxy]
+  - id: petroleo
+    nombre: "Petróleo (Brent / WTI)"
+    palabras_clave: [brent, wti, crude, crudo, opec, opep]
+  - id: litio
+    nombre: "Litio y minerales críticos"
+    palabras_clave: [lithium, litio, rare earth*, tierras raras]
+  - id: soja-trigo
+    nombre: "Soja, trigo y maíz"
+    palabras_clave: [soybean*, soja, wheat, trigo, corn, maiz]
+  - id: china-aranceles
+    nombre: "China y guerra comercial"
+    palabras_clave: [tariff*, arancel*, trade war, guerra comercial]
+  - id: ia-chips
+    nombre: "IA y semiconductores"
+    palabras_clave: [nvidia, tsmc, openai, artificial intelligence, inteligencia artificial, semiconductor*]
