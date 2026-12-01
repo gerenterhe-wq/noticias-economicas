@@ -190,6 +190,7 @@ python -m pytest -q
 - **Añadir una sección o subsección:** añádela en `config/secciones.yaml` con sus `palabras_clave`. No hace falta tocar código. Admite prefijos con `*` (`arancel*`).
 - **Ajustar la sensibilidad:** constantes `UMBRAL`, `PESO_TITULAR`, `MAX_SECCIONES` en `noticias/clasificador.py`.
 - **Seguir temas propios:** edita `config/radar.yaml`.
+- **Panel de mercados completo:** crea una clave gratuita en https://fredaccount.stlouisfed.org/apikeys y guárdala en GitHub como secreto `FRED_API_KEY` (Settings › Secrets and variables › Actions). Para comprobar qué proveedores responden: Actions › Edición diaria › Run workflow › modo `diagnostico`.
 
 ---
 

@@ -41,6 +41,8 @@ jobs:
 
       - name: Diagnóstico de proveedores de mercado
         if: github.event.inputs.modo == 'diagnostico'
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -m noticias --diagnostico-mercados -v
 
       - name: Generar edición

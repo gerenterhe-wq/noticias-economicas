@@ -220,3 +220,20 @@ def test_fred_se_abandona_si_no_responde(monkeypatch):
     with pytest.raises(mercados.Bloqueado):
         mercados.proveedor_fred({"A": "DGS10", "B": "DGS2", "C": "VIXCLS"}, 12)
     assert len(llamadas) == 1
+
+
+def test_fred_api_oficial_con_clave(monkeypatch):
+    from noticias import mercados
+    monkeypatch.setenv("FRED_API_KEY", "clave-de-prueba")
+    urls = []
+
+    def get(url, timeout=None, headers=None):
+        urls.append(url)
+        return _Resp({"observations": [{"date": "2026-11-30", "value": "4.10"},
+                                       {"date": "2026-11-28", "value": "."},
+                                       {"date": "2026-11-27", "value": "4.00"}]})
+
+    monkeypatch.setattr(mercados.requests, "get", get)
+    datos = mercados.proveedor_fred({"Bono EE. UU. 10a": "DGS10"}, 12)
+    assert "api.stlouisfed.org" in urls[0] and "api_key=clave-de-prueba" in urls[0]
+    assert datos["Bono EE. UU. 10a"] == {"cierre": 4.10, "variacion": 2.5, "fecha": "2026-11-30"}
