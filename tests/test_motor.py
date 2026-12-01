@@ -167,20 +167,38 @@ class _Resp:
             raise RuntimeError(self.status_code)
 
 
-def test_panel_yahoo_con_respaldo_stooq(monkeypatch):
+def test_panel_cascada_de_proveedores(monkeypatch):
+    """Yahoo bloquea (429) -> CoinGecko para cripto, FRED para el resto, Stooq para bonos europeos."""
     from noticias import mercados
+    monkeypatch.setattr(mercados.time, "sleep", lambda s: None)
+    llamadas = {"yahoo": 0}
+
+    class Sesion:
+        headers = {}
+
+        def get(self, url, **kw):
+            if "chart" in url:
+                llamadas["yahoo"] += 1
+                return _Resp(status=429)
+            return _Resp(text="", status=404)
 
     def get(url, timeout=None, headers=None):
-        if "yahoo" in url:
-            if "GSPC" in url:
-                return _Resp({"chart": {"result": [{"meta": {"regularMarketPrice": 110.0},
-                              "timestamp": [1, 2, 1764572400],
-                              "indicators": {"quote": [{"close": [90.0, 100.0, 110.0]}]}}]}})
-            return _Resp(status=429)
-        csv = "Symbol,Date,Time,Open,High,Low,Close\n10DEY.B,2026-11-30,17:00:00,2.50,2.6,2.4,2.55\n"
-        return _Resp(text=csv)
+        if "coingecko" in url:
+            return _Resp({"bitcoin": {"usd": 100000, "usd_24h_change": -2.345, "last_updated_at": 1764572400}})
+        if "fred" in url:
+            if "id=DGS10&" in url:
+                return _Resp(text="observation_date,DGS10\n2026-11-27,4.00\n2026-11-28,.\n2026-11-30,4.10\n")
+            return _Resp(text="observation_date,X\n")
+        if "stooq" in url:
+            if "10dey" in url:
+                return _Resp(text="Symbol,Date,Time,Open,High,Low,Close\n10DEY.B,2026-11-30,17:00:00,2.50,2.6,2.4,2.55\n")
+            return _Resp(text="Symbol,Date,Time,Open,High,Low,Close\nX,N/D,N/D,N/D,N/D,N/D,N/D\n")
+        raise AssertionError(url)
 
     monkeypatch.setattr(mercados.requests, "get", get)
+    monkeypatch.setattr(mercados.requests, "Session", Sesion)
     filas = {f["nombre"]: f for f in mercados.cotizaciones()}
-    assert filas["S&P 500"]["variacion"] == 10.0 and filas["S&P 500"]["proveedor"] == "Yahoo Finance"
-    assert filas["Bund 10a"]["cierre"] == 2.55 and filas["Bund 10a"]["proveedor"] == "Stooq"
+    assert llamadas["yahoo"] == 1                                    # no insiste tras el bloqueo
+    assert filas["Bitcoin"]["proveedor"] == "CoinGecko" and filas["Bitcoin"]["variacion"] == -2.35
+    assert filas["Bono EE. UU. 10a"]["cierre"] == 4.10 and filas["Bono EE. UU. 10a"]["variacion"] == 2.5
+    assert filas["Bund 10a"]["proveedor"] == "Stooq"

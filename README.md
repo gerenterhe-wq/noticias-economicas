@@ -20,7 +20,7 @@ Agregador automático que **todas las mañanas** recoge los titulares económico
     ventana de 30 h)          multilingües,        varios medios →        prioridad del medio,
                               multi-etiqueta)      «También en…»)         frescura)
                                                                               │
-     Yahoo + Stooq + BCE ─► PANEL DE MERCADOS ───────────────────────────────┤
+ Yahoo·FRED·CoinGecko·BCE ─► PANEL DE MERCADOS ───────────────────────────────┤
                                                                               ▼
                                                                          PUBLICADOR
                                          docs/index.html · ediciones/AAAA-MM-DD/ · datos/*.json
@@ -31,7 +31,7 @@ Agregador automático que **todas las mañanas** recoge los titulares económico
 | `noticias/recolector.py` | Descarga concurrente de feeds, normaliza fechas, limpia HTML y recorta extractos |
 | `noticias/clasificador.py` | Puntúa cada noticia contra la taxonomía: titular 3 pts, resumen 1 pt, afinidad de la fuente 2 o 3 pts. Umbral de entrada: 3 |
 | `noticias/deduplicador.py` | Agrupa titulares casi idénticos (Jaccard ≥ 0,5), conserva la versión del medio más prioritario y calcula la relevancia |
-| `noticias/mercados.py` | Panel con índices, divisas, materias primas, bonos y cripto (Yahoo Finance, con Stooq de respaldo) y cambios oficiales del BCE |
+| `noticias/mercados.py` | Panel con índices, divisas, materias primas, bonos y cripto. Proveedores en cascada: Yahoo Finance, CoinGecko, FRED (Fed de St. Louis) y Stooq. Más los cambios oficiales del BCE |
 | `noticias/publicador.py` | Construye la edición y escribe HTML, Markdown, JSON e índice de hemeroteca |
 | `plantillas/` | Plantillas Jinja2 (edición HTML responsive con modo oscuro, Markdown y hemeroteca) |
 
@@ -86,7 +86,7 @@ Cada noticia puede aparecer en **varias secciones** a la vez. Ejemplo: *«El BCE
 
 | Bloque | Qué aporta |
 |---|---|
-| **Panel de mercados** | 41 instrumentos: 14 índices bursátiles, 7 divisas (incluido el índice dólar), 11 materias primas, 6 bonos soberanos, VIX, bitcoin y ether, con variación frente al cierre anterior. Más 16 cambios de referencia oficiales del BCE |
+| **Panel de mercados** | 43 instrumentos: 14 índices bursátiles, 7 divisas (incluido el índice dólar), 11 materias primas, 7 bonos soberanos, VIX, diferencial high yield, bitcoin y ether, con variación frente al cierre anterior. Cada dato indica su fuente y fecha. Más 16 cambios de referencia oficiales del BCE |
 | **Lo más destacado** | Las 12 noticias con mayor **cobertura cruzada** (cuántos medios las publican), peso editorial y actualidad |
 | **Mi radar** | Seguimiento personalizado de temas, países o empresas (`config/radar.yaml`) |
 | **Comunicados oficiales** | Fed, BCE, Bank of England, FMI y BPI, separados de la prensa |

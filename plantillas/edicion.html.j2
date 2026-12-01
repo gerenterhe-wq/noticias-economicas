@@ -149,12 +149,13 @@ footer{max-width:1280px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
         <p class="grupo-t">{{ grupo.grouper }}</p>
         <div class="panel-grid">
           {% for c in grupo.list %}
-          <div class="cot"><div class="nom">{{ c.nombre }}</div>
-            <div class="val">{{ c.cierre|num(2 if c.cierre > 20 else 4) }}{% if c.grupo == "Bonos" %} %{% endif %}
+          <div class="cot" title="{{ c.proveedor }} · {{ c.fecha }}"><div class="nom">{{ c.nombre }}</div>
+            <div class="val">{{ c.cierre|num(2 if (c.cierre > 20 or c.grupo == "Bonos" or "dif." in c.nombre) else 4) }}{% if c.grupo == "Bonos" or "dif." in c.nombre %} %{% endif %}
               <span class="{{ 'up' if c.variacion >= 0 else 'down' }}">{{ '▲' if c.variacion >= 0 else '▼' }} {{ c.variacion|abs|num(2) }} %</span></div></div>
           {% endfor %}
         </div>
         {% endfor %}
+        <p class="aviso">Fuentes: {{ ed.panel.cotizaciones|map(attribute="proveedor")|unique|join(", ") }} · datos hasta {{ ed.panel.cotizaciones|map(attribute="fecha")|max }}. Pasa el cursor por una cifra para ver su fuente y fecha.</p>
       {% endif %}
       {% if ed.panel.bce and ed.panel.bce.tasas %}
         <p class="grupo-t">Cambios de referencia del BCE · {{ ed.panel.bce.fecha }} · 1 EUR =</p>
