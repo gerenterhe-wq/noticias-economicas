@@ -1,5 +1,12 @@
 [
  {
+  "fecha": "2026-12-12",
+  "fecha_larga": "Sábado, 12 de diciembre de 2026",
+  "noticias": 1001,
+  "medios": 165,
+  "titular": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil"
+ },
+ {
   "fecha": "2026-12-11",
   "fecha_larga": "Viernes, 11 de diciembre de 2026",
   "noticias": 1028,
