@@ -1,5 +1,12 @@
 [
  {
+  "fecha": "2027-01-01",
+  "fecha_larga": "Viernes, 1 de enero de 2027",
+  "noticias": 864,
+  "medios": 160,
+  "titular": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper"
+ },
+ {
   "fecha": "2026-12-31",
   "fecha_larga": "Jueves, 31 de diciembre de 2026",
   "noticias": 934,
