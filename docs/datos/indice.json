@@ -1,5 +1,12 @@
 [
  {
+  "fecha": "2027-01-02",
+  "fecha_larga": "Sábado, 2 de enero de 2027",
+  "noticias": 769,
+  "medios": 156,
+  "titular": "US and Israel launch strikes against Iran to reignite Middle East conflict"
+ },
+ {
   "fecha": "2027-01-01",
   "fecha_larga": "Viernes, 1 de enero de 2027",
   "noticias": 824,
